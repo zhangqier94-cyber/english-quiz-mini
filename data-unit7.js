@@ -4,13 +4,18 @@ module.exports = {
   "no": 7,
   "title": "Clean up!",
   "subtitle": "译林版二年级上册 · Unit 7",
-  "count": 20
+  "count": 57
  },
  "sections": [
   {
    "id": "u7-s1",
    "name": "课内基础提优（一）",
-   "count": 8
+   "count": 26
+  },
+  {
+   "id": "u7-s2",
+   "name": "课内基础提优（二）",
+   "count": 9
   },
   {
    "id": "u7-s4",
@@ -18,9 +23,14 @@ module.exports = {
    "count": 4
   },
   {
+   "id": "u7-s5",
+   "name": "听力专项提优",
+   "count": 5
+  },
+  {
    "id": "u7-s8",
    "name": "Unit 7 提优卷",
-   "count": 8
+   "count": 13
   }
  ],
  "questions": [
@@ -97,6 +107,105 @@ module.exports = {
    "sort": 2
   },
   {
+   "id": "u7-p105-b05-1",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 105,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "clean"
+    },
+    {
+     "key": "B",
+     "text": "please"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p105-b05.m4a",
+   "sort": 3
+  },
+  {
+   "id": "u7-p108-b18-1",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 108,
+   "block_no": "四",
+   "block_title": "根据句意选出正确的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "—What are those?  —______ are desks.",
+   "options": [
+    {
+     "key": "A",
+     "text": "They"
+    },
+    {
+     "key": "B",
+     "text": "These"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 4
+  },
+  {
+   "id": "u7-p105-b06-1",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 105,
+   "block_no": "二",
+   "block_title": "听录音，选择所听句子的正确意思。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "看那扇门。"
+    },
+    {
+     "key": "B",
+     "text": "看这扇门。"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p105-b06.m4a",
+   "sort": 5
+  },
+  {
    "id": "u7-p106-b09-2",
    "unit_id": "u7",
    "unit_no": 7,
@@ -134,7 +243,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 3
+   "sort": 6
   },
   {
    "id": "u7-p106-b10-2",
@@ -166,7 +275,106 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 4
+   "sort": 7
+  },
+  {
+   "id": "u7-p105-b05-2",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 105,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "table"
+    },
+    {
+     "key": "B",
+     "text": "chair"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p105-b05.m4a",
+   "sort": 8
+  },
+  {
+   "id": "u7-p108-b18-2",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 108,
+   "block_no": "四",
+   "block_title": "根据句意选出正确的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "Let's clean ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "up"
+    },
+    {
+     "key": "B",
+     "text": "us"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 9
+  },
+  {
+   "id": "u7-p105-b06-2",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 105,
+   "block_no": "二",
+   "block_title": "听录音，选择所听句子的正确意思。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "让我们擦桌子吧。"
+    },
+    {
+     "key": "B",
+     "text": "让我们擦书桌吧。"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p105-b06.m4a",
+   "sort": 10
   },
   {
    "id": "u7-p106-b09-3",
@@ -206,7 +414,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 5
+   "sort": 11
   },
   {
    "id": "u7-p106-b10-3",
@@ -238,7 +446,106 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 6
+   "sort": 12
+  },
+  {
+   "id": "u7-p105-b05-3",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 105,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "desk"
+    },
+    {
+     "key": "B",
+     "text": "door"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p105-b05.m4a",
+   "sort": 13
+  },
+  {
+   "id": "u7-p108-b18-3",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 108,
+   "block_no": "四",
+   "block_title": "根据句意选出正确的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "We have fun ______ school.",
+   "options": [
+    {
+     "key": "A",
+     "text": "at"
+    },
+    {
+     "key": "B",
+     "text": "on"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 14
+  },
+  {
+   "id": "u7-p105-b06-3",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 105,
+   "block_no": "二",
+   "block_title": "听录音，选择所听句子的正确意思。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "请擦书桌。"
+    },
+    {
+     "key": "B",
+     "text": "请吃个纸杯蛋糕。"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p105-b06.m4a",
+   "sort": 15
   },
   {
    "id": "u7-p106-b09-4",
@@ -278,7 +585,106 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 7
+   "sort": 16
+  },
+  {
+   "id": "u7-p105-b05-4",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 105,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "window"
+    },
+    {
+     "key": "B",
+     "text": "very"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p105-b05.m4a",
+   "sort": 17
+  },
+  {
+   "id": "u7-p108-b18-4",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 108,
+   "block_no": "四",
+   "block_title": "根据句意选出正确的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "Clean the table, my ______ friend.",
+   "options": [
+    {
+     "key": "A",
+     "text": "dear"
+    },
+    {
+     "key": "B",
+     "text": "long"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 18
+  },
+  {
+   "id": "u7-p105-b06-4",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 105,
+   "block_no": "二",
+   "block_title": "听录音，选择所听句子的正确意思。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "也擦擦椅子。"
+    },
+    {
+     "key": "B",
+     "text": "也擦擦窗户。"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p105-b06.m4a",
+   "sort": 19
   },
   {
    "id": "u7-p106-b09-5",
@@ -318,7 +724,502 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 8
+   "sort": 20
+  },
+  {
+   "id": "u7-p105-b05-5",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 105,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "well"
+    },
+    {
+     "key": "B",
+     "text": "done"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p105-b05.m4a",
+   "sort": 21
+  },
+  {
+   "id": "u7-p105-b06-5",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 105,
+   "block_no": "二",
+   "block_title": "听录音，选择所听句子的正确意思。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "坐在椅子上。"
+    },
+    {
+     "key": "B",
+     "text": "它在椅子上。"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p105-b06.m4a",
+   "sort": 22
+  },
+  {
+   "id": "u7-p105-b05-6",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 105,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "6",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "let's"
+    },
+    {
+     "key": "B",
+     "text": "let me"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p105-b05.m4a",
+   "sort": 23
+  },
+  {
+   "id": "u7-p105-b06-6",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 105,
+   "block_no": "二",
+   "block_title": "听录音，选择所听句子的正确意思。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "6",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "让我们玩游戏吧！"
+    },
+    {
+     "key": "B",
+     "text": "让我们打扫吧！"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p105-b06.m4a",
+   "sort": 24
+  },
+  {
+   "id": "u7-p105-b05-7",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 105,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "7",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "OK"
+    },
+    {
+     "key": "B",
+     "text": "yes"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p105-b05.m4a",
+   "sort": 25
+  },
+  {
+   "id": "u7-p105-b05-8",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 105,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "8",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "good"
+    },
+    {
+     "key": "B",
+     "text": "great"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p105-b05.m4a",
+   "sort": 26
+  },
+  {
+   "id": "u7-p107-b15-1",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 107,
+   "block_no": "二",
+   "block_title": "听录音，判断所听句子是否符合情境。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "当你想提议大家一起擦桌子时，你会说：",
+   "options": [
+    {
+     "key": "T",
+     "text": "符合"
+    },
+    {
+     "key": "F",
+     "text": "不符合"
+    }
+   ],
+   "answer": "F",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p107-b15.m4a",
+   "sort": 27
+  },
+  {
+   "id": "u7-p107-b15-2",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 107,
+   "block_no": "二",
+   "block_title": "听录音，判断所听句子是否符合情境。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "当你想请同学擦窗户时，你会说：",
+   "options": [
+    {
+     "key": "T",
+     "text": "符合"
+    },
+    {
+     "key": "F",
+     "text": "不符合"
+    }
+   ],
+   "answer": "T",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p107-b15.m4a",
+   "sort": 28
+  },
+  {
+   "id": "u7-p107-b16-2",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 107,
+   "block_no": "三",
+   "block_title": "听录音，判断下列句子正误。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "Wang Bing cleans the table.",
+   "options": [
+    {
+     "key": "T",
+     "text": "正确"
+    },
+    {
+     "key": "F",
+     "text": "错误"
+    }
+   ],
+   "answer": "F",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p107-b16.m4a",
+   "sort": 29
+  },
+  {
+   "id": "u7-p107-b15-3",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 107,
+   "block_no": "二",
+   "block_title": "听录音，判断所听句子是否符合情境。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "当你想邀请朋友们一起玩游戏时，你会说：",
+   "options": [
+    {
+     "key": "T",
+     "text": "符合"
+    },
+    {
+     "key": "F",
+     "text": "不符合"
+    }
+   ],
+   "answer": "F",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p107-b15.m4a",
+   "sort": 30
+  },
+  {
+   "id": "u7-p107-b16-3",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 107,
+   "block_no": "三",
+   "block_title": "听录音，判断下列句子正误。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "Su Hai cleans the window.",
+   "options": [
+    {
+     "key": "T",
+     "text": "正确"
+    },
+    {
+     "key": "F",
+     "text": "错误"
+    }
+   ],
+   "answer": "T",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p107-b16.m4a",
+   "sort": 31
+  },
+  {
+   "id": "u7-p107-b15-4",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 107,
+   "block_no": "二",
+   "block_title": "听录音，判断所听句子是否符合情境。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "刘涛在英语游戏中表现很棒，老师会夸奖他说：",
+   "options": [
+    {
+     "key": "T",
+     "text": "符合"
+    },
+    {
+     "key": "F",
+     "text": "不符合"
+    }
+   ],
+   "answer": "T",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p107-b15.m4a",
+   "sort": 32
+  },
+  {
+   "id": "u7-p107-b16-4",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 107,
+   "block_no": "三",
+   "block_title": "听录音，判断下列句子正误。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "Liu Tao and Yang Ling clean the chairs.",
+   "options": [
+    {
+     "key": "T",
+     "text": "正确"
+    },
+    {
+     "key": "F",
+     "text": "错误"
+    }
+   ],
+   "answer": "F",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p107-b16.m4a",
+   "sort": 33
+  },
+  {
+   "id": "u7-p107-b15-5",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 107,
+   "block_no": "二",
+   "block_title": "听录音，判断所听句子是否符合情境。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "杨玲看到教室很干净，她会说：",
+   "options": [
+    {
+     "key": "T",
+     "text": "符合"
+    },
+    {
+     "key": "F",
+     "text": "不符合"
+    }
+   ],
+   "answer": "T",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p107-b15.m4a",
+   "sort": 34
+  },
+  {
+   "id": "u7-p107-b16-5",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 107,
+   "block_no": "三",
+   "block_title": "听录音，判断下列句子正误。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "The boys and girls are happy at last.",
+   "options": [
+    {
+     "key": "T",
+     "text": "正确"
+    },
+    {
+     "key": "F",
+     "text": "错误"
+    }
+   ],
+   "answer": "T",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p107-b16.m4a",
+   "sort": 35
   },
   {
    "id": "u7-p110-b27-1",
@@ -355,7 +1256,7 @@ module.exports = {
    "material": "",
    "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
    "audio": "",
-   "sort": 9
+   "sort": 36
   },
   {
    "id": "u7-p110-b27-2",
@@ -392,7 +1293,7 @@ module.exports = {
    "material": "",
    "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
    "audio": "",
-   "sort": 10
+   "sort": 37
   },
   {
    "id": "u7-p110-b27-3",
@@ -429,7 +1330,7 @@ module.exports = {
    "material": "",
    "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
    "audio": "",
-   "sort": 11
+   "sort": 38
   },
   {
    "id": "u7-p110-b27-4",
@@ -466,7 +1367,172 @@ module.exports = {
    "material": "",
    "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
    "audio": "",
-   "sort": 12
+   "sort": 39
+  },
+  {
+   "id": "u7-p111-b31-1",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s5",
+   "section_name": "听力专项提优",
+   "page": 111,
+   "block_no": "三",
+   "block_title": "听录音，选出与所听句子对应的答句。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thank you."
+    },
+    {
+     "key": "B",
+     "text": "OK."
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p111-b31.m4a",
+   "sort": 40
+  },
+  {
+   "id": "u7-p111-b31-2",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s5",
+   "section_name": "听力专项提优",
+   "page": 111,
+   "block_no": "三",
+   "block_title": "听录音，选出与所听句子对应的答句。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "Me too."
+    },
+    {
+     "key": "B",
+     "text": "Phew!"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p111-b31.m4a",
+   "sort": 41
+  },
+  {
+   "id": "u7-p111-b31-3",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s5",
+   "section_name": "听力专项提优",
+   "page": 111,
+   "block_no": "三",
+   "block_title": "听录音，选出与所听句子对应的答句。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nice!"
+    },
+    {
+     "key": "B",
+     "text": "It's nice."
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p111-b31.m4a",
+   "sort": 42
+  },
+  {
+   "id": "u7-p111-b31-4",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s5",
+   "section_name": "听力专项提优",
+   "page": 111,
+   "block_no": "三",
+   "block_title": "听录音，选出与所听句子对应的答句。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yes."
+    },
+    {
+     "key": "B",
+     "text": "Hello!"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p111-b31.m4a",
+   "sort": 43
+  },
+  {
+   "id": "u7-p111-b31-5",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s5",
+   "section_name": "听力专项提优",
+   "page": 111,
+   "block_no": "三",
+   "block_title": "听录音，选出与所听句子对应的答句。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are pumpkins."
+    },
+    {
+     "key": "B",
+     "text": "It's a pumpkin."
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p111-b31.m4a",
+   "sort": 44
   },
   {
    "id": "u7-p116-b45-1",
@@ -502,7 +1568,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 13
+   "sort": 45
   },
   {
    "id": "u7-p117-b47-1",
@@ -535,7 +1601,43 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 14
+   "sort": 46
+  },
+  {
+   "id": "u7-p116-b46-1",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 116,
+   "block_no": "八",
+   "block_title": "将下列单词连成正确的一句话。",
+   "group_id": "",
+   "type": "ordering",
+   "type_label": "连词成句",
+   "no": "1",
+   "stem": "将下列单词连成正确的一句话。",
+   "tokens": [
+    "up",
+    "us",
+    "let",
+    "clean"
+   ],
+   "punct": ".",
+   "answer_tokens": [
+    "let",
+    "us",
+    "clean",
+    "up"
+   ],
+   "options": [],
+   "answer": "Let us clean up.",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 47
   },
   {
    "id": "u7-p116-b45-2",
@@ -571,7 +1673,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 15
+   "sort": 48
   },
   {
    "id": "u7-p117-b47-2",
@@ -604,7 +1706,47 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 16
+   "sort": 49
+  },
+  {
+   "id": "u7-p116-b46-2",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 116,
+   "block_no": "八",
+   "block_title": "将下列单词连成正确的一句话。",
+   "group_id": "",
+   "type": "ordering",
+   "type_label": "连词成句",
+   "no": "2",
+   "stem": "将下列单词连成正确的一句话。",
+   "tokens": [
+    "armchair",
+    "my",
+    "the",
+    "friend",
+    "clean",
+    "dear"
+   ],
+   "punct": ",.",
+   "answer_tokens": [
+    "clean",
+    "the",
+    "armchair",
+    "my",
+    "dear",
+    "friend"
+   ],
+   "options": [],
+   "answer": "Clean the armchair my dear friend,.",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 50
   },
   {
    "id": "u7-p116-b45-3",
@@ -640,7 +1782,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 17
+   "sort": 51
   },
   {
    "id": "u7-p117-b47-3",
@@ -673,7 +1815,43 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 18
+   "sort": 52
+  },
+  {
+   "id": "u7-p116-b46-3",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 116,
+   "block_no": "八",
+   "block_title": "将下列单词连成正确的一句话。",
+   "group_id": "",
+   "type": "ordering",
+   "type_label": "连词成句",
+   "no": "3",
+   "stem": "将下列单词连成正确的一句话。",
+   "tokens": [
+    "armchairs",
+    "have",
+    "we",
+    "four"
+   ],
+   "punct": ".",
+   "answer_tokens": [
+    "we",
+    "have",
+    "four",
+    "armchairs"
+   ],
+   "options": [],
+   "answer": "We have four armchairs.",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 53
   },
   {
    "id": "u7-p117-b47-4",
@@ -706,7 +1884,43 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 19
+   "sort": 54
+  },
+  {
+   "id": "u7-p116-b46-4",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 116,
+   "block_no": "八",
+   "block_title": "将下列单词连成正确的一句话。",
+   "group_id": "",
+   "type": "ordering",
+   "type_label": "连词成句",
+   "no": "4",
+   "stem": "将下列单词连成正确的一句话。",
+   "tokens": [
+    "is",
+    "a",
+    "this",
+    "tart"
+   ],
+   "punct": ".",
+   "answer_tokens": [
+    "this",
+    "is",
+    "a",
+    "tart"
+   ],
+   "options": [],
+   "answer": "This is a tart.",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 55
   },
   {
    "id": "u7-p117-b47-5",
@@ -739,7 +1953,43 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 20
+   "sort": 56
+  },
+  {
+   "id": "u7-p116-b46-5",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 116,
+   "block_no": "八",
+   "block_title": "将下列单词连成正确的一句话。",
+   "group_id": "",
+   "type": "ordering",
+   "type_label": "连词成句",
+   "no": "5",
+   "stem": "将下列单词连成正确的一句话。",
+   "tokens": [
+    "desks",
+    "those",
+    "are",
+    "blue"
+   ],
+   "punct": "?",
+   "answer_tokens": [
+    "are",
+    "those",
+    "desks",
+    "blue"
+   ],
+   "options": [],
+   "answer": "Are those desks blue?",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 57
   }
  ]
 }

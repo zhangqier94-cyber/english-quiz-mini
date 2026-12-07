@@ -4,13 +4,13 @@ module.exports = {
   "no": 8,
   "title": "My dad is a doctor",
   "subtitle": "译林版二年级上册 · Unit 8",
-  "count": 28
+  "count": 37
  },
  "sections": [
   {
    "id": "u8-s1",
    "name": "课内基础提优（一）",
-   "count": 8
+   "count": 17
   },
   {
    "id": "u8-s4",
@@ -110,6 +110,79 @@ module.exports = {
    "sort": 2
   },
   {
+   "id": "u8-p120-b02-1",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 120,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "doctor"
+    },
+    {
+     "key": "B",
+     "text": "teacher"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u8-p120-b02.m4a",
+   "sort": 3
+  },
+  {
+   "id": "u8-p120-b03-1",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 120,
+   "block_no": "二",
+   "block_title": "听录音，选择相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u8-p120-b03-mum.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u8-p120-b03-uncle.jpg"
+    },
+    {
+     "key": "C",
+     "text": "图片",
+     "image": "assets/questions/u8-p120-b03-farmer1.jpg"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 4
+  },
+  {
    "id": "u8-p121-b09-2",
    "unit_id": "u8",
    "unit_no": 8,
@@ -147,7 +220,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 3
+   "sort": 5
   },
   {
    "id": "u8-p123-b19-2",
@@ -187,7 +260,80 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 4
+   "sort": 6
+  },
+  {
+   "id": "u8-p120-b02-2",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 120,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "nurse"
+    },
+    {
+     "key": "B",
+     "text": "cook"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u8-p120-b02.m4a",
+   "sort": 7
+  },
+  {
+   "id": "u8-p120-b03-2",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 120,
+   "block_no": "二",
+   "block_title": "听录音，选择相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u8-p120-b03-driver.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u8-p120-b03-teacher.jpg"
+    },
+    {
+     "key": "C",
+     "text": "图片",
+     "image": "assets/questions/u8-p120-b03-cook.jpg"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 8
   },
   {
    "id": "u8-p121-b09-3",
@@ -227,7 +373,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 5
+   "sort": 9
   },
   {
    "id": "u8-p123-b19-3",
@@ -267,7 +413,80 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 6
+   "sort": 10
+  },
+  {
+   "id": "u8-p120-b02-3",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 120,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "worker"
+    },
+    {
+     "key": "B",
+     "text": "farmer"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u8-p120-b02.m4a",
+   "sort": 11
+  },
+  {
+   "id": "u8-p120-b03-3",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 120,
+   "block_no": "二",
+   "block_title": "听录音，选择相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u8-p120-b03-nurse.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u8-p120-b03-doctor.jpg"
+    },
+    {
+     "key": "C",
+     "text": "图片",
+     "image": "assets/questions/u8-p120-b03-farmer.jpg"
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 12
   },
   {
    "id": "u8-p121-b09-4",
@@ -307,7 +526,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 7
+   "sort": 13
   },
   {
    "id": "u8-p123-b19-4",
@@ -347,7 +566,106 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 8
+   "sort": 14
+  },
+  {
+   "id": "u8-p120-b02-4",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 120,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "is"
+    },
+    {
+     "key": "B",
+     "text": "are"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u8-p120-b02.m4a",
+   "sort": 15
+  },
+  {
+   "id": "u8-p120-b02-5",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 120,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "dad"
+    },
+    {
+     "key": "B",
+     "text": "mum"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u8-p120-b02.m4a",
+   "sort": 16
+  },
+  {
+   "id": "u8-p120-b02-6",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 120,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "6",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "this"
+    },
+    {
+     "key": "B",
+     "text": "that"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u8-p120-b02.m4a",
+   "sort": 17
   },
   {
    "id": "u8-p124-b23-1",
@@ -384,7 +702,7 @@ module.exports = {
    "material": "",
    "passage": "Name: John\nAge: 50\nOccupation: doctor\nHobby: singing\n\nName: Tina\nAge: 27\nOccupation: flight attendant\nHobby: dancing\n\nName: George\nAge: 47\nOccupation: farmer\nHobby: horse racing",
    "audio": "",
-   "sort": 9
+   "sort": 18
   },
   {
    "id": "u8-p125-b27-1",
@@ -417,7 +735,7 @@ module.exports = {
    "material": "",
    "passage": "My mum is a teacher. My aunt works in the zoo. I want to do a job one day. Now my job is to play.",
    "audio": "",
-   "sort": 10
+   "sort": 19
   },
   {
    "id": "u8-p124-b23-2",
@@ -454,7 +772,7 @@ module.exports = {
    "material": "",
    "passage": "Name: John\nAge: 50\nOccupation: doctor\nHobby: singing\n\nName: Tina\nAge: 27\nOccupation: flight attendant\nHobby: dancing\n\nName: George\nAge: 47\nOccupation: farmer\nHobby: horse racing",
    "audio": "",
-   "sort": 11
+   "sort": 20
   },
   {
    "id": "u8-p125-b27-2",
@@ -487,7 +805,7 @@ module.exports = {
    "material": "",
    "passage": "My mum is a teacher. My aunt works in the zoo. I want to do a job one day. Now my job is to play.",
    "audio": "",
-   "sort": 12
+   "sort": 21
   },
   {
    "id": "u8-p124-b23-3",
@@ -524,7 +842,7 @@ module.exports = {
    "material": "",
    "passage": "Name: John\nAge: 50\nOccupation: doctor\nHobby: singing\n\nName: Tina\nAge: 27\nOccupation: flight attendant\nHobby: dancing\n\nName: George\nAge: 47\nOccupation: farmer\nHobby: horse racing",
    "audio": "",
-   "sort": 13
+   "sort": 22
   },
   {
    "id": "u8-p125-b27-3",
@@ -557,7 +875,7 @@ module.exports = {
    "material": "",
    "passage": "My mum is a teacher. My aunt works in the zoo. I want to do a job one day. Now my job is to play.",
    "audio": "",
-   "sort": 14
+   "sort": 23
   },
   {
    "id": "u8-p124-b23-4",
@@ -594,7 +912,7 @@ module.exports = {
    "material": "",
    "passage": "Name: John\nAge: 50\nOccupation: doctor\nHobby: singing\n\nName: Tina\nAge: 27\nOccupation: flight attendant\nHobby: dancing\n\nName: George\nAge: 47\nOccupation: farmer\nHobby: horse racing",
    "audio": "",
-   "sort": 15
+   "sort": 24
   },
   {
    "id": "u8-p127-b35-1",
@@ -626,7 +944,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 16
+   "sort": 25
   },
   {
    "id": "u8-p127-b35-2",
@@ -658,7 +976,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 17
+   "sort": 26
   },
   {
    "id": "u8-p127-b35-3",
@@ -690,7 +1008,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 18
+   "sort": 27
   },
   {
    "id": "u8-p127-b35-4",
@@ -722,7 +1040,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 19
+   "sort": 28
   },
   {
    "id": "u8-p130-b43-1",
@@ -766,7 +1084,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 20
+   "sort": 29
   },
   {
    "id": "u8-p130-b43-2",
@@ -810,7 +1128,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 21
+   "sort": 30
   },
   {
    "id": "u8-p130-b44-2",
@@ -846,7 +1164,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 22
+   "sort": 31
   },
   {
    "id": "u8-p130-b43-3",
@@ -890,7 +1208,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 23
+   "sort": 32
   },
   {
    "id": "u8-p130-b44-3",
@@ -926,7 +1244,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 24
+   "sort": 33
   },
   {
    "id": "u8-p130-b43-4",
@@ -970,7 +1288,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 25
+   "sort": 34
   },
   {
    "id": "u8-p130-b44-4",
@@ -1006,7 +1324,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 26
+   "sort": 35
   },
   {
    "id": "u8-p130-b43-5",
@@ -1050,7 +1368,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 27
+   "sort": 36
   },
   {
    "id": "u8-p130-b44-5",
@@ -1086,7 +1404,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 28
+   "sort": 37
   }
  ]
 }
