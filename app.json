@@ -30,6 +30,13 @@
       "pages": [
         "pages/quiz/quiz"
       ]
+    },
+    {
+      "root": "package-u5",
+      "name": "u5",
+      "pages": [
+        "pages/quiz/quiz"
+      ]
     }
   ],
   "preloadRule": {

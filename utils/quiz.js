@@ -3,8 +3,9 @@ const UNIT1 = require('../data-unit1.js')
 const UNIT2 = require('../data-unit2.js')
 const UNIT3 = require('../data-unit3.js')
 const UNIT4 = require('../data-unit4.js')
+const UNIT5 = require('../data-unit5.js')
 
-const UNITS = [UNIT1, UNIT2, UNIT3, UNIT4]
+const UNITS = [UNIT1, UNIT2, UNIT3, UNIT4, UNIT5]
 
 function listUnits() {
   return UNITS.map(u => ({
