@@ -396,6 +396,12 @@
   height: 96rpx;
 }
 
+.optimg {
+  width: 150rpx;
+  height: 150rpx;
+  margin-left: 12rpx;
+}
+
 .wchip.letter {
   min-width: 62rpx;
   text-align: center;

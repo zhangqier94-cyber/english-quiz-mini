@@ -149,7 +149,8 @@
             bindtap="choose"
           >
             <view class="key">{{item.key}}</view>
-            <view class="text">{{item.text}}</view>
+            <image wx:if="{{item.image}}" class="optimg" src="{{item.image}}" mode="aspectFit" />
+            <view wx:else class="text">{{item.text}}</view>
           </view>
         </view>
 

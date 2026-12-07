@@ -324,7 +324,12 @@ Page({
       groupHasAudio: !!q.audio,
       current: {
         ...q,
-        options: (q.options || []).map(o => ({ key: o.key, text: o.text, state: '' })),
+        options: (q.options || []).map(o => ({
+          key: o.key,
+          text: o.text,
+          image: o.image ? IMG_PRE + o.image : '',
+          state: ''
+        })),
         audio: q.audio
           ? '/package-' + (q.unit_id || 'u1') + '/' + q.audio
           : '',

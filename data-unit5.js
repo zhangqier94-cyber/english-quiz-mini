@@ -4,7 +4,7 @@ module.exports = {
   "no": 5,
   "title": "Have some juice, please!",
   "subtitle": "译林版二年级上册 · Unit 5",
-  "count": 50
+  "count": 54
  },
  "sections": [
   {
@@ -20,7 +20,7 @@ module.exports = {
   {
    "id": "u5-s5",
    "name": "听力专项提优",
-   "count": 1
+   "count": 5
   },
   {
    "id": "u5-s8",
@@ -810,6 +810,142 @@ module.exports = {
    "sort": 20
   },
   {
+   "id": "u5-p081-b26-1",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "section_id": "u5-s5",
+   "section_name": "听力专项提优",
+   "page": 81,
+   "block_no": "一",
+   "block_title": "听录音，圈出与所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u5-p081-b26-cupcake.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u5-p081-b26-sandwich.jpg"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u5-p081-b26.m4a",
+   "sort": 21
+  },
+  {
+   "id": "u5-p081-b26-2",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "section_id": "u5-s5",
+   "section_name": "听力专项提优",
+   "page": 81,
+   "block_no": "一",
+   "block_title": "听录音，圈出与所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u5-p081-b26-tea.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u5-p081-b26-yogurt.jpg"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u5-p081-b26.m4a",
+   "sort": 22
+  },
+  {
+   "id": "u5-p081-b26-3",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "section_id": "u5-s5",
+   "section_name": "听力专项提优",
+   "page": 81,
+   "block_no": "一",
+   "block_title": "听录音，圈出与所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u5-p081-b26-tart.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u5-p081-b26-carrot.jpg"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u5-p081-b26.m4a",
+   "sort": 23
+  },
+  {
+   "id": "u5-p081-b26-4",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "section_id": "u5-s5",
+   "section_name": "听力专项提优",
+   "page": 81,
+   "block_no": "一",
+   "block_title": "听录音，圈出与所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u5-p081-b26-juice.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u5-p081-b26-milk.jpg"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u5-p081-b26.m4a",
+   "sort": 24
+  },
+  {
    "id": "u5-p081-b30-1",
    "unit_id": "u5",
    "unit_no": 5,
@@ -844,7 +980,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p081-b30.m4a",
-   "sort": 21
+   "sort": 25
   },
   {
    "id": "u5-p084-b41-1",
@@ -880,7 +1016,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p084-b41.m4a",
-   "sort": 22
+   "sort": 26
   },
   {
    "id": "u5-p084-b41-2",
@@ -916,7 +1052,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p084-b41.m4a",
-   "sort": 23
+   "sort": 27
   },
   {
    "id": "u5-p084-b41-3",
@@ -952,7 +1088,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p084-b41.m4a",
-   "sort": 24
+   "sort": 28
   },
   {
    "id": "u5-p084-b41-4",
@@ -988,7 +1124,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p084-b41.m4a",
-   "sort": 25
+   "sort": 29
   },
   {
    "id": "u5-p084-b41-5",
@@ -1024,7 +1160,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p084-b41.m4a",
-   "sort": 26
+   "sort": 30
   },
   {
    "id": "u5-p085-b44-1",
@@ -1056,7 +1192,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p085-b44.m4a",
-   "sort": 27
+   "sort": 31
   },
   {
    "id": "u5-p085-b44-2",
@@ -1088,7 +1224,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p085-b44.m4a",
-   "sort": 28
+   "sort": 32
   },
   {
    "id": "u5-p085-b44-3",
@@ -1120,7 +1256,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p085-b44.m4a",
-   "sort": 29
+   "sort": 33
   },
   {
    "id": "u5-p085-b44-4",
@@ -1152,7 +1288,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p085-b44.m4a",
-   "sort": 30
+   "sort": 34
   },
   {
    "id": "u5-p085-b44-5",
@@ -1184,7 +1320,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p085-b44.m4a",
-   "sort": 31
+   "sort": 35
   },
   {
    "id": "u5-p085-b45-1",
@@ -1229,7 +1365,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 32
+   "sort": 36
   },
   {
    "id": "u5-p085-b45-2",
@@ -1274,7 +1410,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 33
+   "sort": 37
   },
   {
    "id": "u5-p085-b45-3",
@@ -1319,7 +1455,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 34
+   "sort": 38
   },
   {
    "id": "u5-p085-b45-4",
@@ -1364,7 +1500,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 35
+   "sort": 39
   },
   {
    "id": "u5-p085-b45-5",
@@ -1409,7 +1545,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 36
+   "sort": 40
   },
   {
    "id": "u5-p085-b46-1",
@@ -1445,7 +1581,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 37
+   "sort": 41
   },
   {
    "id": "u5-p085-b46-2",
@@ -1481,7 +1617,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 38
+   "sort": 42
   },
   {
    "id": "u5-p085-b46-3",
@@ -1517,7 +1653,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 39
+   "sort": 43
   },
   {
    "id": "u5-p085-b46-4",
@@ -1553,7 +1689,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 40
+   "sort": 44
   },
   {
    "id": "u5-p085-b46-5",
@@ -1589,7 +1725,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 41
+   "sort": 45
   },
   {
    "id": "u5-p086-b48-1",
@@ -1625,7 +1761,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 42
+   "sort": 46
   },
   {
    "id": "u5-p086-b48-2",
@@ -1661,7 +1797,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 43
+   "sort": 47
   },
   {
    "id": "u5-p086-b48-3",
@@ -1695,7 +1831,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 44
+   "sort": 48
   },
   {
    "id": "u5-p086-b48-4",
@@ -1733,7 +1869,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 45
+   "sort": 49
   },
   {
    "id": "u5-p087-b49-1",
@@ -1766,7 +1902,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 46
+   "sort": 50
   },
   {
    "id": "u5-p087-b49-2",
@@ -1799,7 +1935,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 47
+   "sort": 51
   },
   {
    "id": "u5-p087-b49-3",
@@ -1832,7 +1968,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 48
+   "sort": 52
   },
   {
    "id": "u5-p087-b49-4",
@@ -1865,7 +2001,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 49
+   "sort": 53
   },
   {
    "id": "u5-p087-b49-5",
@@ -1898,7 +2034,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 50
+   "sort": 54
   }
  ]
 }
