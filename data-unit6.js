@@ -4,18 +4,18 @@ module.exports = {
   "no": 6,
   "title": "We like our school",
   "subtitle": "译林版二年级上册 · Unit 6",
-  "count": 62
+  "count": 70
  },
  "sections": [
   {
    "id": "u6-s1",
    "name": "课内基础提优（一）",
-   "count": 21
+   "count": 23
   },
   {
    "id": "u6-s2",
    "name": "课内基础提优（二）",
-   "count": 9
+   "count": 10
   },
   {
    "id": "u6-s5",
@@ -25,7 +25,7 @@ module.exports = {
   {
    "id": "u6-s8",
    "name": "Unit 6 提优卷",
-   "count": 23
+   "count": 28
   }
  ],
  "questions": [
@@ -228,6 +228,76 @@ module.exports = {
    "sort": 6
   },
   {
+   "id": "u6-p090-b06-1",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 90,
+   "block_no": "二",
+   "block_title": "听录音，选择与所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u6-p090-b06-1a.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u6-p090-b06-1b.jpg"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p090-b06.m4a",
+   "sort": 7
+  },
+  {
+   "id": "u6-p090-b06-2",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 90,
+   "block_no": "二",
+   "block_title": "听录音，选择与所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u6-p090-b06-2a.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u6-p090-b06-2b.jpg"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p090-b06.m4a",
+   "sort": 8
+  },
+  {
    "id": "u6-p090-b07-1",
    "unit_id": "u6",
    "unit_no": 6,
@@ -258,7 +328,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p090-b07.m4a",
-   "sort": 7
+   "sort": 9
   },
   {
    "id": "u6-p090-b07-2",
@@ -291,7 +361,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p090-b07.m4a",
-   "sort": 8
+   "sort": 10
   },
   {
    "id": "u6-p090-b07-3",
@@ -324,7 +394,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p090-b07.m4a",
-   "sort": 9
+   "sort": 11
   },
   {
    "id": "u6-p090-b07-4",
@@ -357,7 +427,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p090-b07.m4a",
-   "sort": 10
+   "sort": 12
   },
   {
    "id": "u6-p090-b07-5",
@@ -390,7 +460,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p090-b07.m4a",
-   "sort": 11
+   "sort": 13
   },
   {
    "id": "u6-p090-b07-6",
@@ -423,7 +493,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p090-b07.m4a",
-   "sort": 12
+   "sort": 14
   },
   {
    "id": "u6-p091-b09-1",
@@ -464,7 +534,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 13
+   "sort": 15
   },
   {
    "id": "u6-p091-b09-2",
@@ -505,7 +575,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 14
+   "sort": 16
   },
   {
    "id": "u6-p091-b09-3",
@@ -546,7 +616,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 15
+   "sort": 17
   },
   {
    "id": "u6-p091-b09-4",
@@ -587,7 +657,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 16
+   "sort": 18
   },
   {
    "id": "u6-p091-b10-1",
@@ -620,7 +690,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 17
+   "sort": 19
   },
   {
    "id": "u6-p091-b10-2",
@@ -653,7 +723,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 18
+   "sort": 20
   },
   {
    "id": "u6-p091-b10-3",
@@ -686,7 +756,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 19
+   "sort": 21
   },
   {
    "id": "u6-p091-b10-4",
@@ -719,7 +789,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 20
+   "sort": 22
   },
   {
    "id": "u6-p091-b10-5",
@@ -752,7 +822,44 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 21
+   "sort": 23
+  },
+  {
+   "id": "u6-p092-b14-1",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 92,
+   "block_no": "一",
+   "block_title": "听录音，按听到的顺序依次点击句子。",
+   "group_id": "",
+   "type": "imorder",
+   "type_label": "句子排序",
+   "no": "1",
+   "stem": "听录音，按听到的顺序依次点击句子。",
+   "tokens": [
+    "We play games too.",
+    "We like our school.",
+    "Well done!",
+    "We read every day.",
+    "Let's sing an English song."
+   ],
+   "punct": "",
+   "answer": [
+    "Well done!",
+    "We play games too.",
+    "Let's sing an English song.",
+    "We read every day.",
+    "We like our school."
+   ],
+   "options": [],
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u6-p092-b14.m4a",
+   "sort": 24
   },
   {
    "id": "u6-p092-b15-1",
@@ -785,7 +892,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p092-b15.m4a",
-   "sort": 22
+   "sort": 25
   },
   {
    "id": "u6-p092-b15-2",
@@ -818,7 +925,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p092-b15.m4a",
-   "sort": 23
+   "sort": 26
   },
   {
    "id": "u6-p092-b15-3",
@@ -851,7 +958,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p092-b15.m4a",
-   "sort": 24
+   "sort": 27
   },
   {
    "id": "u6-p092-b15-4",
@@ -884,7 +991,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p092-b15.m4a",
-   "sort": 25
+   "sort": 28
   },
   {
    "id": "u6-p092-b15-5",
@@ -917,7 +1024,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p092-b15.m4a",
-   "sort": 26
+   "sort": 29
   },
   {
    "id": "u6-p093-b19-1",
@@ -957,7 +1064,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 27
+   "sort": 30
   },
   {
    "id": "u6-p093-b19-2",
@@ -993,7 +1100,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 28
+   "sort": 31
   },
   {
    "id": "u6-p093-b19-3",
@@ -1035,7 +1142,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 29
+   "sort": 32
   },
   {
    "id": "u6-p093-b19-4",
@@ -1071,7 +1178,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 30
+   "sort": 33
   },
   {
    "id": "u6-p096-b29-1",
@@ -1112,7 +1219,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p096-b29.m4a",
-   "sort": 31
+   "sort": 34
   },
   {
    "id": "u6-p096-b29-2",
@@ -1153,7 +1260,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p096-b29.m4a",
-   "sort": 32
+   "sort": 35
   },
   {
    "id": "u6-p096-b29-3",
@@ -1194,7 +1301,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p096-b29.m4a",
-   "sort": 33
+   "sort": 36
   },
   {
    "id": "u6-p096-b29-4",
@@ -1235,7 +1342,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p096-b29.m4a",
-   "sort": 34
+   "sort": 37
   },
   {
    "id": "u6-p096-b29-5",
@@ -1276,7 +1383,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p096-b29.m4a",
-   "sort": 35
+   "sort": 38
   },
   {
    "id": "u6-p096-b30-1",
@@ -1309,7 +1416,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 36
+   "sort": 39
   },
   {
    "id": "u6-p096-b30-2",
@@ -1342,7 +1449,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 37
+   "sort": 40
   },
   {
    "id": "u6-p096-b30-3",
@@ -1375,7 +1482,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 38
+   "sort": 41
   },
   {
    "id": "u6-p096-b30-4",
@@ -1408,7 +1515,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 39
+   "sort": 42
   },
   {
    "id": "u6-p099-b38-1",
@@ -1445,7 +1552,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p099-b38.m4a",
-   "sort": 40
+   "sort": 43
   },
   {
    "id": "u6-p099-b38-2",
@@ -1482,7 +1589,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p099-b38.m4a",
-   "sort": 41
+   "sort": 44
   },
   {
    "id": "u6-p099-b38-3",
@@ -1519,7 +1626,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p099-b38.m4a",
-   "sort": 42
+   "sort": 45
   },
   {
    "id": "u6-p099-b38-4",
@@ -1556,7 +1663,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p099-b38.m4a",
-   "sort": 43
+   "sort": 46
   },
   {
    "id": "u6-p099-b38-5",
@@ -1593,7 +1700,182 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u6-p099-b38.m4a",
-   "sort": 44
+   "sort": 47
+  },
+  {
+   "id": "u6-p099-b39-1",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 99,
+   "block_no": "二",
+   "block_title": "听录音，选择与所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u6-p099-b39-1a.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u6-p099-b39-1b.jpg"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p099-b39.m4a",
+   "sort": 48
+  },
+  {
+   "id": "u6-p099-b39-2",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 99,
+   "block_no": "二",
+   "block_title": "听录音，选择与所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u6-p099-b39-2a.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u6-p099-b39-2b.jpg"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p099-b39.m4a",
+   "sort": 49
+  },
+  {
+   "id": "u6-p099-b39-3",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 99,
+   "block_no": "二",
+   "block_title": "听录音，选择与所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u6-p099-b39-3a.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u6-p099-b39-3b.jpg"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p099-b39.m4a",
+   "sort": 50
+  },
+  {
+   "id": "u6-p099-b39-4",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 99,
+   "block_no": "二",
+   "block_title": "听录音，选择与所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u6-p099-b39-4a.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u6-p099-b39-4b.jpg"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p099-b39.m4a",
+   "sort": 51
+  },
+  {
+   "id": "u6-p099-b39-5",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 99,
+   "block_no": "二",
+   "block_title": "听录音，选择与所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u6-p099-b39-5a.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u6-p099-b39-5b.jpg"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p099-b39.m4a",
+   "sort": 52
   },
   {
    "id": "u6-p100-b42-2",
@@ -1626,7 +1908,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 45
+   "sort": 53
   },
   {
    "id": "u6-p100-b42-4",
@@ -1659,7 +1941,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 46
+   "sort": 54
   },
   {
    "id": "u6-p100-b42-5",
@@ -1692,7 +1974,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 47
+   "sort": 55
   },
   {
    "id": "u6-p100-b43-1",
@@ -1729,7 +2011,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 48
+   "sort": 56
   },
   {
    "id": "u6-p100-b43-2",
@@ -1766,7 +2048,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 49
+   "sort": 57
   },
   {
    "id": "u6-p100-b43-3",
@@ -1803,7 +2085,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 50
+   "sort": 58
   },
   {
    "id": "u6-p100-b43-4",
@@ -1840,7 +2122,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 51
+   "sort": 59
   },
   {
    "id": "u6-p100-b43-5",
@@ -1877,7 +2159,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 52
+   "sort": 60
   },
   {
    "id": "u6-p101-b44-1",
@@ -1917,7 +2199,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 53
+   "sort": 61
   },
   {
    "id": "u6-p101-b44-2",
@@ -1957,7 +2239,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 54
+   "sort": 62
   },
   {
    "id": "u6-p101-b44-3",
@@ -1997,7 +2279,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 55
+   "sort": 63
   },
   {
    "id": "u6-p101-b44-4",
@@ -2033,7 +2315,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 56
+   "sort": 64
   },
   {
    "id": "u6-p101-b44-5",
@@ -2071,7 +2353,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 57
+   "sort": 65
   },
   {
    "id": "u6-p102-b47-1",
@@ -2104,7 +2386,7 @@ module.exports = {
    "material": "",
    "passage": "Zob jumps out of the spaceship. He runs across the playground. 'Hello. What do you want to learn?' 'Everything.' The teacher opens the classroom door. 'Let's do maths,' says the teacher. Zob is superfast at maths. 'Let's read books,' says Jen. Zob is superfast at reading. Zob plays the piano. It sounds terrible. 'What's next?' asks Zob. 'It's home time now,' says the teacher.",
    "audio": "",
-   "sort": 58
+   "sort": 66
   },
   {
    "id": "u6-p102-b47-2",
@@ -2137,7 +2419,7 @@ module.exports = {
    "material": "",
    "passage": "Zob jumps out of the spaceship. He runs across the playground. 'Hello. What do you want to learn?' 'Everything.' The teacher opens the classroom door. 'Let's do maths,' says the teacher. Zob is superfast at maths. 'Let's read books,' says Jen. Zob is superfast at reading. Zob plays the piano. It sounds terrible. 'What's next?' asks Zob. 'It's home time now,' says the teacher.",
    "audio": "",
-   "sort": 59
+   "sort": 67
   },
   {
    "id": "u6-p102-b48-3",
@@ -2174,7 +2456,7 @@ module.exports = {
    "material": "",
    "passage": "Zob jumps out of the spaceship. He runs across the playground. 'Hello. What do you want to learn?' 'Everything.' The teacher opens the classroom door. 'Let's do maths,' says the teacher. Zob is superfast at maths. 'Let's read books,' says Jen. Zob is superfast at reading. Zob plays the piano. It sounds terrible. 'What's next?' asks Zob. 'It's home time now,' says the teacher.",
    "audio": "",
-   "sort": 60
+   "sort": 68
   },
   {
    "id": "u6-p102-b48-4",
@@ -2211,7 +2493,7 @@ module.exports = {
    "material": "",
    "passage": "Zob jumps out of the spaceship. He runs across the playground. 'Hello. What do you want to learn?' 'Everything.' The teacher opens the classroom door. 'Let's do maths,' says the teacher. Zob is superfast at maths. 'Let's read books,' says Jen. Zob is superfast at reading. Zob plays the piano. It sounds terrible. 'What's next?' asks Zob. 'It's home time now,' says the teacher.",
    "audio": "",
-   "sort": 61
+   "sort": 69
   },
   {
    "id": "u6-p102-b48-5",
@@ -2248,7 +2530,7 @@ module.exports = {
    "material": "",
    "passage": "Zob jumps out of the spaceship. He runs across the playground. 'Hello. What do you want to learn?' 'Everything.' The teacher opens the classroom door. 'Let's do maths,' says the teacher. Zob is superfast at maths. 'Let's read books,' says Jen. Zob is superfast at reading. Zob plays the piano. It sounds terrible. 'What's next?' asks Zob. 'It's home time now,' says the teacher.",
    "audio": "",
-   "sort": 62
+   "sort": 70
   }
  ]
 }

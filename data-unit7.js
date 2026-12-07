@@ -4,13 +4,18 @@ module.exports = {
   "no": 7,
   "title": "Clean up!",
   "subtitle": "译林版二年级上册 · Unit 7",
-  "count": 16
+  "count": 20
  },
  "sections": [
   {
    "id": "u7-s1",
    "name": "课内基础提优（一）",
    "count": 8
+  },
+  {
+   "id": "u7-s4",
+   "name": "课外阅读提优（二）",
+   "count": 4
   },
   {
    "id": "u7-s8",
@@ -316,6 +321,154 @@ module.exports = {
    "sort": 8
   },
   {
+   "id": "u7-p110-b27-1",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s4",
+   "section_name": "课外阅读提优（二）",
+   "page": 110,
+   "block_no": "绘本",
+   "block_title": "阅读绘本，选择正确的答案。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "What does \"donut\" mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "甜甜圈"
+    },
+    {
+     "key": "B",
+     "text": "面包"
+    },
+    {
+     "key": "C",
+     "text": "果汁"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
+   "audio": "",
+   "sort": 9
+  },
+  {
+   "id": "u7-p110-b27-2",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s4",
+   "section_name": "课外阅读提优（二）",
+   "page": 110,
+   "block_no": "绘本",
+   "block_title": "阅读绘本，选择正确的答案。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "The dog is ______ the table.",
+   "options": [
+    {
+     "key": "A",
+     "text": "on"
+    },
+    {
+     "key": "B",
+     "text": "in"
+    },
+    {
+     "key": "C",
+     "text": "under"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
+   "audio": "",
+   "sort": 10
+  },
+  {
+   "id": "u7-p110-b27-3",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s4",
+   "section_name": "课外阅读提优（二）",
+   "page": 110,
+   "block_no": "绘本",
+   "block_title": "阅读绘本，选择正确的答案。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "The dog drinks some ______ juice.",
+   "options": [
+    {
+     "key": "A",
+     "text": "苹果"
+    },
+    {
+     "key": "B",
+     "text": "橙子"
+    },
+    {
+     "key": "C",
+     "text": "番茄"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
+   "audio": "",
+   "sort": 11
+  },
+  {
+   "id": "u7-p110-b27-4",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s4",
+   "section_name": "课外阅读提优（二）",
+   "page": 110,
+   "block_no": "绘本",
+   "block_title": "阅读绘本，选择正确的答案。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "The dog ______ the juice.",
+   "options": [
+    {
+     "key": "A",
+     "text": "like"
+    },
+    {
+     "key": "B",
+     "text": "likes"
+    },
+    {
+     "key": "C",
+     "text": "doesn't like"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
+   "audio": "",
+   "sort": 12
+  },
+  {
    "id": "u7-p116-b45-1",
    "unit_id": "u7",
    "unit_no": 7,
@@ -349,7 +502,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 9
+   "sort": 13
   },
   {
    "id": "u7-p117-b47-1",
@@ -382,7 +535,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 10
+   "sort": 14
   },
   {
    "id": "u7-p116-b45-2",
@@ -418,7 +571,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 11
+   "sort": 15
   },
   {
    "id": "u7-p117-b47-2",
@@ -451,7 +604,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 12
+   "sort": 16
   },
   {
    "id": "u7-p116-b45-3",
@@ -487,7 +640,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 13
+   "sort": 17
   },
   {
    "id": "u7-p117-b47-3",
@@ -520,7 +673,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 14
+   "sort": 18
   },
   {
    "id": "u7-p117-b47-4",
@@ -553,7 +706,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 15
+   "sort": 19
   },
   {
    "id": "u7-p117-b47-5",
@@ -586,7 +739,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 16
+   "sort": 20
   }
  ]
 }

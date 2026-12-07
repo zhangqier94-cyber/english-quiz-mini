@@ -4,13 +4,18 @@ module.exports = {
   "no": 8,
   "title": "My dad is a doctor",
   "subtitle": "译林版二年级上册 · Unit 8",
-  "count": 21
+  "count": 28
  },
  "sections": [
   {
    "id": "u8-s1",
    "name": "课内基础提优（一）",
    "count": 8
+  },
+  {
+   "id": "u8-s4",
+   "name": "课外阅读提优（一）",
+   "count": 7
   },
   {
    "id": "u8-s5",
@@ -345,6 +350,253 @@ module.exports = {
    "sort": 8
   },
   {
+   "id": "u8-p124-b23-1",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s4",
+   "section_name": "课外阅读提优（一）",
+   "page": 124,
+   "block_no": "（一）",
+   "block_title": "阅读名片，选择正确的答案。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "George is a ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "doctor"
+    },
+    {
+     "key": "B",
+     "text": "farmer"
+    },
+    {
+     "key": "C",
+     "text": "worker"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "Name: John\nAge: 50\nOccupation: doctor\nHobby: singing\n\nName: Tina\nAge: 27\nOccupation: flight attendant\nHobby: dancing\n\nName: George\nAge: 47\nOccupation: farmer\nHobby: horse racing",
+   "audio": "",
+   "sort": 9
+  },
+  {
+   "id": "u8-p125-b27-1",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s4",
+   "section_name": "课外阅读提优（二）",
+   "page": 125,
+   "block_no": "二",
+   "block_title": "阅读短文，选出正确的答案。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "My mum is a ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "teacher"
+    },
+    {
+     "key": "B",
+     "text": "nurse"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "My mum is a teacher. My aunt works in the zoo. I want to do a job one day. Now my job is to play.",
+   "audio": "",
+   "sort": 10
+  },
+  {
+   "id": "u8-p124-b23-2",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s4",
+   "section_name": "课外阅读提优（一）",
+   "page": 124,
+   "block_no": "（一）",
+   "block_title": "阅读名片，选择正确的答案。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "John likes ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "singing"
+    },
+    {
+     "key": "B",
+     "text": "dancing"
+    },
+    {
+     "key": "C",
+     "text": "horse racing"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "Name: John\nAge: 50\nOccupation: doctor\nHobby: singing\n\nName: Tina\nAge: 27\nOccupation: flight attendant\nHobby: dancing\n\nName: George\nAge: 47\nOccupation: farmer\nHobby: horse racing",
+   "audio": "",
+   "sort": 11
+  },
+  {
+   "id": "u8-p125-b27-2",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s4",
+   "section_name": "课外阅读提优（二）",
+   "page": 125,
+   "block_no": "二",
+   "block_title": "阅读短文，选出正确的答案。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "My aunt works in the ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "zoo"
+    },
+    {
+     "key": "B",
+     "text": "school"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "My mum is a teacher. My aunt works in the zoo. I want to do a job one day. Now my job is to play.",
+   "audio": "",
+   "sort": 12
+  },
+  {
+   "id": "u8-p124-b23-3",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s4",
+   "section_name": "课外阅读提优（一）",
+   "page": 124,
+   "block_no": "（一）",
+   "block_title": "阅读名片，选择正确的答案。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "______ is a flight attendant.",
+   "options": [
+    {
+     "key": "A",
+     "text": "John"
+    },
+    {
+     "key": "B",
+     "text": "Tina"
+    },
+    {
+     "key": "C",
+     "text": "George"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "Name: John\nAge: 50\nOccupation: doctor\nHobby: singing\n\nName: Tina\nAge: 27\nOccupation: flight attendant\nHobby: dancing\n\nName: George\nAge: 47\nOccupation: farmer\nHobby: horse racing",
+   "audio": "",
+   "sort": 13
+  },
+  {
+   "id": "u8-p125-b27-3",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s4",
+   "section_name": "课外阅读提优（二）",
+   "page": 125,
+   "block_no": "二",
+   "block_title": "阅读短文，选出正确的答案。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "I'm ______ now.",
+   "options": [
+    {
+     "key": "A",
+     "text": "a teacher"
+    },
+    {
+     "key": "B",
+     "text": "a student"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "My mum is a teacher. My aunt works in the zoo. I want to do a job one day. Now my job is to play.",
+   "audio": "",
+   "sort": 14
+  },
+  {
+   "id": "u8-p124-b23-4",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s4",
+   "section_name": "课外阅读提优（一）",
+   "page": 124,
+   "block_no": "（一）",
+   "block_title": "阅读名片，选择正确的答案。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "John is a ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "doctor"
+    },
+    {
+     "key": "B",
+     "text": "farmer"
+    },
+    {
+     "key": "C",
+     "text": "worker"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "Name: John\nAge: 50\nOccupation: doctor\nHobby: singing\n\nName: Tina\nAge: 27\nOccupation: flight attendant\nHobby: dancing\n\nName: George\nAge: 47\nOccupation: farmer\nHobby: horse racing",
+   "audio": "",
+   "sort": 15
+  },
+  {
    "id": "u8-p127-b35-1",
    "unit_id": "u8",
    "unit_no": 8,
@@ -374,7 +626,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 9
+   "sort": 16
   },
   {
    "id": "u8-p127-b35-2",
@@ -406,7 +658,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 10
+   "sort": 17
   },
   {
    "id": "u8-p127-b35-3",
@@ -438,7 +690,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 11
+   "sort": 18
   },
   {
    "id": "u8-p127-b35-4",
@@ -470,7 +722,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 12
+   "sort": 19
   },
   {
    "id": "u8-p130-b43-1",
@@ -514,7 +766,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 13
+   "sort": 20
   },
   {
    "id": "u8-p130-b43-2",
@@ -558,7 +810,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 14
+   "sort": 21
   },
   {
    "id": "u8-p130-b44-2",
@@ -594,7 +846,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 15
+   "sort": 22
   },
   {
    "id": "u8-p130-b43-3",
@@ -638,7 +890,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 16
+   "sort": 23
   },
   {
    "id": "u8-p130-b44-3",
@@ -674,7 +926,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 17
+   "sort": 24
   },
   {
    "id": "u8-p130-b43-4",
@@ -718,7 +970,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 18
+   "sort": 25
   },
   {
    "id": "u8-p130-b44-4",
@@ -754,7 +1006,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 19
+   "sort": 26
   },
   {
    "id": "u8-p130-b43-5",
@@ -798,7 +1050,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 20
+   "sort": 27
   },
   {
    "id": "u8-p130-b44-5",
@@ -834,7 +1086,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 21
+   "sort": 28
   }
  ]
 }
