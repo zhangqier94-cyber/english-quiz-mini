@@ -4,13 +4,13 @@ module.exports = {
   "no": 4,
   "title": "Autumn",
   "subtitle": "译林版二年级上册 · Unit 4",
-  "count": 89
+  "count": 93
  },
  "sections": [
   {
    "id": "u4-s1",
    "name": "课内基础提优（一）",
-   "count": 14
+   "count": 18
   },
   {
    "id": "u4-s2",
@@ -232,6 +232,138 @@ module.exports = {
    "sort": 6
   },
   {
+   "id": "u4-p056-b07-1",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 56,
+   "block_no": "四",
+   "block_title": "听录音，判断所听句子与图意是否相符，相符的写 T，不符的写 F。",
+   "group_id": "g-u4-07",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "1",
+   "stem": "These are apples.",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "T",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "assets/questions/u4-p056-b07-farm.jpg",
+   "passage": "",
+   "audio": "assets/audio/u4-p056-b07.m4a",
+   "sort": 7
+  },
+  {
+   "id": "u4-p056-b07-2",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 56,
+   "block_no": "四",
+   "block_title": "听录音，判断所听句子与图意是否相符，相符的写 T，不符的写 F。",
+   "group_id": "g-u4-07",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "2",
+   "stem": "That is a pig.",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "F",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "assets/questions/u4-p056-b07-farm.jpg",
+   "passage": "",
+   "audio": "assets/audio/u4-p056-b07.m4a",
+   "sort": 8
+  },
+  {
+   "id": "u4-p056-b07-3",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 56,
+   "block_no": "四",
+   "block_title": "听录音，判断所听句子与图意是否相符，相符的写 T，不符的写 F。",
+   "group_id": "g-u4-07",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "3",
+   "stem": "The sheep is white.",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "T",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "assets/questions/u4-p056-b07-farm.jpg",
+   "passage": "",
+   "audio": "assets/audio/u4-p056-b07.m4a",
+   "sort": 9
+  },
+  {
+   "id": "u4-p056-b07-4",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 56,
+   "block_no": "四",
+   "block_title": "听录音，判断所听句子与图意是否相符，相符的写 T，不符的写 F。",
+   "group_id": "g-u4-07",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "4",
+   "stem": "Those are cherries.",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "F",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "assets/questions/u4-p056-b07-farm.jpg",
+   "passage": "",
+   "audio": "assets/audio/u4-p056-b07.m4a",
+   "sort": 10
+  },
+  {
    "id": "u4-p057-b10-1",
    "unit_id": "u4",
    "unit_no": 4,
@@ -269,7 +401,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 7
+   "sort": 11
   },
   {
    "id": "u4-p057-b10-2",
@@ -309,7 +441,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 8
+   "sort": 12
   },
   {
    "id": "u4-p057-b10-3",
@@ -349,7 +481,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 9
+   "sort": 13
   },
   {
    "id": "u4-p057-b10-4",
@@ -389,7 +521,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 10
+   "sort": 14
   },
   {
    "id": "u4-p057-b10-5",
@@ -429,7 +561,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 11
+   "sort": 15
   },
   {
    "id": "u4-p057-b11-1",
@@ -461,7 +593,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 12
+   "sort": 16
   },
   {
    "id": "u4-p057-b11-2",
@@ -493,7 +625,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 13
+   "sort": 17
   },
   {
    "id": "u4-p057-b11-3",
@@ -525,7 +657,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 14
+   "sort": 18
   },
   {
    "id": "u4-p058-b15-1",
@@ -561,7 +693,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p058-b15.m4a",
-   "sort": 15
+   "sort": 19
   },
   {
    "id": "u4-p058-b15-2",
@@ -597,7 +729,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p058-b15.m4a",
-   "sort": 16
+   "sort": 20
   },
   {
    "id": "u4-p058-b15-3",
@@ -633,7 +765,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p058-b15.m4a",
-   "sort": 17
+   "sort": 21
   },
   {
    "id": "u4-p058-b15-4",
@@ -669,7 +801,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p058-b15.m4a",
-   "sort": 18
+   "sort": 22
   },
   {
    "id": "u4-p059-b20-1",
@@ -713,7 +845,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 19
+   "sort": 23
   },
   {
    "id": "u4-p059-b20-2",
@@ -757,7 +889,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 20
+   "sort": 24
   },
   {
    "id": "u4-p059-b20-3",
@@ -801,7 +933,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 21
+   "sort": 25
   },
   {
    "id": "u4-p059-b20-4",
@@ -845,7 +977,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 22
+   "sort": 26
   },
   {
    "id": "u4-p059-b20-5",
@@ -889,7 +1021,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 23
+   "sort": 27
   },
   {
    "id": "u4-p059-b21-1",
@@ -923,7 +1055,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 24
+   "sort": 28
   },
   {
    "id": "u4-p059-b21-2",
@@ -959,7 +1091,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 25
+   "sort": 29
   },
   {
    "id": "u4-p059-b21-3",
@@ -995,7 +1127,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 26
+   "sort": 30
   },
   {
    "id": "u4-p061-b28-1",
@@ -1027,7 +1159,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 27
+   "sort": 31
   },
   {
    "id": "u4-p061-b28-2",
@@ -1059,7 +1191,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 28
+   "sort": 32
   },
   {
    "id": "u4-p061-b28-3",
@@ -1091,7 +1223,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 29
+   "sort": 33
   },
   {
    "id": "u4-p061-b28-4",
@@ -1123,7 +1255,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 30
+   "sort": 34
   },
   {
    "id": "u4-p062-b36-1",
@@ -1159,7 +1291,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p062-b36.m4a",
-   "sort": 31
+   "sort": 35
   },
   {
    "id": "u4-p062-b36-2",
@@ -1195,7 +1327,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p062-b36.m4a",
-   "sort": 32
+   "sort": 36
   },
   {
    "id": "u4-p062-b36-3",
@@ -1231,7 +1363,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p062-b36.m4a",
-   "sort": 33
+   "sort": 37
   },
   {
    "id": "u4-p062-b36-4",
@@ -1267,7 +1399,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p062-b36.m4a",
-   "sort": 34
+   "sort": 38
   },
   {
    "id": "u4-p062-b36-5",
@@ -1303,7 +1435,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p062-b36.m4a",
-   "sort": 35
+   "sort": 39
   },
   {
    "id": "u4-p065-b34-1",
@@ -1339,7 +1471,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p065-b34.m4a",
-   "sort": 36
+   "sort": 40
   },
   {
    "id": "u4-p065-b34-2",
@@ -1375,7 +1507,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p065-b34.m4a",
-   "sort": 37
+   "sort": 41
   },
   {
    "id": "u4-p065-b34-3",
@@ -1411,7 +1543,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p065-b34.m4a",
-   "sort": 38
+   "sort": 42
   },
   {
    "id": "u4-p065-b34-4",
@@ -1447,7 +1579,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p065-b34.m4a",
-   "sort": 39
+   "sort": 43
   },
   {
    "id": "u4-p065-b34-5",
@@ -1483,7 +1615,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p065-b34.m4a",
-   "sort": 40
+   "sort": 44
   },
   {
    "id": "u4-p066-b38-1",
@@ -1515,7 +1647,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p066-b38.m4a",
-   "sort": 41
+   "sort": 45
   },
   {
    "id": "u4-p066-b38-2",
@@ -1547,7 +1679,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p066-b38.m4a",
-   "sort": 42
+   "sort": 46
   },
   {
    "id": "u4-p066-b38-3",
@@ -1579,7 +1711,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p066-b38.m4a",
-   "sort": 43
+   "sort": 47
   },
   {
    "id": "u4-p066-b38-4",
@@ -1611,7 +1743,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p066-b38.m4a",
-   "sort": 44
+   "sort": 48
   },
   {
    "id": "u4-p066-b38-5",
@@ -1643,7 +1775,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p066-b38.m4a",
-   "sort": 45
+   "sort": 49
   },
   {
    "id": "u4-p066-b39-1",
@@ -1675,7 +1807,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p066-b39.m4a",
-   "sort": 46
+   "sort": 50
   },
   {
    "id": "u4-p066-b39-2",
@@ -1707,7 +1839,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p066-b39.m4a",
-   "sort": 47
+   "sort": 51
   },
   {
    "id": "u4-p066-b39-3",
@@ -1739,7 +1871,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p066-b39.m4a",
-   "sort": 48
+   "sort": 52
   },
   {
    "id": "u4-p066-b39-4",
@@ -1771,7 +1903,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p066-b39.m4a",
-   "sort": 49
+   "sort": 53
   },
   {
    "id": "u4-p066-b39-5",
@@ -1803,7 +1935,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p066-b39.m4a",
-   "sort": 50
+   "sort": 54
   },
   {
    "id": "u4-p066-b40-1",
@@ -1835,7 +1967,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 51
+   "sort": 55
   },
   {
    "id": "u4-p066-b40-2",
@@ -1867,7 +1999,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 52
+   "sort": 56
   },
   {
    "id": "u4-p066-b40-3",
@@ -1899,7 +2031,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 53
+   "sort": 57
   },
   {
    "id": "u4-p066-b40-4",
@@ -1931,7 +2063,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 54
+   "sort": 58
   },
   {
    "id": "u4-p066-b40-5",
@@ -1963,7 +2095,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 55
+   "sort": 59
   },
   {
    "id": "u4-p067-b44-1",
@@ -1999,7 +2131,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 56
+   "sort": 60
   },
   {
    "id": "u4-p067-b44-2",
@@ -2035,7 +2167,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 57
+   "sort": 61
   },
   {
    "id": "u4-p067-b44-3",
@@ -2071,7 +2203,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 58
+   "sort": 62
   },
   {
    "id": "u4-p067-b44-4",
@@ -2107,7 +2239,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 59
+   "sort": 63
   },
   {
    "id": "u4-p067-b44-5",
@@ -2143,7 +2275,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 60
+   "sort": 64
   },
   {
    "id": "u4-p067-b45-1",
@@ -2179,7 +2311,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 61
+   "sort": 65
   },
   {
    "id": "u4-p067-b45-2",
@@ -2215,7 +2347,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 62
+   "sort": 66
   },
   {
    "id": "u4-p067-b45-3",
@@ -2251,7 +2383,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 63
+   "sort": 67
   },
   {
    "id": "u4-p067-b45-4",
@@ -2287,7 +2419,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 64
+   "sort": 68
   },
   {
    "id": "u4-p067-b45-5",
@@ -2323,7 +2455,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 65
+   "sort": 69
   },
   {
    "id": "u4-p068-b46-1",
@@ -2357,7 +2489,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 66
+   "sort": 70
   },
   {
    "id": "u4-p068-b46-2",
@@ -2395,7 +2527,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 67
+   "sort": 71
   },
   {
    "id": "u4-p068-b46-3",
@@ -2431,7 +2563,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 68
+   "sort": 72
   },
   {
    "id": "u4-p068-b46-4",
@@ -2467,7 +2599,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 69
+   "sort": 73
   },
   {
    "id": "u4-p068-b46-5",
@@ -2507,7 +2639,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 70
+   "sort": 74
   },
   {
    "id": "u4-p068-b47-1",
@@ -2540,7 +2672,7 @@ module.exports = {
    "material": "",
    "passage": "Su Hai: I like pears. They're sweet.\nYang Ling: I like pears too. These two pears are for you.\nSu Hai: Thank you.\nBoth: They're so yummy!",
    "audio": "",
-   "sort": 71
+   "sort": 75
   },
   {
    "id": "u4-p068-b47-2",
@@ -2573,7 +2705,7 @@ module.exports = {
    "material": "",
    "passage": "Su Hai: I like pears. They're sweet.\nYang Ling: I like pears too. These two pears are for you.\nSu Hai: Thank you.\nBoth: They're so yummy!",
    "audio": "",
-   "sort": 72
+   "sort": 76
   },
   {
    "id": "u4-p068-b47-3",
@@ -2606,7 +2738,7 @@ module.exports = {
    "material": "",
    "passage": "Su Hai: I like pears. They're sweet.\nYang Ling: I like pears too. These two pears are for you.\nSu Hai: Thank you.\nBoth: They're so yummy!",
    "audio": "",
-   "sort": 73
+   "sort": 77
   },
   {
    "id": "u4-p068-b47-4",
@@ -2639,7 +2771,7 @@ module.exports = {
    "material": "",
    "passage": "Su Hai: I like pears. They're sweet.\nYang Ling: I like pears too. These two pears are for you.\nSu Hai: Thank you.\nBoth: They're so yummy!",
    "audio": "",
-   "sort": 74
+   "sort": 78
   },
   {
    "id": "u4-p068-b47-5",
@@ -2672,7 +2804,7 @@ module.exports = {
    "material": "",
    "passage": "Su Hai: I like pears. They're sweet.\nYang Ling: I like pears too. These two pears are for you.\nSu Hai: Thank you.\nBoth: They're so yummy!",
    "audio": "",
-   "sort": 75
+   "sort": 79
   },
   {
    "id": "u4-p069-b53-1",
@@ -2704,7 +2836,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p069-b53.m4a",
-   "sort": 76
+   "sort": 80
   },
   {
    "id": "u4-p069-b53-2",
@@ -2736,7 +2868,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p069-b53.m4a",
-   "sort": 77
+   "sort": 81
   },
   {
    "id": "u4-p069-b53-3",
@@ -2768,7 +2900,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p069-b53.m4a",
-   "sort": 78
+   "sort": 82
   },
   {
    "id": "u4-p069-b53-4",
@@ -2800,7 +2932,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p069-b53.m4a",
-   "sort": 79
+   "sort": 83
   },
   {
    "id": "u4-p069-b53-5",
@@ -2832,7 +2964,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u4-p069-b53.m4a",
-   "sort": 80
+   "sort": 84
   },
   {
    "id": "u4-p071-b60-1",
@@ -2868,7 +3000,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 81
+   "sort": 85
   },
   {
    "id": "u4-p071-b60-2",
@@ -2904,7 +3036,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 82
+   "sort": 86
   },
   {
    "id": "u4-p071-b60-3",
@@ -2940,7 +3072,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 83
+   "sort": 87
   },
   {
    "id": "u4-p071-b60-4",
@@ -2976,7 +3108,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 84
+   "sort": 88
   },
   {
    "id": "u4-p071-b60-5",
@@ -3012,7 +3144,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 85
+   "sort": 89
   },
   {
    "id": "u4-p071-b62-1",
@@ -3048,7 +3180,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 86
+   "sort": 90
   },
   {
    "id": "u4-p071-b62-2",
@@ -3086,7 +3218,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 87
+   "sort": 91
   },
   {
    "id": "u4-p071-b62-3",
@@ -3122,7 +3254,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 88
+   "sort": 92
   },
   {
    "id": "u4-p071-b62-4",
@@ -3158,7 +3290,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 89
+   "sort": 93
   }
  ]
 }
