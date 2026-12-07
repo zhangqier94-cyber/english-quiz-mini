@@ -23,6 +23,13 @@
       "pages": [
         "pages/quiz/quiz"
       ]
+    },
+    {
+      "root": "package-u4",
+      "name": "u4",
+      "pages": [
+        "pages/quiz/quiz"
+      ]
     }
   ],
   "preloadRule": {
