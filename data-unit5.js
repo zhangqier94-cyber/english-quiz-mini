@@ -4,7 +4,7 @@ module.exports = {
   "no": 5,
   "title": "Have some juice, please!",
   "subtitle": "译林版二年级上册 · Unit 5",
-  "count": 88
+  "count": 97
  },
  "sections": [
   {
@@ -20,7 +20,7 @@ module.exports = {
   {
    "id": "u5-s4",
    "name": "课外阅读提优（一）",
-   "count": 8
+   "count": 13
   },
   {
    "id": "u5-s5",
@@ -30,7 +30,7 @@ module.exports = {
   {
    "id": "u5-s8",
    "name": "Unit 5 提优卷",
-   "count": 36
+   "count": 40
   }
  ],
  "questions": [
@@ -1293,6 +1293,51 @@ module.exports = {
    "sort": 34
   },
   {
+   "id": "u5-p079-b24-1",
+   "section_id": "u5-s4",
+   "section_name": "课外阅读提优（一）",
+   "page": 79,
+   "block_no": "（一）",
+   "block_title": "根据绘本内容，将下列单词、图片和中文意思相连。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "单词 bread 对应的中文意思是？",
+   "options": [
+    {
+     "key": "A",
+     "text": "面包"
+    },
+    {
+     "key": "B",
+     "text": "蛋糕"
+    },
+    {
+     "key": "C",
+     "text": "蜂蜜"
+    },
+    {
+     "key": "D",
+     "text": "果汁"
+    },
+    {
+     "key": "E",
+     "text": "牛奶"
+    }
+   ],
+   "answer": "A",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 35
+  },
+  {
    "id": "u5-p079-b25-2",
    "section_id": "u5-s4",
    "section_name": "课外阅读提优（一）",
@@ -1323,7 +1368,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 35
+   "sort": 36
   },
   {
    "id": "u5-p080-b27-2",
@@ -1360,7 +1405,52 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 36
+   "sort": 37
+  },
+  {
+   "id": "u5-p079-b24-2",
+   "section_id": "u5-s4",
+   "section_name": "课外阅读提优（一）",
+   "page": 79,
+   "block_no": "（一）",
+   "block_title": "根据绘本内容，将下列单词、图片和中文意思相连。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "单词 cake 对应的中文意思是？",
+   "options": [
+    {
+     "key": "A",
+     "text": "面包"
+    },
+    {
+     "key": "B",
+     "text": "蛋糕"
+    },
+    {
+     "key": "C",
+     "text": "蜂蜜"
+    },
+    {
+     "key": "D",
+     "text": "果汁"
+    },
+    {
+     "key": "E",
+     "text": "牛奶"
+    }
+   ],
+   "answer": "B",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 38
   },
   {
    "id": "u5-p079-b25-3",
@@ -1393,7 +1483,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 37
+   "sort": 39
   },
   {
    "id": "u5-p080-b27-3",
@@ -1430,7 +1520,52 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 38
+   "sort": 40
+  },
+  {
+   "id": "u5-p079-b24-3",
+   "section_id": "u5-s4",
+   "section_name": "课外阅读提优（一）",
+   "page": 79,
+   "block_no": "（一）",
+   "block_title": "根据绘本内容，将下列单词、图片和中文意思相连。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "单词 honey 对应的中文意思是？",
+   "options": [
+    {
+     "key": "A",
+     "text": "面包"
+    },
+    {
+     "key": "B",
+     "text": "蛋糕"
+    },
+    {
+     "key": "C",
+     "text": "蜂蜜"
+    },
+    {
+     "key": "D",
+     "text": "果汁"
+    },
+    {
+     "key": "E",
+     "text": "牛奶"
+    }
+   ],
+   "answer": "C",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 41
   },
   {
    "id": "u5-p079-b25-4",
@@ -1463,7 +1598,52 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 39
+   "sort": 42
+  },
+  {
+   "id": "u5-p079-b24-4",
+   "section_id": "u5-s4",
+   "section_name": "课外阅读提优（一）",
+   "page": 79,
+   "block_no": "（一）",
+   "block_title": "根据绘本内容，将下列单词、图片和中文意思相连。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "单词 juice 对应的中文意思是？",
+   "options": [
+    {
+     "key": "A",
+     "text": "面包"
+    },
+    {
+     "key": "B",
+     "text": "蛋糕"
+    },
+    {
+     "key": "C",
+     "text": "蜂蜜"
+    },
+    {
+     "key": "D",
+     "text": "果汁"
+    },
+    {
+     "key": "E",
+     "text": "牛奶"
+    }
+   ],
+   "answer": "D",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 43
   },
   {
    "id": "u5-p079-b25-5",
@@ -1496,7 +1676,52 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 40
+   "sort": 44
+  },
+  {
+   "id": "u5-p079-b24-5",
+   "section_id": "u5-s4",
+   "section_name": "课外阅读提优（一）",
+   "page": 79,
+   "block_no": "（一）",
+   "block_title": "根据绘本内容，将下列单词、图片和中文意思相连。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "单词 milk 对应的中文意思是？",
+   "options": [
+    {
+     "key": "A",
+     "text": "牛奶"
+    },
+    {
+     "key": "B",
+     "text": "面包"
+    },
+    {
+     "key": "C",
+     "text": "蛋糕"
+    },
+    {
+     "key": "D",
+     "text": "蜂蜜"
+    },
+    {
+     "key": "E",
+     "text": "果汁"
+    }
+   ],
+   "answer": "A",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 45
   },
   {
    "id": "u5-p081-b26-1",
@@ -1530,7 +1755,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p081-b26.m4a",
-   "sort": 41
+   "sort": 46
   },
   {
    "id": "u5-p081-b30-1",
@@ -1567,7 +1792,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p081-b30.m4a",
-   "sort": 42
+   "sort": 47
   },
   {
    "id": "u5-p081-b29-1",
@@ -1602,7 +1827,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 43
+   "sort": 48
   },
   {
    "id": "u5-p081-b26-2",
@@ -1636,7 +1861,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p081-b26.m4a",
-   "sort": 44
+   "sort": 49
   },
   {
    "id": "u5-p081-b29-2",
@@ -1671,7 +1896,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 45
+   "sort": 50
   },
   {
    "id": "u5-p081-b30-2",
@@ -1704,7 +1929,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 46
+   "sort": 51
   },
   {
    "id": "u5-p081-b26-3",
@@ -1738,7 +1963,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p081-b26.m4a",
-   "sort": 47
+   "sort": 52
   },
   {
    "id": "u5-p081-b29-3",
@@ -1773,7 +1998,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 48
+   "sort": 53
   },
   {
    "id": "u5-p081-b30-3",
@@ -1806,7 +2031,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 49
+   "sort": 54
   },
   {
    "id": "u5-p081-b26-4",
@@ -1840,7 +2065,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p081-b26.m4a",
-   "sort": 50
+   "sort": 55
   },
   {
    "id": "u5-p081-b29-4",
@@ -1875,7 +2100,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 51
+   "sort": 56
   },
   {
    "id": "u5-p081-b30-4",
@@ -1908,7 +2133,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 52
+   "sort": 57
   },
   {
    "id": "u5-p084-b28-1",
@@ -1945,7 +2170,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p084-b28.m4a",
-   "sort": 53
+   "sort": 58
   },
   {
    "id": "u5-p084-b29-1",
@@ -1982,7 +2207,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p084-b29.m4a",
-   "sort": 54
+   "sort": 59
   },
   {
    "id": "u5-p084-b41-1",
@@ -2018,7 +2243,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p084-b41.m4a",
-   "sort": 55
+   "sort": 60
   },
   {
    "id": "u5-p085-b44-1",
@@ -2050,7 +2275,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p085-b44.m4a",
-   "sort": 56
+   "sort": 61
   },
   {
    "id": "u5-p085-b45-1",
@@ -2095,7 +2320,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 57
+   "sort": 62
   },
   {
    "id": "u5-p085-b46-1",
@@ -2131,7 +2356,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 58
+   "sort": 63
   },
   {
    "id": "u5-p086-b48-1",
@@ -2167,7 +2392,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 59
+   "sort": 64
   },
   {
    "id": "u5-p087-b49-1",
@@ -2200,7 +2425,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 60
+   "sort": 65
   },
   {
    "id": "u5-p084-b42-1",
@@ -2233,7 +2458,48 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 61
+   "sort": 66
+  },
+  {
+   "id": "u5-p085-b49-1",
+   "section_id": "u5-s8",
+   "section_name": "Unit 5 提优卷",
+   "page": 85,
+   "block_no": "七",
+   "block_title": "看图，写出正确的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "看图，选出正确的拼写。",
+   "options": [
+    {
+     "key": "A",
+     "text": "sandwich"
+    },
+    {
+     "key": "B",
+     "text": "sandwhich"
+    },
+    {
+     "key": "C",
+     "text": "sandwichh"
+    },
+    {
+     "key": "D",
+     "text": "sandwch"
+    }
+   ],
+   "answer": "A",
+   "passage": "",
+   "audio": "",
+   "material": "assets/questions/u5-p085-b45-1.jpg",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 67
   },
   {
    "id": "u5-p084-b41-2",
@@ -2269,7 +2535,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p084-b41.m4a",
-   "sort": 62
+   "sort": 68
   },
   {
    "id": "u5-p085-b44-2",
@@ -2301,7 +2567,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p085-b44.m4a",
-   "sort": 63
+   "sort": 69
   },
   {
    "id": "u5-p085-b45-2",
@@ -2346,7 +2612,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 64
+   "sort": 70
   },
   {
    "id": "u5-p085-b46-2",
@@ -2382,7 +2648,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 65
+   "sort": 71
   },
   {
    "id": "u5-p086-b48-2",
@@ -2418,7 +2684,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 66
+   "sort": 72
   },
   {
    "id": "u5-p087-b49-2",
@@ -2451,7 +2717,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 67
+   "sort": 73
   },
   {
    "id": "u5-p084-b42-2",
@@ -2484,7 +2750,48 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 68
+   "sort": 74
+  },
+  {
+   "id": "u5-p085-b49-2",
+   "section_id": "u5-s8",
+   "section_name": "Unit 5 提优卷",
+   "page": 85,
+   "block_no": "七",
+   "block_title": "看图，写出正确的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "看图，选出正确的拼写。",
+   "options": [
+    {
+     "key": "A",
+     "text": "cupcack"
+    },
+    {
+     "key": "B",
+     "text": "cupcake"
+    },
+    {
+     "key": "C",
+     "text": "cupcak"
+    },
+    {
+     "key": "D",
+     "text": "cupcakee"
+    }
+   ],
+   "answer": "B",
+   "passage": "",
+   "audio": "",
+   "material": "assets/questions/u5-p085-b45-2.jpg",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 75
   },
   {
    "id": "u5-p084-b41-3",
@@ -2520,7 +2827,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p084-b41.m4a",
-   "sort": 69
+   "sort": 76
   },
   {
    "id": "u5-p085-b44-3",
@@ -2552,7 +2859,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p085-b44.m4a",
-   "sort": 70
+   "sort": 77
   },
   {
    "id": "u5-p085-b45-3",
@@ -2597,7 +2904,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 71
+   "sort": 78
   },
   {
    "id": "u5-p085-b46-3",
@@ -2633,7 +2940,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 72
+   "sort": 79
   },
   {
    "id": "u5-p086-b48-3",
@@ -2667,7 +2974,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 73
+   "sort": 80
   },
   {
    "id": "u5-p087-b49-3",
@@ -2700,7 +3007,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 74
+   "sort": 81
   },
   {
    "id": "u5-p084-b42-3",
@@ -2733,7 +3040,48 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 75
+   "sort": 82
+  },
+  {
+   "id": "u5-p085-b49-3",
+   "section_id": "u5-s8",
+   "section_name": "Unit 5 提优卷",
+   "page": 85,
+   "block_no": "七",
+   "block_title": "看图，写出正确的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "看图，选出正确的拼写。",
+   "options": [
+    {
+     "key": "A",
+     "text": "yoghurt"
+    },
+    {
+     "key": "B",
+     "text": "yogrt"
+    },
+    {
+     "key": "C",
+     "text": "yogurt"
+    },
+    {
+     "key": "D",
+     "text": "yogurtt"
+    }
+   ],
+   "answer": "C",
+   "passage": "",
+   "audio": "",
+   "material": "assets/questions/u5-p085-b45-3.jpg",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 83
   },
   {
    "id": "u5-p084-b41-4",
@@ -2769,7 +3117,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p084-b41.m4a",
-   "sort": 76
+   "sort": 84
   },
   {
    "id": "u5-p085-b44-4",
@@ -2801,7 +3149,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p085-b44.m4a",
-   "sort": 77
+   "sort": 85
   },
   {
    "id": "u5-p085-b45-4",
@@ -2846,7 +3194,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 78
+   "sort": 86
   },
   {
    "id": "u5-p085-b46-4",
@@ -2882,7 +3230,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 79
+   "sort": 87
   },
   {
    "id": "u5-p086-b48-4",
@@ -2920,7 +3268,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 80
+   "sort": 88
   },
   {
    "id": "u5-p087-b49-4",
@@ -2953,7 +3301,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 81
+   "sort": 89
   },
   {
    "id": "u5-p084-b42-4",
@@ -2986,7 +3334,48 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 82
+   "sort": 90
+  },
+  {
+   "id": "u5-p085-b49-4",
+   "section_id": "u5-s8",
+   "section_name": "Unit 5 提优卷",
+   "page": 85,
+   "block_no": "七",
+   "block_title": "看图，写出正确的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "看图，选出正确的拼写。",
+   "options": [
+    {
+     "key": "A",
+     "text": "juise"
+    },
+    {
+     "key": "B",
+     "text": "juce"
+    },
+    {
+     "key": "C",
+     "text": "juicee"
+    },
+    {
+     "key": "D",
+     "text": "juice"
+    }
+   ],
+   "answer": "D",
+   "passage": "",
+   "audio": "",
+   "material": "assets/questions/u5-p085-b45-4.jpg",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 91
   },
   {
    "id": "u5-p084-b41-5",
@@ -3022,7 +3411,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p084-b41.m4a",
-   "sort": 83
+   "sort": 92
   },
   {
    "id": "u5-p085-b44-5",
@@ -3054,7 +3443,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "assets/audio/u5-p085-b44.m4a",
-   "sort": 84
+   "sort": 93
   },
   {
    "id": "u5-p085-b45-5",
@@ -3099,7 +3488,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 85
+   "sort": 94
   },
   {
    "id": "u5-p085-b46-5",
@@ -3135,7 +3524,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 86
+   "sort": 95
   },
   {
    "id": "u5-p087-b49-5",
@@ -3168,7 +3557,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 87
+   "sort": 96
   },
   {
    "id": "u5-p084-b42-5",
@@ -3201,7 +3590,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 88
+   "sort": 97
   }
  ]
 }
