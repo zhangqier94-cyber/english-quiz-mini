@@ -4,7 +4,7 @@ module.exports = {
   "no": 5,
   "title": "Have some juice, please!",
   "subtitle": "译林版二年级上册 · Unit 5",
-  "count": 29
+  "count": 39
  },
  "sections": [
   {
@@ -20,7 +20,7 @@ module.exports = {
   {
    "id": "u5-s8",
    "name": "Unit 5 提优卷",
-   "count": 14
+   "count": 24
   }
  ],
  "questions": [
@@ -645,6 +645,391 @@ module.exports = {
    "sort": 15
   },
   {
+   "id": "u5-p085-b44-1",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "section_id": "u5-s8",
+   "section_name": "Unit 5 提优卷",
+   "page": 85,
+   "block_no": "五",
+   "block_title": "听录音，选出合适的答语。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thank you."
+    },
+    {
+     "key": "B",
+     "text": "Snacks, please."
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u5-p085-b44.m4a",
+   "sort": 16
+  },
+  {
+   "id": "u5-p085-b44-2",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "section_id": "u5-s8",
+   "section_name": "Unit 5 提优卷",
+   "page": 85,
+   "block_no": "五",
+   "block_title": "听录音，选出合适的答语。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yogurt, please."
+    },
+    {
+     "key": "B",
+     "text": "I like juice."
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u5-p085-b44.m4a",
+   "sort": 17
+  },
+  {
+   "id": "u5-p085-b44-3",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "section_id": "u5-s8",
+   "section_name": "Unit 5 提优卷",
+   "page": 85,
+   "block_no": "五",
+   "block_title": "听录音，选出合适的答语。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are oranges."
+    },
+    {
+     "key": "B",
+     "text": "It's an orange."
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u5-p085-b44.m4a",
+   "sort": 18
+  },
+  {
+   "id": "u5-p085-b44-4",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "section_id": "u5-s8",
+   "section_name": "Unit 5 提优卷",
+   "page": 85,
+   "block_no": "五",
+   "block_title": "听录音，选出合适的答语。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "I like cupcakes."
+    },
+    {
+     "key": "B",
+     "text": "Me too."
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u5-p085-b44.m4a",
+   "sort": 19
+  },
+  {
+   "id": "u5-p085-b44-5",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "section_id": "u5-s8",
+   "section_name": "Unit 5 提优卷",
+   "page": 85,
+   "block_no": "五",
+   "block_title": "听录音，选出合适的答语。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "No. She's my aunt."
+    },
+    {
+     "key": "B",
+     "text": "No. He's my uncle."
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u5-p085-b44.m4a",
+   "sort": 20
+  },
+  {
+   "id": "u5-p085-b45-1",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "section_id": "u5-s8",
+   "section_name": "Unit 5 提优卷",
+   "page": 85,
+   "block_no": "六",
+   "block_title": "听录音，从方框中选择正确的单词补全句子。",
+   "group_id": "g-u5-45",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "1",
+   "stem": "A: Have some ______, please.  B: Thank you.",
+   "options": [
+    {
+     "key": "A",
+     "text": "tarts"
+    },
+    {
+     "key": "B",
+     "text": "juice"
+    },
+    {
+     "key": "C",
+     "text": "cupcakes"
+    },
+    {
+     "key": "D",
+     "text": "yogurt"
+    },
+    {
+     "key": "E",
+     "text": "sandwiches"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 21
+  },
+  {
+   "id": "u5-p085-b45-2",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "section_id": "u5-s8",
+   "section_name": "Unit 5 提优卷",
+   "page": 85,
+   "block_no": "六",
+   "block_title": "听录音，从方框中选择正确的单词补全句子。",
+   "group_id": "g-u5-45",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "2",
+   "stem": "A: What are these?  B: They're ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "tarts"
+    },
+    {
+     "key": "B",
+     "text": "juice"
+    },
+    {
+     "key": "C",
+     "text": "cupcakes"
+    },
+    {
+     "key": "D",
+     "text": "yogurt"
+    },
+    {
+     "key": "E",
+     "text": "sandwiches"
+    }
+   ],
+   "answer": "E",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 22
+  },
+  {
+   "id": "u5-p085-b45-3",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "section_id": "u5-s8",
+   "section_name": "Unit 5 提优卷",
+   "page": 85,
+   "block_no": "六",
+   "block_title": "听录音，从方框中选择正确的单词补全句子。",
+   "group_id": "g-u5-45",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "3",
+   "stem": "A: What are those?  B: They're ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "tarts"
+    },
+    {
+     "key": "B",
+     "text": "juice"
+    },
+    {
+     "key": "C",
+     "text": "cupcakes"
+    },
+    {
+     "key": "D",
+     "text": "yogurt"
+    },
+    {
+     "key": "E",
+     "text": "sandwiches"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 23
+  },
+  {
+   "id": "u5-p085-b45-4",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "section_id": "u5-s8",
+   "section_name": "Unit 5 提优卷",
+   "page": 85,
+   "block_no": "六",
+   "block_title": "听录音，从方框中选择正确的单词补全句子。",
+   "group_id": "g-u5-45",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "4",
+   "stem": "Hello, I'm Lily. I like ______ and ______. (第一个空)",
+   "options": [
+    {
+     "key": "A",
+     "text": "tarts"
+    },
+    {
+     "key": "B",
+     "text": "juice"
+    },
+    {
+     "key": "C",
+     "text": "cupcakes"
+    },
+    {
+     "key": "D",
+     "text": "yogurt"
+    },
+    {
+     "key": "E",
+     "text": "sandwiches"
+    }
+   ],
+   "answer": "D",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 24
+  },
+  {
+   "id": "u5-p085-b45-5",
+   "unit_id": "u5",
+   "unit_no": 5,
+   "section_id": "u5-s8",
+   "section_name": "Unit 5 提优卷",
+   "page": 85,
+   "block_no": "六",
+   "block_title": "听录音，从方框中选择正确的单词补全句子。",
+   "group_id": "g-u5-45",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "5",
+   "stem": "Hello, I'm Lily. I like yogurt and ______. (第二个空)",
+   "options": [
+    {
+     "key": "A",
+     "text": "tarts"
+    },
+    {
+     "key": "B",
+     "text": "juice"
+    },
+    {
+     "key": "C",
+     "text": "cupcakes"
+    },
+    {
+     "key": "D",
+     "text": "yogurt"
+    },
+    {
+     "key": "E",
+     "text": "sandwiches"
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 25
+  },
+  {
    "id": "u5-p085-b46-1",
    "unit_id": "u5",
    "unit_no": 5,
@@ -678,7 +1063,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 16
+   "sort": 26
   },
   {
    "id": "u5-p085-b46-2",
@@ -714,7 +1099,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 17
+   "sort": 27
   },
   {
    "id": "u5-p085-b46-3",
@@ -750,7 +1135,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 18
+   "sort": 28
   },
   {
    "id": "u5-p085-b46-4",
@@ -786,7 +1171,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 19
+   "sort": 29
   },
   {
    "id": "u5-p085-b46-5",
@@ -822,7 +1207,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 20
+   "sort": 30
   },
   {
    "id": "u5-p086-b48-1",
@@ -858,7 +1243,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 21
+   "sort": 31
   },
   {
    "id": "u5-p086-b48-2",
@@ -894,7 +1279,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 22
+   "sort": 32
   },
   {
    "id": "u5-p086-b48-3",
@@ -928,7 +1313,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 23
+   "sort": 33
   },
   {
    "id": "u5-p086-b48-4",
@@ -966,7 +1351,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 24
+   "sort": 34
   },
   {
    "id": "u5-p087-b49-1",
@@ -999,7 +1384,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 25
+   "sort": 35
   },
   {
    "id": "u5-p087-b49-2",
@@ -1032,7 +1417,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 26
+   "sort": 36
   },
   {
    "id": "u5-p087-b49-3",
@@ -1065,7 +1450,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 27
+   "sort": 37
   },
   {
    "id": "u5-p087-b49-4",
@@ -1098,7 +1483,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 28
+   "sort": 38
   },
   {
    "id": "u5-p087-b49-5",
@@ -1131,7 +1516,7 @@ module.exports = {
    "material": "",
    "passage": "A: Good evening, Liu Tao.\nB: Good evening, Yang Ling.\nA: Are these cupcakes?\nB: No, they aren't. They're sandwiches.\nA: Do you like sandwiches?\nB: Yes, I do. How about you?\nA: No. I like tarts. And I like yogurt.",
    "audio": "",
-   "sort": 29
+   "sort": 39
   }
  ]
 }
