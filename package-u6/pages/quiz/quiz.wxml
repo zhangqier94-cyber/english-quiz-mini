@@ -63,8 +63,9 @@
       </view>
 
       <view class="foot">
+        <button wx:if="{{stepError}}" class="primary" bindtap="retryStep">重试这一步</button>
         <button
-          wx:if="{{!groupSubmitted}}"
+          wx:elif="{{!groupSubmitted}}"
           class="primary {{allChosen ? '' : 'off'}}"
           disabled="{{!allChosen}}"
           bindtap="submitGroup"
@@ -161,8 +162,9 @@
       </view>
 
       <view class="foot">
+        <button wx:if="{{stepError}}" class="primary" bindtap="retryStep">重试这一步</button>
         <button
-          wx:if="{{!answered && (current.type === 'ordering' || current.type === 'spelling' || current.type === 'imorder')}}"
+          wx:elif="{{!answered && (current.type === 'ordering' || current.type === 'spelling' || current.type === 'imorder')}}"
           class="primary {{canSubmit ? '' : 'off'}}"
           disabled="{{!canSubmit}}"
           bindtap="confirm"

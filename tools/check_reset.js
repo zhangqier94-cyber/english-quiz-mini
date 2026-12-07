@@ -76,7 +76,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms))
 
   // 2) 写入进度后首页体现
   store['u1-s8'] = { cursor: 19, correct: 10, answered: 19 }
-  await home.refresh()
+  await home.refresh(true)
   const secList = () => home.data.units[0].sections
   const sec8 = secList().find(s => s.id === 'u1-s8')
   if (!sec8 || sec8.done !== 19) probs.push('写入进度后 u1-s8 done 应为 19，实际 ' + (sec8 && sec8.done))

@@ -190,6 +190,8 @@ Page({
   },
 
   async start() {
+    // 先把第一屏画出来，别让 session/进度查询把首屏卡成空卡片
+    this.showStep(0)
     const session = await quiz.getSession()
     this.setData({ logged: !!session })
     let answered = 0
@@ -232,9 +234,14 @@ Page({
         finished: false,
         current: null,
         isGroup: false,
-        stepError: (err && err.message) || String(err)
+        stepError: '这一步没加载出来，点下面的按钮重试；如果还不行，退出重进这个板块。'
       })
     }
+  },
+
+  retryStep() {
+    this.setData({ stepError: '' })
+    this.showStep(this.data.stepIndex)
   },
 
   renderStep(si) {
@@ -552,7 +559,7 @@ Page({
     if (!this.data.logged) return
     quiz.saveProgress(
       this.sectionId,
-      this.doneCount,
+      this.data.stepIndex,
       this.correctCount,
       this.doneCount
     ).catch(() => {})

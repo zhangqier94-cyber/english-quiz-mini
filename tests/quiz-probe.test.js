@@ -15,6 +15,12 @@ const crashes = []
 process.on('unhandledRejection', e => { crashes.push(e && (e.message || String(e))) })
 
 const SECTIONS = ['u1-s1', 'u1-s2', 'u1-s4', 'u1-s5', 'u1-s6', 'u1-s8']
+const ALL_SECTIONS = fs.readdirSync(ROOT)
+  .filter(f => /^data-unit\d+\.js$/.test(f))
+  .reduce((n, f) => n + require(path.join(ROOT, f)).sections.length, 0)
+const ALL_QUESTIONS = fs.readdirSync(ROOT)
+  .filter(f => /^data-unit\d+\.js$/.test(f))
+  .reduce((n, f) => n + require(path.join(ROOT, f)).questions.length, 0)
 
 function openQuiz(section, opts = {}) {
   const wx = makeWx()
@@ -44,14 +50,24 @@ function answerCurrent(page) {
     page.nextStep()
     return 'group'
   }
-  if (d.current && d.current.type === 'ordering') {
-    d.current.answer_tokens.forEach(w => {
-      const i = page.data.poolWords.findIndex(x => x.text.toLowerCase() === w.toLowerCase())
-      page.pickWord({ currentTarget: { dataset: { i } } })
+  if (d.current && ['ordering', 'spelling', 'imorder'].indexOf(d.current.type) >= 0) {
+    const q = d.current
+    let keys
+    if (q.answer_tokens && q.answer_tokens.length) keys = q.answer_tokens
+    else if (q.type === 'spelling') keys = String(q.answer || '').split('')
+    else if (q.type === 'ordering') keys = String(q.answer || '').replace(/[.!?]$/, '').split(/\s+/)
+    else keys = q.answer
+    keys.forEach(k => {
+      const i = page.data.poolWords.findIndex(x => {
+        const key = String(k).toLowerCase()
+        return String(x.image || '').toLowerCase().indexOf(key) >= 0
+          || String(x.text || '').toLowerCase() === key
+      })
+      if (i >= 0) page.pickWord({ currentTarget: { dataset: { i } } })
     })
     page.confirm()
     page.nextStep()
-    return 'ordering'
+    return q.type
   }
   if (d.current) {
     page.choose({ currentTarget: { dataset: { key: d.current.answer } } })
@@ -149,11 +165,12 @@ async function main() {
       p2.pickWord({ currentTarget: { dataset: { i } } })
     }
     const before = p2.data.poolWords.map(w => w.text)
+    const pickedId = p2.data.pickedWords[0].id
     p2.unpickWord({ currentTarget: { dataset: { i: 0 } } })
     const after = p2.data.poolWords.map(w => w.text)
     ok(after.length === before.length + 1, 'C3 取回单词后回到词池', JSON.stringify({ before, after }))
-    ok(p2.data.poolWords[p2.data.poolWords.length - 1].text.toLowerCase() === t2[0].toLowerCase(),
-      'C4 取回的单词被塞到词池末尾（顺序丢失，需确认是否符合预期）', JSON.stringify(after))
+    ok(p2.data.poolWords[0].id === pickedId,
+      'C4 取回的单词插回原位置，词序不丢', JSON.stringify({ first: p2.data.poolWords[0].text, after }))
   } catch (e) { ok(false, 'C 拼句链路跑通', 'throw=' + e.message) }
 
   // ============ D. 分组题 ============
@@ -178,7 +195,7 @@ async function main() {
   } catch (e) { ok(false, 'D 分组链路跑通', 'throw=' + e.message) }
 
   // ============ E. 跑完整章 ============
-  console.log('\n===== E. 整章跑完（u1-s5 听力 5 题）=====')
+  console.log('\n===== E. 整章跑完（u1-s5 听力 6 题）=====')
   try {
     const stub = makeCloud({ session: { user: { id: 'u-test' } }, rows: {} })
     const { page } = openQuiz('u1-s5', { stub })
@@ -192,7 +209,8 @@ async function main() {
     ok(stub.state.saved.length > 0, 'E3 登录态下写入了云端进度', 'upserts=' + stub.state.saved.length + ' logged=' + page.data.logged)
     const last = stub.state.saved[stub.state.saved.length - 1]
     ok(last && last.answered === page.data.total, 'E4 落库 answered 与已答数一致', JSON.stringify(last))
-    ok(last && last.cursor === last.answered, 'E5 cursor 与 answered 同值（字段语义重复）', JSON.stringify({ cursor: last && last.cursor, answered: last && last.answered }))
+    ok(last && typeof last.cursor === 'number' && last.cursor >= 0 && last.cursor < page.steps.length,
+      'E5 cursor 记录当前步骤下标', JSON.stringify({ cursor: last && last.cursor, steps: page.steps.length }))
   } catch (e) { ok(false, 'E 整章链路跑通', 'throw=' + e.message) }
 
   // ============ F. 断点续做 ============
@@ -202,8 +220,14 @@ async function main() {
     const stub = makeCloud({ session: { user: { id: 'u-test' } }, rows: { 'u1-s1': { answered: 6, correct: 6 } } })
     const { page } = openQuiz('u1-s1', { stub })
     await wait(150)
-    ok(page.data.stepIndex === 1, 'F1 已答 6 题 → 从第 2 步继续', '实际 step=' + page.data.stepIndex + ' isGroup=' + page.data.isGroup)
-    ok(page.data.doneCount === 0, 'F2 续做时计数从 0 起（进度条回退，需确认）', 'doneCount=' + page.data.doneCount + ' total=' + page.data.total)
+    let acc = 0, expected = 0
+    for (let k = 0; k < page.steps.length; k += 1) {
+      acc += page.steps[k].questions.length
+      if (acc > 6) { expected = k; break }
+    }
+    ok(page.data.stepIndex === expected, 'F1 已答 6 题 → 从对应步骤继续',
+      '实际 step=' + page.data.stepIndex + ' 预期=' + expected + ' isGroup=' + page.data.isGroup)
+    ok(page.data.doneCount === 6, 'F2 续做时回填已答数，进度条不回退', 'doneCount=' + page.data.doneCount + ' total=' + page.data.total)
 
     // 已答满整章
     const stub2 = makeCloud({ session: { user: { id: 'u-test' } }, rows: { 'u1-s1': { answered: 20, correct: 18 } } })
@@ -220,28 +244,30 @@ async function main() {
     const page = loadPage('pages/index/index.js', { cloudStub: stub, wx: wx.wx })
     page.onShow()
     await wait(150)
-    ok(page.data.loading === false && page.data.sections.length === 6, 'G1 未登录也能列出 6 个章节',
-      'loading=' + page.data.loading + ' n=' + page.data.sections.length)
+    const allSections = (page.data.units || []).reduce((a, u) => a.concat(u.sections), [])
+    ok(page.data.loading === false && allSections.length === ALL_SECTIONS, 'G1 未登录也能列出全部章节',
+      'loading=' + page.data.loading + ' units=' + (page.data.units || []).length + ' n=' + allSections.length)
     ok(page.data.error === '', 'G2 未登录不报错', page.data.error)
-    ok(page.data.totalCount === 94, 'G3 总题数取自 unit.count', 'totalCount=' + page.data.totalCount)
+    ok(page.data.totalCount === ALL_QUESTIONS, 'G3 总题数取自 unit.count', 'totalCount=' + page.data.totalCount)
     page.onStart({ currentTarget: { dataset: { id: 'u1-s1' } } })
     ok(wx.rec.navs[0] === '/package-u1/pages/quiz/quiz?section=u1-s1', 'G4 点击章节跳转正确', wx.rec.navs[0])
   } catch (e) { ok(false, 'G 首页基础链路', 'throw=' + e.message) }
   try {
     const stub = makeCloud({
       session: { user: { id: 'u-test' } },
-      rows: { 'u1-s1': { answered: 10, correct: 8 }, 'u1-s2': { answered: 18, correct: 18 } }
+      rows: { 'u1-s1': { answered: 10, correct: 8 }, 'u1-s2': { answered: 22, correct: 22 } }
     })
     const wx = makeWx()
     const page = loadPage('pages/index/index.js', { cloudStub: stub, wx: wx.wx })
     page.onShow()
     await wait(150)
-    const s1 = page.data.sections.find(s => s.id === 'u1-s1')
-    const s2 = page.data.sections.find(s => s.id === 'u1-s2')
+    const allSections = (page.data.units || []).reduce((a, u) => a.concat(u.sections), [])
+    const s1 = allSections.find(s => s.id === 'u1-s1')
+    const s2 = allSections.find(s => s.id === 'u1-s2')
     ok(s1 && s1.percent === 50 && s1.rate === 80, 'G5 进度百分比/正确率计算', s1 && JSON.stringify(s1))
-    ok(page.data.totalDone === 28, 'G6 总已完成数累加', 'totalDone=' + page.data.totalDone)
+    ok(page.data.totalDone === 32, 'G6 总已完成数累加', 'totalDone=' + page.data.totalDone)
     ok(page.data.user && page.data.user.id === 'u-test', 'G7 登录态透出用户', JSON.stringify(page.data.user))
-    ok(s2 && s2.done === 18 && s2.percent === 100, 'G8 已答满章节显示 100%', s2 && JSON.stringify(s2))
+    ok(s2 && s2.done === 22 && s2.percent === 100, 'G8 已答满章节显示 100%', s2 && JSON.stringify(s2))
   } catch (e) { ok(false, 'G 首页登录态链路', 'throw=' + e.message) }
   try {
     const stub = makeCloud({ session: { user: { id: 'u-test' } }, progressError: true })
@@ -250,7 +276,8 @@ async function main() {
     page.onShow()
     await wait(150)
     ok(page.data.error === '读不到云端进度，请稍后再试', 'G9 读进度失败给出错误提示', page.data.error)
-    ok(page.data.sections.length === 6, 'G10 报错时仍保留章节列表（可点进去练习）', 'n=' + page.data.sections.length)
+    const allSections = (page.data.units || []).reduce((a, u) => a.concat(u.sections), [])
+    ok(allSections.length === ALL_SECTIONS, 'G10 报错时仍保留章节列表（可点进去练习）', 'n=' + allSections.length)
     ok(page.data.loading === false, 'G11 报错后 loading 已收起', 'loading=' + page.data.loading)
   } catch (e) { ok(false, 'G 首页错误态链路', 'throw=' + e.message) }
 
@@ -263,9 +290,9 @@ async function main() {
     slow.cloud.auth.getSession = async () => { await wait(500); return origGet() }
     const { page } = openQuiz('u1-s5', { stub: slow })
     await wait(120)
-    ok(page.data.current === null && page.data.isGroup === false && !page.data.stepError,
-      'H1 登录态首屏需等 session 回来才渲染（慢网下白屏）',
-      JSON.stringify({ current: page.data.current, isGroup: page.data.isGroup, stepError: page.data.stepError }))
+    ok(!!(page.data.current || page.data.isGroup) && !page.data.stepError,
+      'H1 慢网下不等 session 也先渲染首屏',
+      JSON.stringify({ current: !!(page.data.current || page.data.isGroup), stepError: page.data.stepError }))
     await wait(500)
     ok(!!page.data.current || page.data.isGroup, 'H2 session 回来后补上首屏', 'current=' + (page.data.current && page.data.current.id))
   } catch (e) { ok(false, 'H 首屏等待链路', 'throw=' + e.message) }
@@ -277,7 +304,7 @@ async function main() {
     const first = stub.log.filter(l => l.op === 'select').length
     page.onShow(); await wait(150)
     const second = stub.log.filter(l => l.op === 'select').length
-    ok(first === 6, 'H3 首页一次 onShow 打 6 个进度查询', '第一次=' + first + ' 累计=' + second)
+    ok(first === ALL_SECTIONS && second === first, 'H3 回首页复用进度缓存，不重复查云端', '第一次=' + first + ' 累计=' + second)
     ok(page.data.loading === false, 'H4 返回首页会重新置 loading（闪一下）', 'loading=' + page.data.loading)
   } catch (e) { ok(false, 'H 首页请求量', 'throw=' + e.message) }
 

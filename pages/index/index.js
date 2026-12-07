@@ -15,13 +15,24 @@ Page({
   },
 
   onShow() {
-    this.refresh()
+    this.refresh(false)
   },
 
-  async refresh() {
+  async refresh(force = false) {
+    const session = await quiz.getSession()
+    const userKey = session && session.user ? String(session.user.id) : ''
+    // 同一个用户没换登录态时复用上一份进度，避免每次回首页都打一圈查询
+    if (!force && this.progressCache && this.cacheUserKey === userKey) {
+      this.setData({
+        ...this.progressCache,
+        loading: false,
+        error: '',
+        user: session ? session.user : null
+      })
+      return
+    }
     this.setData({ loading: true, error: '' })
     const units = quiz.listUnits()
-    const session = await quiz.getSession()
     let error = ''
 
     for (let i = 0; i < units.length; i += 1) {
@@ -55,6 +66,10 @@ Page({
     const activeUnit = activeId
       ? units.filter(u => u.id === activeId)[0] || null
       : null
+    if (!error) {
+      this.progressCache = { units, activeUnit, totalDone, totalCount }
+      this.cacheUserKey = userKey
+    }
     this.setData({
       units,
       activeUnit,
@@ -84,7 +99,7 @@ Page({
           await quiz.clearProgress(id)
           wx.hideLoading()
           wx.showToast({ title: '已清空', icon: 'success' })
-          setTimeout(() => this.refresh(), 300)
+          setTimeout(() => this.refresh(true), 300)
         } catch (err) {
           wx.hideLoading()
           wx.showToast({ title: '清空失败，请重试', icon: 'none' })
@@ -109,7 +124,7 @@ Page({
           await quiz.clearProgress('')
           wx.hideLoading()
           wx.showToast({ title: '已清空', icon: 'success' })
-          setTimeout(() => this.refresh(), 300)
+          setTimeout(() => this.refresh(true), 300)
         } catch (err) {
           wx.hideLoading()
           wx.showToast({ title: '清空失败，请重试', icon: 'none' })
@@ -144,7 +159,7 @@ Page({
     try {
       const session = await quiz.signInWithWechat()
       this.setData({ loggingIn: false, user: session.user || {} })
-      this.refresh()
+      this.refresh(true)
     } catch (err) {
       const message = err && err.message ? err.message : '登录失败，请重试'
       this.setData({ loggingIn: false, loginError: message })

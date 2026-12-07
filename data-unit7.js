@@ -4,7 +4,7 @@ module.exports = {
   "no": 7,
   "title": "Clean up!",
   "subtitle": "译林版二年级上册 · Unit 7",
-  "count": 96
+  "count": 97
  },
  "sections": [
   {
@@ -15,7 +15,7 @@ module.exports = {
   {
    "id": "u7-s2",
    "name": "课内基础提优（二）",
-   "count": 12
+   "count": 13
   },
   {
    "id": "u7-s3",
@@ -1176,6 +1176,39 @@ module.exports = {
    "sort": 33
   },
   {
+   "id": "u7-p107-b16-1",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "section_id": "u7-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 107,
+   "block_no": "三",
+   "block_title": "听录音，判断下列句子正误。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "They clean the classroom(教室).",
+   "options": [
+    {
+     "key": "T",
+     "text": "正确"
+    },
+    {
+     "key": "F",
+     "text": "错误"
+    }
+   ],
+   "answer": "T",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u7-p107-b16.m4a",
+   "sort": 34
+  },
+  {
    "id": "u7-p107-b15-2",
    "unit_id": "u7",
    "unit_no": 7,
@@ -1206,7 +1239,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b15.m4a",
-   "sort": 34
+   "sort": 35
   },
   {
    "id": "u7-p107-b16-2",
@@ -1239,7 +1272,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b16.m4a",
-   "sort": 35
+   "sort": 36
   },
   {
    "id": "u7-p107-b14-2",
@@ -1279,7 +1312,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 36
+   "sort": 37
   },
   {
    "id": "u7-p107-b15-3",
@@ -1312,7 +1345,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b15.m4a",
-   "sort": 37
+   "sort": 38
   },
   {
    "id": "u7-p107-b16-3",
@@ -1345,7 +1378,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b16.m4a",
-   "sort": 38
+   "sort": 39
   },
   {
    "id": "u7-p107-b14-3",
@@ -1385,7 +1418,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 39
+   "sort": 40
   },
   {
    "id": "u7-p107-b15-4",
@@ -1418,7 +1451,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b15.m4a",
-   "sort": 40
+   "sort": 41
   },
   {
    "id": "u7-p107-b16-4",
@@ -1451,7 +1484,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b16.m4a",
-   "sort": 41
+   "sort": 42
   },
   {
    "id": "u7-p107-b15-5",
@@ -1484,7 +1517,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b15.m4a",
-   "sort": 42
+   "sort": 43
   },
   {
    "id": "u7-p107-b16-5",
@@ -1517,7 +1550,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b16.m4a",
-   "sort": 43
+   "sort": 44
   },
   {
    "id": "u7-p109-b23-1",
@@ -1550,7 +1583,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 44
+   "sort": 45
   },
   {
    "id": "u7-p109-b23-2",
@@ -1583,7 +1616,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 45
+   "sort": 46
   },
   {
    "id": "u7-p109-b23-3",
@@ -1616,7 +1649,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 46
+   "sort": 47
   },
   {
    "id": "u7-p109-b23-4",
@@ -1649,7 +1682,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 47
+   "sort": 48
   },
   {
    "id": "u7-p109-b23-5",
@@ -1682,7 +1715,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 48
+   "sort": 49
   },
   {
    "id": "u7-p110-b27-1",
@@ -1719,7 +1752,7 @@ module.exports = {
    "material": "",
    "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
    "audio": "",
-   "sort": 49
+   "sort": 50
   },
   {
    "id": "u7-p110-b27-2",
@@ -1756,7 +1789,7 @@ module.exports = {
    "material": "",
    "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
    "audio": "",
-   "sort": 50
+   "sort": 51
   },
   {
    "id": "u7-p110-b27-3",
@@ -1793,7 +1826,7 @@ module.exports = {
    "material": "",
    "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
    "audio": "",
-   "sort": 51
+   "sort": 52
   },
   {
    "id": "u7-p110-b27-4",
@@ -1830,7 +1863,7 @@ module.exports = {
    "material": "",
    "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
    "audio": "",
-   "sort": 52
+   "sort": 53
   },
   {
    "id": "u7-p111-b31-1",
@@ -1863,7 +1896,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p111-b31.m4a",
-   "sort": 53
+   "sort": 54
   },
   {
    "id": "u7-p111-b29-1",
@@ -1898,7 +1931,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 54
+   "sort": 55
   },
   {
    "id": "u7-p111-b30-1",
@@ -1936,7 +1969,7 @@ module.exports = {
    "image": "",
    "block_image": "",
    "passage": "",
-   "sort": 55
+   "sort": 56
   },
   {
    "id": "u7-p111-b31-2",
@@ -1969,7 +2002,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p111-b31.m4a",
-   "sort": 56
+   "sort": 57
   },
   {
    "id": "u7-p111-b29-2",
@@ -2004,7 +2037,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 57
+   "sort": 58
   },
   {
    "id": "u7-p111-b31-3",
@@ -2037,7 +2070,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p111-b31.m4a",
-   "sort": 58
+   "sort": 59
   },
   {
    "id": "u7-p111-b29-3",
@@ -2072,7 +2105,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 59
+   "sort": 60
   },
   {
    "id": "u7-p111-b31-4",
@@ -2105,7 +2138,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p111-b31.m4a",
-   "sort": 60
+   "sort": 61
   },
   {
    "id": "u7-p111-b29-4",
@@ -2140,7 +2173,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 61
+   "sort": 62
   },
   {
    "id": "u7-p111-b31-5",
@@ -2173,7 +2206,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p111-b31.m4a",
-   "sort": 62
+   "sort": 63
   },
   {
    "id": "u7-p116-b45-1",
@@ -2209,7 +2242,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 63
+   "sort": 64
   },
   {
    "id": "u7-p117-b47-1",
@@ -2242,7 +2275,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 64
+   "sort": 65
   },
   {
    "id": "u7-p116-b46-1",
@@ -2278,7 +2311,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 65
+   "sort": 66
   },
   {
    "id": "u7-p114-b39-1",
@@ -2313,7 +2346,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 66
+   "sort": 67
   },
   {
    "id": "u7-p114-b40-1",
@@ -2346,7 +2379,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 67
+   "sort": 68
   },
   {
    "id": "u7-p114-b41-1",
@@ -2384,7 +2417,7 @@ module.exports = {
    "image": "",
    "block_image": "",
    "passage": "",
-   "sort": 68
+   "sort": 69
   },
   {
    "id": "u7-p115-b42-1",
@@ -2424,7 +2457,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 69
+   "sort": 70
   },
   {
    "id": "u7-p116-b44-1",
@@ -2457,7 +2490,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 70
+   "sort": 71
   },
   {
    "id": "u7-p116-b45-2",
@@ -2493,7 +2526,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 71
+   "sort": 72
   },
   {
    "id": "u7-p117-b47-2",
@@ -2526,7 +2559,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 72
+   "sort": 73
   },
   {
    "id": "u7-p116-b46-2",
@@ -2566,7 +2599,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 73
+   "sort": 74
   },
   {
    "id": "u7-p114-b39-2",
@@ -2601,7 +2634,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 74
+   "sort": 75
   },
   {
    "id": "u7-p114-b40-2",
@@ -2634,7 +2667,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 75
+   "sort": 76
   },
   {
    "id": "u7-p115-b42-2",
@@ -2674,7 +2707,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 76
+   "sort": 77
   },
   {
    "id": "u7-p116-b44-2",
@@ -2707,7 +2740,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 77
+   "sort": 78
   },
   {
    "id": "u7-p116-b45-3",
@@ -2743,7 +2776,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 78
+   "sort": 79
   },
   {
    "id": "u7-p117-b47-3",
@@ -2776,7 +2809,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 79
+   "sort": 80
   },
   {
    "id": "u7-p116-b46-3",
@@ -2812,7 +2845,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 80
+   "sort": 81
   },
   {
    "id": "u7-p114-b39-3",
@@ -2847,7 +2880,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 81
+   "sort": 82
   },
   {
    "id": "u7-p114-b40-3",
@@ -2880,7 +2913,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 82
+   "sort": 83
   },
   {
    "id": "u7-p115-b42-3",
@@ -2920,7 +2953,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 83
+   "sort": 84
   },
   {
    "id": "u7-p116-b44-3",
@@ -2953,7 +2986,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 84
+   "sort": 85
   },
   {
    "id": "u7-p117-b47-4",
@@ -2986,7 +3019,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 85
+   "sort": 86
   },
   {
    "id": "u7-p116-b46-4",
@@ -3022,7 +3055,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 86
+   "sort": 87
   },
   {
    "id": "u7-p114-b39-4",
@@ -3057,7 +3090,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 87
+   "sort": 88
   },
   {
    "id": "u7-p114-b40-4",
@@ -3090,7 +3123,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 88
+   "sort": 89
   },
   {
    "id": "u7-p115-b42-4",
@@ -3130,7 +3163,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 89
+   "sort": 90
   },
   {
    "id": "u7-p116-b44-4",
@@ -3163,7 +3196,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 90
+   "sort": 91
   },
   {
    "id": "u7-p117-b47-5",
@@ -3196,7 +3229,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 91
+   "sort": 92
   },
   {
    "id": "u7-p116-b46-5",
@@ -3232,7 +3265,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 92
+   "sort": 93
   },
   {
    "id": "u7-p114-b39-5",
@@ -3267,7 +3300,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 93
+   "sort": 94
   },
   {
    "id": "u7-p114-b40-5",
@@ -3300,7 +3333,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 94
+   "sort": 95
   },
   {
    "id": "u7-p115-b42-5",
@@ -3340,7 +3373,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 95
+   "sort": 96
   },
   {
    "id": "u7-p116-b44-5",
@@ -3373,7 +3406,7 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 96
+   "sort": 97
   }
  ]
 }
