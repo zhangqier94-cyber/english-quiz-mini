@@ -1,0 +1,11 @@
+# 依赖
+node_modules/
+miniprogram_npm/
+
+# 编辑器/工具产物
+.workbuddy/
+.wbapp_*.privacy.json
+.DS_Store
+
+# 微信开发者工具本地设置
+project.private.config.json

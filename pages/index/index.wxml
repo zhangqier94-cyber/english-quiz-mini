@@ -1,0 +1,102 @@
+<view class="page">
+  <view class="hero">
+    <view class="kicker">译林版 · 二年级上册</view>
+    <view class="title">英语练习</view>
+    <view class="sub">{{totalCount}} 题 · {{units.length}} 个单元</view>
+  </view>
+
+  <view wx:if="{{loading}}" class="state">正在读取进度…</view>
+
+  <block wx:elif="{{error}}">
+    <view class="state err">{{error}}</view>
+    <button class="ghost" bindtap="refresh">重试</button>
+  </block>
+
+  <block wx:else>
+    <view wx:if="{{totalDone > 0}}" class="overall">
+      <text>已完成 {{totalDone}} / {{totalCount}} 题</text>
+    </view>
+
+    <view
+      class="ucard"
+      wx:for="{{units}}"
+      wx:for-item="u"
+      wx:key="id"
+      data-id="{{u.id}}"
+      bindtap="onOpenUnit"
+    >
+      <view class="ucard-top">
+        <view class="uno">Unit {{u.no}}</view>
+        <view class="uarrow">›</view>
+      </view>
+      <view class="utitle">{{u.title}}</view>
+      <view class="ubar">
+        <view class="ufill" style="width: {{u.count ? (u.doneSum / u.count * 100) : 0}}%"></view>
+      </view>
+      <view class="umeta">
+        <text wx:if="{{u.doneSum > 0}}">已做 {{u.doneSum}} / {{u.count}} 题</text>
+        <text wx:else>{{u.count}} 题 · {{u.sections.length}} 个模块</text>
+      </view>
+    </view>
+  </block>
+
+  <view wx:if="{{sheetOpen}}" class="mask" bindtap="onCloseSheet" catchtouchmove="noop">
+    <view class="sheet" catchtap="noop">
+      <view class="sheet-head">
+        <view class="sheet-uno">Unit {{activeUnit.no}}</view>
+        <view class="sheet-title">{{activeUnit.title}}</view>
+        <view class="sheet-close" bindtap="onCloseSheet">✕</view>
+      </view>
+
+      <scroll-view class="sheet-body" scroll-y>
+        <view
+          class="srow"
+          wx:for="{{activeUnit.sections}}"
+          wx:for-item="item"
+          wx:key="id"
+          data-id="{{item.id}}"
+          bindtap="onStart"
+        >
+          <view class="srow-main">
+            <view class="srow-name">{{item.name}}</view>
+            <view class="srow-bar">
+              <view class="srow-fill" style="width: {{item.percent}}%"></view>
+            </view>
+            <view class="srow-meta">
+              <text wx:if="{{item.done > 0}}">{{item.done}} / {{item.count}} 题 · 正确率 {{item.rate}}%</text>
+              <text wx:else>{{item.count}} 题</text>
+            </view>
+          </view>
+          <view
+            wx:if="{{item.done > 0}}"
+            class="srow-redo"
+            catchtap="onReset"
+            data-id="{{item.id}}"
+            data-name="{{item.name}}"
+          >重做</view>
+        </view>
+      </scroll-view>
+    </view>
+  </view>
+
+  <view class="account">
+    <block wx:if="{{user}}">
+      <view class="acc-line">
+        <view class="dot on"></view>
+        <text>进度已同步到云端</text>
+      </view>
+    </block>
+    <block wx:else>
+      <view class="acc-line">
+        <view class="dot"></view>
+        <text>未登录，练习记录不会保存</text>
+      </view>
+      <button class="ghost" bindtap="onLogin" loading="{{loggingIn}}" disabled="{{loggingIn}}">
+        登录后同步进度
+      </button>
+      <view wx:if="{{loginError}}" class="state err small">{{loginError}}</view>
+    </block>
+
+    <view wx:if="{{user && totalDone > 0}}" class="resetall" bindtap="onResetAll">清空全部练习记录</view>
+  </view>
+</view>

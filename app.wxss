@@ -1,0 +1,17 @@
+page {
+  min-height: 100%;
+  background: #f7f6f3;
+  color: #1c1c1a;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  border-radius: 16rpx;
+  font-size: 30rpx;
+  line-height: 1.4;
+}
+
+button::after {
+  border: none;
+}

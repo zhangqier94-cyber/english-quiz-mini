@@ -1,0 +1,46 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "subpackages": [
+    {
+      "root": "package-u1",
+      "name": "u1",
+      "pages": [
+        "pages/quiz/quiz"
+      ]
+    },
+    {
+      "root": "package-u2",
+      "name": "u2",
+      "pages": [
+        "pages/quiz/quiz"
+      ]
+    },
+    {
+      "root": "package-u3",
+      "name": "u3",
+      "pages": [
+        "pages/quiz/quiz"
+      ]
+    }
+  ],
+  "preloadRule": {
+    "pages/index/index": {
+      "network": "wifi",
+      "packages": [
+        "u1"
+      ]
+    }
+  },
+  "window": {
+    "navigationBarTitleText": "英语练习",
+    "navigationBarBackgroundColor": "#f7f6f3",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f7f6f3",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}
