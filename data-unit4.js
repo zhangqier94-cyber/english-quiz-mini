@@ -4,13 +4,13 @@ module.exports = {
   "no": 4,
   "title": "Autumn",
   "subtitle": "译林版二年级上册 · Unit 4",
-  "count": 30
+  "count": 50
  },
  "sections": [
   {
    "id": "u4-s1",
    "name": "课内基础提优（一）",
-   "count": 8
+   "count": 14
   },
   {
    "id": "u4-s2",
@@ -23,12 +23,209 @@ module.exports = {
    "count": 4
   },
   {
+   "id": "u4-s5",
+   "name": "听力专项提优",
+   "count": 5
+  },
+  {
    "id": "u4-s8",
    "name": "Unit 4 提优卷",
-   "count": 10
+   "count": 19
   }
  ],
  "questions": [
+  {
+   "id": "u4-p056-b05-1",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 56,
+   "block_no": "一",
+   "block_title": "听录音，选出你所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "autumn"
+    },
+    {
+     "key": "B",
+     "text": "summer"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p056-b05.m4a",
+   "sort": 1
+  },
+  {
+   "id": "u4-p056-b05-2",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 56,
+   "block_no": "一",
+   "block_title": "听录音，选出你所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "cool"
+    },
+    {
+     "key": "B",
+     "text": "cold"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p056-b05.m4a",
+   "sort": 2
+  },
+  {
+   "id": "u4-p056-b05-3",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 56,
+   "block_no": "一",
+   "block_title": "听录音，选出你所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "these"
+    },
+    {
+     "key": "B",
+     "text": "those"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p056-b05.m4a",
+   "sort": 3
+  },
+  {
+   "id": "u4-p056-b05-4",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 56,
+   "block_no": "一",
+   "block_title": "听录音，选出你所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "red"
+    },
+    {
+     "key": "B",
+     "text": "yellow"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p056-b05.m4a",
+   "sort": 4
+  },
+  {
+   "id": "u4-p056-b05-5",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 56,
+   "block_no": "一",
+   "block_title": "听录音，选出你所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "look"
+    },
+    {
+     "key": "B",
+     "text": "big"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p056-b05.m4a",
+   "sort": 5
+  },
+  {
+   "id": "u4-p056-b05-6",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 56,
+   "block_no": "一",
+   "block_title": "听录音，选出你所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "6",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "potato"
+    },
+    {
+     "key": "B",
+     "text": "pumpkin"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p056-b05.m4a",
+   "sort": 6
+  },
   {
    "id": "u4-p057-b10-1",
    "unit_id": "u4",
@@ -67,7 +264,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 1
+   "sort": 7
   },
   {
    "id": "u4-p057-b10-2",
@@ -107,7 +304,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 2
+   "sort": 8
   },
   {
    "id": "u4-p057-b10-3",
@@ -147,7 +344,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 3
+   "sort": 9
   },
   {
    "id": "u4-p057-b10-4",
@@ -187,7 +384,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 4
+   "sort": 10
   },
   {
    "id": "u4-p057-b10-5",
@@ -227,7 +424,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 5
+   "sort": 11
   },
   {
    "id": "u4-p057-b11-1",
@@ -259,7 +456,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 6
+   "sort": 12
   },
   {
    "id": "u4-p057-b11-2",
@@ -291,7 +488,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 7
+   "sort": 13
   },
   {
    "id": "u4-p057-b11-3",
@@ -323,7 +520,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 8
+   "sort": 14
   },
   {
    "id": "u4-p059-b20-1",
@@ -367,7 +564,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 9
+   "sort": 15
   },
   {
    "id": "u4-p059-b20-2",
@@ -411,7 +608,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 10
+   "sort": 16
   },
   {
    "id": "u4-p059-b20-3",
@@ -455,7 +652,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 11
+   "sort": 17
   },
   {
    "id": "u4-p059-b20-4",
@@ -499,7 +696,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 12
+   "sort": 18
   },
   {
    "id": "u4-p059-b20-5",
@@ -543,7 +740,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 13
+   "sort": 19
   },
   {
    "id": "u4-p059-b21-1",
@@ -577,7 +774,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 14
+   "sort": 20
   },
   {
    "id": "u4-p059-b21-2",
@@ -613,7 +810,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 15
+   "sort": 21
   },
   {
    "id": "u4-p059-b21-3",
@@ -649,7 +846,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 16
+   "sort": 22
   },
   {
    "id": "u4-p061-b28-1",
@@ -681,7 +878,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 17
+   "sort": 23
   },
   {
    "id": "u4-p061-b28-2",
@@ -713,7 +910,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 18
+   "sort": 24
   },
   {
    "id": "u4-p061-b28-3",
@@ -745,7 +942,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 19
+   "sort": 25
   },
   {
    "id": "u4-p061-b28-4",
@@ -777,7 +974,187 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 20
+   "sort": 26
+  },
+  {
+   "id": "u4-p062-b36-1",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s5",
+   "section_name": "听力专项提优",
+   "page": 62,
+   "block_no": "一",
+   "block_title": "听录音，选出所听句子中包含的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "uncle"
+    },
+    {
+     "key": "B",
+     "text": "aunt"
+    },
+    {
+     "key": "C",
+     "text": "cousin"
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p062-b36.m4a",
+   "sort": 27
+  },
+  {
+   "id": "u4-p062-b36-2",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s5",
+   "section_name": "听力专项提优",
+   "page": 62,
+   "block_no": "一",
+   "block_title": "听录音，选出所听句子中包含的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mr"
+    },
+    {
+     "key": "B",
+     "text": "Mrs"
+    },
+    {
+     "key": "C",
+     "text": "Miss"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p062-b36.m4a",
+   "sort": 28
+  },
+  {
+   "id": "u4-p062-b36-3",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s5",
+   "section_name": "听力专项提优",
+   "page": 62,
+   "block_no": "一",
+   "block_title": "听录音，选出所听句子中包含的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "these"
+    },
+    {
+     "key": "B",
+     "text": "those"
+    },
+    {
+     "key": "C",
+     "text": "this"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p062-b36.m4a",
+   "sort": 29
+  },
+  {
+   "id": "u4-p062-b36-4",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s5",
+   "section_name": "听力专项提优",
+   "page": 62,
+   "block_no": "一",
+   "block_title": "听录音，选出所听句子中包含的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "apple"
+    },
+    {
+     "key": "B",
+     "text": "apples"
+    },
+    {
+     "key": "C",
+     "text": "pear"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p062-b36.m4a",
+   "sort": 30
+  },
+  {
+   "id": "u4-p062-b36-5",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s5",
+   "section_name": "听力专项提优",
+   "page": 62,
+   "block_no": "一",
+   "block_title": "听录音，选出所听句子中包含的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "have"
+    },
+    {
+     "key": "B",
+     "text": "has"
+    },
+    {
+     "key": "C",
+     "text": "hamster"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p062-b36.m4a",
+   "sort": 31
   },
   {
    "id": "u4-p067-b44-1",
@@ -813,7 +1190,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 21
+   "sort": 32
   },
   {
    "id": "u4-p067-b44-2",
@@ -849,7 +1226,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 22
+   "sort": 33
   },
   {
    "id": "u4-p067-b44-3",
@@ -885,7 +1262,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 23
+   "sort": 34
   },
   {
    "id": "u4-p067-b44-4",
@@ -921,7 +1298,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 24
+   "sort": 35
   },
   {
    "id": "u4-p067-b44-5",
@@ -957,7 +1334,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 25
+   "sort": 36
   },
   {
    "id": "u4-p068-b46-1",
@@ -991,7 +1368,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 26
+   "sort": 37
   },
   {
    "id": "u4-p068-b46-2",
@@ -1029,7 +1406,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 27
+   "sort": 38
   },
   {
    "id": "u4-p068-b46-3",
@@ -1065,7 +1442,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 28
+   "sort": 39
   },
   {
    "id": "u4-p068-b46-4",
@@ -1101,7 +1478,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 29
+   "sort": 40
   },
   {
    "id": "u4-p068-b46-5",
@@ -1141,7 +1518,333 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 30
+   "sort": 41
+  },
+  {
+   "id": "u4-p071-b60-1",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 71,
+   "block_no": "七",
+   "block_title": "找出每组单词中不同类的一项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "brown"
+    },
+    {
+     "key": "B",
+     "text": "white"
+    },
+    {
+     "key": "C",
+     "text": "happy"
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 42
+  },
+  {
+   "id": "u4-p071-b60-2",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 71,
+   "block_no": "七",
+   "block_title": "找出每组单词中不同类的一项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "tail"
+    },
+    {
+     "key": "B",
+     "text": "tall"
+    },
+    {
+     "key": "C",
+     "text": "neck"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 43
+  },
+  {
+   "id": "u4-p071-b60-3",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 71,
+   "block_no": "七",
+   "block_title": "找出每组单词中不同类的一项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "book"
+    },
+    {
+     "key": "B",
+     "text": "walk"
+    },
+    {
+     "key": "C",
+     "text": "pencil"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 44
+  },
+  {
+   "id": "u4-p071-b60-4",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 71,
+   "block_no": "七",
+   "block_title": "找出每组单词中不同类的一项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "cat"
+    },
+    {
+     "key": "B",
+     "text": "tiger"
+    },
+    {
+     "key": "C",
+     "text": "cousin"
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 45
+  },
+  {
+   "id": "u4-p071-b60-5",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 71,
+   "block_no": "七",
+   "block_title": "找出每组单词中不同类的一项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "apple"
+    },
+    {
+     "key": "B",
+     "text": "carrot"
+    },
+    {
+     "key": "C",
+     "text": "pumpkin"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 46
+  },
+  {
+   "id": "u4-p071-b62-1",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 71,
+   "block_no": "九",
+   "block_title": "将下列单词连成正确的一句话。",
+   "group_id": "",
+   "type": "ordering",
+   "type_label": "连词成句",
+   "no": "1",
+   "stem": "将下列单词连成正确的一句话。",
+   "tokens": [
+    "is",
+    "my",
+    "she",
+    "aunt"
+   ],
+   "punct": ".",
+   "answer_tokens": [
+    "she",
+    "is",
+    "my",
+    "aunt"
+   ],
+   "options": [],
+   "answer": "She is my aunt.",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 47
+  },
+  {
+   "id": "u4-p071-b62-2",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 71,
+   "block_no": "九",
+   "block_title": "将下列单词连成正确的一句话。",
+   "group_id": "",
+   "type": "ordering",
+   "type_label": "连词成句",
+   "no": "2",
+   "stem": "将下列单词连成正确的一句话。",
+   "tokens": [
+    "love",
+    "eat",
+    "I",
+    "to",
+    "pumpkins"
+   ],
+   "punct": ".",
+   "answer_tokens": [
+    "i",
+    "love",
+    "to",
+    "eat",
+    "pumpkins"
+   ],
+   "options": [],
+   "answer": "I love to eat pumpkins.",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 48
+  },
+  {
+   "id": "u4-p071-b62-3",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 71,
+   "block_no": "九",
+   "block_title": "将下列单词连成正确的一句话。",
+   "group_id": "",
+   "type": "ordering",
+   "type_label": "连词成句",
+   "no": "3",
+   "stem": "将下列单词连成正确的一句话。",
+   "tokens": [
+    "have",
+    "a",
+    "I",
+    "hamster"
+   ],
+   "punct": ".",
+   "answer_tokens": [
+    "i",
+    "have",
+    "a",
+    "hamster"
+   ],
+   "options": [],
+   "answer": "I have a hamster.",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 49
+  },
+  {
+   "id": "u4-p071-b62-4",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 71,
+   "block_no": "九",
+   "block_title": "将下列单词连成正确的一句话。",
+   "group_id": "",
+   "type": "ordering",
+   "type_label": "连词成句",
+   "no": "4",
+   "stem": "将下列单词连成正确的一句话。",
+   "tokens": [
+    "are",
+    "yellow",
+    "those",
+    "pears"
+   ],
+   "punct": ".",
+   "answer_tokens": [
+    "those",
+    "pears",
+    "are",
+    "yellow"
+   ],
+   "options": [],
+   "answer": "Those pears are yellow.",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 50
   }
  ]
 }
