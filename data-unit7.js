@@ -4,18 +4,18 @@ module.exports = {
   "no": 7,
   "title": "Clean up!",
   "subtitle": "译林版二年级上册 · Unit 7",
-  "count": 57
+  "count": 91
  },
  "sections": [
   {
    "id": "u7-s1",
    "name": "课内基础提优（一）",
-   "count": 26
+   "count": 31
   },
   {
    "id": "u7-s2",
    "name": "课内基础提优（二）",
-   "count": 9
+   "count": 12
   },
   {
    "id": "u7-s4",
@@ -25,12 +25,12 @@ module.exports = {
   {
    "id": "u7-s5",
    "name": "听力专项提优",
-   "count": 5
+   "count": 10
   },
   {
    "id": "u7-s8",
    "name": "Unit 7 提优卷",
-   "count": 13
+   "count": 34
   }
  ],
  "questions": [
@@ -206,6 +206,41 @@ module.exports = {
    "sort": 5
   },
   {
+   "id": "u7-p108-b19-1",
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 108,
+   "block_no": "五",
+   "block_title": "根据所给句子选择合适的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "Clean the table.",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p108-b19-1A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p108-b19-1B.jpg"
+    }
+   ],
+   "answer": "A",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 6
+  },
+  {
    "id": "u7-p106-b09-2",
    "unit_id": "u7",
    "unit_no": 7,
@@ -243,7 +278,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 6
+   "sort": 7
   },
   {
    "id": "u7-p106-b10-2",
@@ -275,7 +310,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 7
+   "sort": 8
   },
   {
    "id": "u7-p105-b05-2",
@@ -308,7 +343,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p105-b05.m4a",
-   "sort": 8
+   "sort": 9
   },
   {
    "id": "u7-p108-b18-2",
@@ -341,7 +376,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 9
+   "sort": 10
   },
   {
    "id": "u7-p105-b06-2",
@@ -374,7 +409,42 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p105-b06.m4a",
-   "sort": 10
+   "sort": 11
+  },
+  {
+   "id": "u7-p108-b19-2",
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 108,
+   "block_no": "五",
+   "block_title": "根据所给句子选择合适的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "We sing and dance.",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p108-b19-2A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p108-b19-2B.jpg"
+    }
+   ],
+   "answer": "B",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 12
   },
   {
    "id": "u7-p106-b09-3",
@@ -414,7 +484,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 11
+   "sort": 13
   },
   {
    "id": "u7-p106-b10-3",
@@ -446,7 +516,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 12
+   "sort": 14
   },
   {
    "id": "u7-p105-b05-3",
@@ -479,7 +549,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p105-b05.m4a",
-   "sort": 13
+   "sort": 15
   },
   {
    "id": "u7-p108-b18-3",
@@ -512,7 +582,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 14
+   "sort": 16
   },
   {
    "id": "u7-p105-b06-3",
@@ -545,7 +615,42 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p105-b06.m4a",
-   "sort": 15
+   "sort": 17
+  },
+  {
+   "id": "u7-p108-b19-3",
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 108,
+   "block_no": "五",
+   "block_title": "根据所给句子选择合适的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "Let's clean the window.",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p108-b19-3A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p108-b19-3B.jpg"
+    }
+   ],
+   "answer": "A",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 18
   },
   {
    "id": "u7-p106-b09-4",
@@ -585,7 +690,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 16
+   "sort": 19
   },
   {
    "id": "u7-p105-b05-4",
@@ -618,7 +723,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p105-b05.m4a",
-   "sort": 17
+   "sort": 20
   },
   {
    "id": "u7-p108-b18-4",
@@ -651,7 +756,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "",
-   "sort": 18
+   "sort": 21
   },
   {
    "id": "u7-p105-b06-4",
@@ -684,7 +789,42 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p105-b06.m4a",
-   "sort": 19
+   "sort": 22
+  },
+  {
+   "id": "u7-p108-b19-4",
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 108,
+   "block_no": "五",
+   "block_title": "根据所给句子选择合适的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "Look at the armchair.",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p108-b19-4A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p108-b19-4B.jpg"
+    }
+   ],
+   "answer": "A",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 23
   },
   {
    "id": "u7-p106-b09-5",
@@ -724,7 +864,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 20
+   "sort": 24
   },
   {
    "id": "u7-p105-b05-5",
@@ -757,7 +897,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p105-b05.m4a",
-   "sort": 21
+   "sort": 25
   },
   {
    "id": "u7-p105-b06-5",
@@ -790,7 +930,40 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p105-b06.m4a",
-   "sort": 22
+   "sort": 26
+  },
+  {
+   "id": "u7-p108-b18-5",
+   "section_id": "u7-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 108,
+   "block_no": "四",
+   "block_title": "根据句意或图片选出正确的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "Clean the ______, please.",
+   "options": [
+    {
+     "key": "A",
+     "text": "chair"
+    },
+    {
+     "key": "B",
+     "text": "chairs"
+    }
+   ],
+   "answer": "B",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 27
   },
   {
    "id": "u7-p105-b05-6",
@@ -823,7 +996,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p105-b05.m4a",
-   "sort": 23
+   "sort": 28
   },
   {
    "id": "u7-p105-b06-6",
@@ -856,7 +1029,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p105-b06.m4a",
-   "sort": 24
+   "sort": 29
   },
   {
    "id": "u7-p105-b05-7",
@@ -889,7 +1062,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p105-b05.m4a",
-   "sort": 25
+   "sort": 30
   },
   {
    "id": "u7-p105-b05-8",
@@ -922,7 +1095,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p105-b05.m4a",
-   "sort": 26
+   "sort": 31
   },
   {
    "id": "u7-p107-b15-1",
@@ -955,7 +1128,47 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b15.m4a",
-   "sort": 27
+   "sort": 32
+  },
+  {
+   "id": "u7-p107-b14-1",
+   "section_id": "u7-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 107,
+   "block_no": "一",
+   "block_title": "听录音，选择与你所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p107-b14-1A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p107-b14-1B.jpg"
+    },
+    {
+     "key": "C",
+     "text": "图片",
+     "image": "assets/questions/u7-p107-b14-1C.jpg"
+    }
+   ],
+   "answer": "A",
+   "passage": "",
+   "audio": "assets/audio/u7-p107-b14.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 33
   },
   {
    "id": "u7-p107-b15-2",
@@ -988,7 +1201,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b15.m4a",
-   "sort": 28
+   "sort": 34
   },
   {
    "id": "u7-p107-b16-2",
@@ -1021,7 +1234,47 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b16.m4a",
-   "sort": 29
+   "sort": 35
+  },
+  {
+   "id": "u7-p107-b14-2",
+   "section_id": "u7-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 107,
+   "block_no": "一",
+   "block_title": "听录音，选择与你所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p107-b14-2A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p107-b14-2B.jpg"
+    },
+    {
+     "key": "C",
+     "text": "图片",
+     "image": "assets/questions/u7-p107-b14-2C.jpg"
+    }
+   ],
+   "answer": "B",
+   "passage": "",
+   "audio": "assets/audio/u7-p107-b14.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 36
   },
   {
    "id": "u7-p107-b15-3",
@@ -1054,7 +1307,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b15.m4a",
-   "sort": 30
+   "sort": 37
   },
   {
    "id": "u7-p107-b16-3",
@@ -1087,7 +1340,47 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b16.m4a",
-   "sort": 31
+   "sort": 38
+  },
+  {
+   "id": "u7-p107-b14-3",
+   "section_id": "u7-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 107,
+   "block_no": "一",
+   "block_title": "听录音，选择与你所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p107-b14-3A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p107-b14-3B.jpg"
+    },
+    {
+     "key": "C",
+     "text": "图片",
+     "image": "assets/questions/u7-p107-b14-3C.jpg"
+    }
+   ],
+   "answer": "C",
+   "passage": "",
+   "audio": "assets/audio/u7-p107-b14.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 39
   },
   {
    "id": "u7-p107-b15-4",
@@ -1120,7 +1413,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b15.m4a",
-   "sort": 32
+   "sort": 40
   },
   {
    "id": "u7-p107-b16-4",
@@ -1153,7 +1446,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b16.m4a",
-   "sort": 33
+   "sort": 41
   },
   {
    "id": "u7-p107-b15-5",
@@ -1186,7 +1479,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b15.m4a",
-   "sort": 34
+   "sort": 42
   },
   {
    "id": "u7-p107-b16-5",
@@ -1219,7 +1512,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p107-b16.m4a",
-   "sort": 35
+   "sort": 43
   },
   {
    "id": "u7-p110-b27-1",
@@ -1256,7 +1549,7 @@ module.exports = {
    "material": "",
    "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
    "audio": "",
-   "sort": 36
+   "sort": 44
   },
   {
    "id": "u7-p110-b27-2",
@@ -1293,7 +1586,7 @@ module.exports = {
    "material": "",
    "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
    "audio": "",
-   "sort": 37
+   "sort": 45
   },
   {
    "id": "u7-p110-b27-3",
@@ -1330,7 +1623,7 @@ module.exports = {
    "material": "",
    "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
    "audio": "",
-   "sort": 38
+   "sort": 46
   },
   {
    "id": "u7-p110-b27-4",
@@ -1367,7 +1660,7 @@ module.exports = {
    "material": "",
    "passage": "If you give a dog a donut. He'll ask for some apple juice to go with it. Then he'll ask for more. When you give him the juice, he'll drink it all up. There won't be any left, so he'll want to make his own.",
    "audio": "",
-   "sort": 39
+   "sort": 47
   },
   {
    "id": "u7-p111-b31-1",
@@ -1400,7 +1693,80 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p111-b31.m4a",
-   "sort": 40
+   "sort": 48
+  },
+  {
+   "id": "u7-p111-b29-1",
+   "section_id": "u7-s5",
+   "section_name": "听力专项提优",
+   "page": 111,
+   "block_no": "一",
+   "block_title": "听录音，选出与你所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p111-b29-1A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p111-b29-1B.jpg"
+    }
+   ],
+   "answer": "B",
+   "passage": "",
+   "audio": "assets/audio/u7-p111-b29.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 49
+  },
+  {
+   "id": "u7-p111-b30-1",
+   "section_id": "u7-s5",
+   "section_name": "听力专项提优",
+   "page": 111,
+   "block_no": "二",
+   "block_title": "听录音，按听到的顺序依次点击图片。",
+   "group_id": "",
+   "type": "imorder",
+   "type_label": "句子排序",
+   "no": "1",
+   "stem": "听录音，按听到的顺序依次点击。",
+   "tokens": [
+    "assets/questions/u7-p111-b30-1.jpg",
+    "assets/questions/u7-p111-b30-2.jpg",
+    "assets/questions/u7-p111-b30-3.jpg",
+    "assets/questions/u7-p111-b30-4.jpg",
+    "assets/questions/u7-p111-b30-5.jpg"
+   ],
+   "punct": "",
+   "answer": [
+    "assets/questions/u7-p111-b30-5.jpg",
+    "assets/questions/u7-p111-b30-4.jpg",
+    "assets/questions/u7-p111-b30-3.jpg",
+    "assets/questions/u7-p111-b30-1.jpg",
+    "assets/questions/u7-p111-b30-2.jpg"
+   ],
+   "options": [],
+   "audio": "assets/audio/u7-p111-b30.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "passage": "",
+   "sort": 50
   },
   {
    "id": "u7-p111-b31-2",
@@ -1433,7 +1799,42 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p111-b31.m4a",
-   "sort": 41
+   "sort": 51
+  },
+  {
+   "id": "u7-p111-b29-2",
+   "section_id": "u7-s5",
+   "section_name": "听力专项提优",
+   "page": 111,
+   "block_no": "一",
+   "block_title": "听录音，选出与你所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p111-b29-2A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p111-b29-2B.jpg"
+    }
+   ],
+   "answer": "B",
+   "passage": "",
+   "audio": "assets/audio/u7-p111-b29.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 52
   },
   {
    "id": "u7-p111-b31-3",
@@ -1466,7 +1867,42 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p111-b31.m4a",
-   "sort": 42
+   "sort": 53
+  },
+  {
+   "id": "u7-p111-b29-3",
+   "section_id": "u7-s5",
+   "section_name": "听力专项提优",
+   "page": 111,
+   "block_no": "一",
+   "block_title": "听录音，选出与你所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p111-b29-3A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p111-b29-3B.jpg"
+    }
+   ],
+   "answer": "B",
+   "passage": "",
+   "audio": "assets/audio/u7-p111-b29.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 54
   },
   {
    "id": "u7-p111-b31-4",
@@ -1499,7 +1935,42 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p111-b31.m4a",
-   "sort": 43
+   "sort": 55
+  },
+  {
+   "id": "u7-p111-b29-4",
+   "section_id": "u7-s5",
+   "section_name": "听力专项提优",
+   "page": 111,
+   "block_no": "一",
+   "block_title": "听录音，选出与你所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p111-b29-4A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p111-b29-4B.jpg"
+    }
+   ],
+   "answer": "B",
+   "passage": "",
+   "audio": "assets/audio/u7-p111-b29.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 56
   },
   {
    "id": "u7-p111-b31-5",
@@ -1532,7 +2003,7 @@ module.exports = {
    "material": "",
    "passage": "",
    "audio": "assets/audio/u7-p111-b31.m4a",
-   "sort": 44
+   "sort": 57
   },
   {
    "id": "u7-p116-b45-1",
@@ -1568,7 +2039,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 45
+   "sort": 58
   },
   {
    "id": "u7-p117-b47-1",
@@ -1601,7 +2072,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 46
+   "sort": 59
   },
   {
    "id": "u7-p116-b46-1",
@@ -1637,7 +2108,186 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 47
+   "sort": 60
+  },
+  {
+   "id": "u7-p114-b39-1",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 114,
+   "block_no": "一",
+   "block_title": "听录音，选择与你所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p114-b39-1A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p114-b39-1B.jpg"
+    }
+   ],
+   "answer": "A",
+   "passage": "",
+   "audio": "assets/audio/u7-p114-b39.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 61
+  },
+  {
+   "id": "u7-p114-b40-1",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 114,
+   "block_no": "二",
+   "block_title": "听录音，判断所听内容与图片是否相符。",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "F",
+   "material": "assets/questions/u7-p114-b40-1.jpg",
+   "audio": "assets/audio/u7-p114-b40.m4a",
+   "passage": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "group_id": "",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 62
+  },
+  {
+   "id": "u7-p114-b41-1",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 114,
+   "block_no": "三",
+   "block_title": "听录音，按听到的顺序依次点击句子。",
+   "group_id": "",
+   "type": "imorder",
+   "type_label": "句子排序",
+   "no": "1",
+   "stem": "听录音，按听到的顺序依次点击。",
+   "tokens": [
+    "Let's clean up!",
+    "Clean the table, please.",
+    "Well done!",
+    "We go to school every day.",
+    "We play games too."
+   ],
+   "punct": "",
+   "answer": [
+    "Well done!",
+    "We play games too.",
+    "Let's clean up!",
+    "Clean the table, please.",
+    "We go to school every day."
+   ],
+   "options": [],
+   "audio": "assets/audio/u7-p114-b41.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "passage": "",
+   "sort": 63
+  },
+  {
+   "id": "u7-p115-b42-1",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 115,
+   "block_no": "四",
+   "block_title": "听录音，选择正确的选项补全句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "There is a pencil on the ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-1A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-1B.jpg"
+    },
+    {
+     "key": "C",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-1C.jpg"
+    }
+   ],
+   "answer": "A",
+   "passage": "",
+   "audio": "assets/audio/u7-p115-b42.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 64
+  },
+  {
+   "id": "u7-p116-b44-1",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 116,
+   "block_no": "六",
+   "block_title": "根据图片提示，选择正确的词补全句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "Clean the ______, please.",
+   "options": [
+    {
+     "key": "A",
+     "text": "table"
+    },
+    {
+     "key": "B",
+     "text": "desk"
+    }
+   ],
+   "answer": "A",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 65
   },
   {
    "id": "u7-p116-b45-2",
@@ -1673,7 +2323,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 48
+   "sort": 66
   },
   {
    "id": "u7-p117-b47-2",
@@ -1706,7 +2356,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 49
+   "sort": 67
   },
   {
    "id": "u7-p116-b46-2",
@@ -1746,7 +2396,148 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 50
+   "sort": 68
+  },
+  {
+   "id": "u7-p114-b39-2",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 114,
+   "block_no": "一",
+   "block_title": "听录音，选择与你所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p114-b39-2A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p114-b39-2B.jpg"
+    }
+   ],
+   "answer": "B",
+   "passage": "",
+   "audio": "assets/audio/u7-p114-b39.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 69
+  },
+  {
+   "id": "u7-p114-b40-2",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 114,
+   "block_no": "二",
+   "block_title": "听录音，判断所听内容与图片是否相符。",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "T",
+   "material": "assets/questions/u7-p114-b40-2.jpg",
+   "audio": "assets/audio/u7-p114-b40.m4a",
+   "passage": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "group_id": "",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 70
+  },
+  {
+   "id": "u7-p115-b42-2",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 115,
+   "block_no": "四",
+   "block_title": "听录音，选择正确的选项补全句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "Let's ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-2A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-2B.jpg"
+    },
+    {
+     "key": "C",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-2C.jpg"
+    }
+   ],
+   "answer": "C",
+   "passage": "",
+   "audio": "assets/audio/u7-p115-b42.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 71
+  },
+  {
+   "id": "u7-p116-b44-2",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 116,
+   "block_no": "六",
+   "block_title": "根据图片提示，选择正确的词补全句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "Let me clean the ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "chair"
+    },
+    {
+     "key": "B",
+     "text": "chairs"
+    }
+   ],
+   "answer": "B",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 72
   },
   {
    "id": "u7-p116-b45-3",
@@ -1782,7 +2573,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 51
+   "sort": 73
   },
   {
    "id": "u7-p117-b47-3",
@@ -1815,7 +2606,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 52
+   "sort": 74
   },
   {
    "id": "u7-p116-b46-3",
@@ -1851,7 +2642,148 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 53
+   "sort": 75
+  },
+  {
+   "id": "u7-p114-b39-3",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 114,
+   "block_no": "一",
+   "block_title": "听录音，选择与你所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p114-b39-3A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p114-b39-3B.jpg"
+    }
+   ],
+   "answer": "B",
+   "passage": "",
+   "audio": "assets/audio/u7-p114-b39.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 76
+  },
+  {
+   "id": "u7-p114-b40-3",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 114,
+   "block_no": "二",
+   "block_title": "听录音，判断所听内容与图片是否相符。",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "F",
+   "material": "assets/questions/u7-p114-b40-3.jpg",
+   "audio": "assets/audio/u7-p114-b40.m4a",
+   "passage": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "group_id": "",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 77
+  },
+  {
+   "id": "u7-p115-b42-3",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 115,
+   "block_no": "四",
+   "block_title": "听录音，选择正确的选项补全句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "Clean the ______, please.",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-3A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-3B.jpg"
+    },
+    {
+     "key": "C",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-3C.jpg"
+    }
+   ],
+   "answer": "C",
+   "passage": "",
+   "audio": "assets/audio/u7-p115-b42.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 78
+  },
+  {
+   "id": "u7-p116-b44-3",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 116,
+   "block_no": "六",
+   "block_title": "根据图片提示，选择正确的词补全句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "The ______ is blue.",
+   "options": [
+    {
+     "key": "A",
+     "text": "door"
+    },
+    {
+     "key": "B",
+     "text": "desk"
+    }
+   ],
+   "answer": "A",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 79
   },
   {
    "id": "u7-p117-b47-4",
@@ -1884,7 +2816,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 54
+   "sort": 80
   },
   {
    "id": "u7-p116-b46-4",
@@ -1920,7 +2852,148 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 55
+   "sort": 81
+  },
+  {
+   "id": "u7-p114-b39-4",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 114,
+   "block_no": "一",
+   "block_title": "听录音，选择与你所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p114-b39-4A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p114-b39-4B.jpg"
+    }
+   ],
+   "answer": "A",
+   "passage": "",
+   "audio": "assets/audio/u7-p114-b39.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 82
+  },
+  {
+   "id": "u7-p114-b40-4",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 114,
+   "block_no": "二",
+   "block_title": "听录音，判断所听内容与图片是否相符。",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "T",
+   "material": "assets/questions/u7-p114-b40-4.jpg",
+   "audio": "assets/audio/u7-p114-b40.m4a",
+   "passage": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "group_id": "",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 83
+  },
+  {
+   "id": "u7-p115-b42-4",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 115,
+   "block_no": "四",
+   "block_title": "听录音，选择正确的选项补全句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "Look at my ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-4A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-4B.jpg"
+    },
+    {
+     "key": "C",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-4C.jpg"
+    }
+   ],
+   "answer": "C",
+   "passage": "",
+   "audio": "assets/audio/u7-p115-b42.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 84
+  },
+  {
+   "id": "u7-p116-b44-4",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 116,
+   "block_no": "六",
+   "block_title": "根据图片提示，选择正确的词补全句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "Open the ______, please.",
+   "options": [
+    {
+     "key": "A",
+     "text": "door"
+    },
+    {
+     "key": "B",
+     "text": "window"
+    }
+   ],
+   "answer": "B",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 85
   },
   {
    "id": "u7-p117-b47-5",
@@ -1953,7 +3026,7 @@ module.exports = {
    "material": "",
    "passage": "This is my room. It's big and nice. The window is big and clean. Next to the window, there is a white desk. My books are on the desk. I like reading books.\n\nOutside my window, there are some green trees and colourful flowers. I like my room very much.",
    "audio": "",
-   "sort": 56
+   "sort": 86
   },
   {
    "id": "u7-p116-b46-5",
@@ -1989,7 +3062,148 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 57
+   "sort": 87
+  },
+  {
+   "id": "u7-p114-b39-5",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 114,
+   "block_no": "一",
+   "block_title": "听录音，选择与你所听内容相符的图片。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p114-b39-5A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p114-b39-5B.jpg"
+    }
+   ],
+   "answer": "B",
+   "passage": "",
+   "audio": "assets/audio/u7-p114-b39.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 88
+  },
+  {
+   "id": "u7-p114-b40-5",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 114,
+   "block_no": "二",
+   "block_title": "听录音，判断所听内容与图片是否相符。",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "F",
+   "material": "assets/questions/u7-p114-b40-5.jpg",
+   "audio": "assets/audio/u7-p114-b40.m4a",
+   "passage": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "group_id": "",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 89
+  },
+  {
+   "id": "u7-p115-b42-5",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 115,
+   "block_no": "四",
+   "block_title": "听录音，选择正确的选项补全句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "We can see a ______ on the desk.",
+   "options": [
+    {
+     "key": "A",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-5A.jpg"
+    },
+    {
+     "key": "B",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-5B.jpg"
+    },
+    {
+     "key": "C",
+     "text": "图片",
+     "image": "assets/questions/u7-p115-b42-5C.jpg"
+    }
+   ],
+   "answer": "A",
+   "passage": "",
+   "audio": "assets/audio/u7-p115-b42.m4a",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 90
+  },
+  {
+   "id": "u7-p116-b44-5",
+   "section_id": "u7-s8",
+   "section_name": "Unit 7 提优卷",
+   "page": 116,
+   "block_no": "六",
+   "block_title": "根据图片提示，选择正确的词补全句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "You can ______ with the pencil.",
+   "options": [
+    {
+     "key": "A",
+     "text": "write"
+    },
+    {
+     "key": "B",
+     "text": "read"
+    }
+   ],
+   "answer": "A",
+   "passage": "",
+   "audio": "",
+   "material": "",
+   "unit_id": "u7",
+   "unit_no": 7,
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "sort": 91
   }
  ]
 }
