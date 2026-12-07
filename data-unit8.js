@@ -932,29 +932,12 @@ module.exports = {
    "block_no": "四",
    "block_title": "根据所给提示，在四线三格内写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "4",
    "stem": "I'm a doctor dressed in ___ .（白色）",
-   "options": [
-    {
-     "key": "A",
-     "text": "whtie"
-    },
-    {
-     "key": "B",
-     "text": "whte"
-    },
-    {
-     "key": "C",
-     "text": "whiite"
-    },
-    {
-     "key": "D",
-     "text": "white"
-    }
-   ],
-   "answer": "D",
+   "options": [],
+   "answer": "white",
    "passage": "",
    "audio": "",
    "material": "",
@@ -963,7 +946,14 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 25
+   "sort": 25,
+   "tokens": [
+    "i",
+    "e",
+    "t",
+    "w",
+    "h"
+   ]
   },
   {
    "id": "u8-p120-b02-5",

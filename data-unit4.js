@@ -1601,29 +1601,12 @@ module.exports = {
    "block_no": "四",
    "block_title": "根据所给提示，在四线三格内写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "1",
    "stem": "Those are ___ . I love to eat them.",
-   "options": [
-    {
-     "key": "A",
-     "text": "apples"
-    },
-    {
-     "key": "B",
-     "text": "alpples"
-    },
-    {
-     "key": "C",
-     "text": "apes"
-    },
-    {
-     "key": "D",
-     "text": "apple"
-    }
-   ],
-   "answer": "A",
+   "options": [],
+   "answer": "apples",
    "passage": "",
    "audio": "",
    "material": "",
@@ -1632,7 +1615,15 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 45
+   "sort": 45,
+   "tokens": [
+    "p",
+    "s",
+    "p",
+    "e",
+    "l",
+    "a"
+   ]
   },
   {
    "id": "u4-p058-b15-2",
@@ -1758,29 +1749,12 @@ module.exports = {
    "block_no": "四",
    "block_title": "根据所给提示，在四线三格内写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "2",
    "stem": "What ___ these?",
-   "options": [
-    {
-     "key": "A",
-     "text": "ear"
-    },
-    {
-     "key": "B",
-     "text": "are"
-    },
-    {
-     "key": "C",
-     "text": "aree"
-    },
-    {
-     "key": "D",
-     "text": "ar"
-    }
-   ],
-   "answer": "B",
+   "options": [],
+   "answer": "are",
    "passage": "",
    "audio": "",
    "material": "",
@@ -1789,7 +1763,12 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 49
+   "sort": 49,
+   "tokens": [
+    "r",
+    "a",
+    "e"
+   ]
   },
   {
    "id": "u4-p058-b15-3",
@@ -1915,29 +1894,12 @@ module.exports = {
    "block_no": "四",
    "block_title": "根据所给提示，在四线三格内写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "3",
    "stem": "They're ___ . They're orange.",
-   "options": [
-    {
-     "key": "A",
-     "text": "orange"
-    },
-    {
-     "key": "B",
-     "text": "oragnes"
-    },
-    {
-     "key": "C",
-     "text": "oranges"
-    },
-    {
-     "key": "D",
-     "text": "orangess"
-    }
-   ],
-   "answer": "C",
+   "options": [],
+   "answer": "oranges",
    "passage": "",
    "audio": "",
    "material": "",
@@ -1946,7 +1908,16 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 53
+   "sort": 53,
+   "tokens": [
+    "e",
+    "s",
+    "r",
+    "g",
+    "o",
+    "a",
+    "n"
+   ]
   },
   {
    "id": "u4-p058-b15-4",
@@ -2036,29 +2007,12 @@ module.exports = {
    "block_no": "四",
    "block_title": "根据所给提示，在四线三格内写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "4",
    "stem": "I like ___ . They're sweet.",
-   "options": [
-    {
-     "key": "A",
-     "text": "pear"
-    },
-    {
-     "key": "B",
-     "text": "praes"
-    },
-    {
-     "key": "C",
-     "text": "pearr"
-    },
-    {
-     "key": "D",
-     "text": "pears"
-    }
-   ],
-   "answer": "D",
+   "options": [],
+   "answer": "pears",
    "passage": "",
    "audio": "",
    "material": "",
@@ -2067,7 +2021,14 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 56
+   "sort": 56,
+   "tokens": [
+    "e",
+    "p",
+    "s",
+    "a",
+    "r"
+   ]
   },
   {
    "id": "u4-p059-b20-5",

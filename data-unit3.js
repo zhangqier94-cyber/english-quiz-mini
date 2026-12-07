@@ -1326,29 +1326,12 @@ module.exports = {
    "block_no": "四",
    "block_title": "根据所给提示，在四线三格内写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "2",
    "stem": "That lion is ___ .（棕色的）",
-   "options": [
-    {
-     "key": "A",
-     "text": "borwn"
-    },
-    {
-     "key": "B",
-     "text": "brown"
-    },
-    {
-     "key": "C",
-     "text": "brwon"
-    },
-    {
-     "key": "D",
-     "text": "browm"
-    }
-   ],
-   "answer": "B",
+   "options": [],
+   "answer": "brown",
    "passage": "",
    "audio": "",
    "material": "",
@@ -1357,7 +1340,14 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 35
+   "sort": 35,
+   "tokens": [
+    "n",
+    "r",
+    "b",
+    "o",
+    "w"
+   ]
   },
   {
    "id": "u3-p044-b20-2",
@@ -1498,29 +1488,12 @@ module.exports = {
    "block_no": "四",
    "block_title": "根据所给提示，在四线三格内写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "3",
    "stem": "The lion has a ___ tail.（长的）",
-   "options": [
-    {
-     "key": "A",
-     "text": "lngo"
-    },
-    {
-     "key": "B",
-     "text": "lonh"
-    },
-    {
-     "key": "C",
-     "text": "long"
-    },
-    {
-     "key": "D",
-     "text": "longg"
-    }
-   ],
-   "answer": "C",
+   "options": [],
+   "answer": "long",
    "passage": "",
    "audio": "",
    "material": "",
@@ -1529,7 +1502,13 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 39
+   "sort": 39,
+   "tokens": [
+    "o",
+    "n",
+    "l",
+    "g"
+   ]
   },
   {
    "id": "u3-p044-b20-3",
@@ -1702,29 +1681,12 @@ module.exports = {
    "block_no": "四",
    "block_title": "根据所给提示，在四线三格内写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "4",
    "stem": "The bear is ___ .",
-   "options": [
-    {
-     "key": "A",
-     "text": "gib"
-    },
-    {
-     "key": "B",
-     "text": "bigg"
-    },
-    {
-     "key": "C",
-     "text": "bigs"
-    },
-    {
-     "key": "D",
-     "text": "big"
-    }
-   ],
-   "answer": "D",
+   "options": [],
+   "answer": "big",
    "passage": "",
    "audio": "",
    "material": "",
@@ -1733,7 +1695,12 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 44
+   "sort": 44,
+   "tokens": [
+    "g",
+    "b",
+    "i"
+   ]
   },
   {
    "id": "u3-p043-b12-5",
@@ -1793,29 +1760,12 @@ module.exports = {
    "block_no": "四",
    "block_title": "根据所给提示，在四线三格内写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "5",
    "stem": "The hamster is ___ .",
-   "options": [
-    {
-     "key": "A",
-     "text": "small"
-    },
-    {
-     "key": "B",
-     "text": "smal"
-    },
-    {
-     "key": "C",
-     "text": "smlla"
-    },
-    {
-     "key": "D",
-     "text": "smali"
-    }
-   ],
-   "answer": "A",
+   "options": [],
+   "answer": "small",
    "passage": "",
    "audio": "",
    "material": "",
@@ -1824,7 +1774,14 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 46
+   "sort": 46,
+   "tokens": [
+    "l",
+    "s",
+    "l",
+    "m",
+    "a"
+   ]
   },
   {
    "id": "u3-p045-b22-1",

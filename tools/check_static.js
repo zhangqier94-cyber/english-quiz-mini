@@ -91,6 +91,21 @@ datasets.forEach(ds => {
 })
 const data = { questions: new Array(qTotal) }
 
+// 6) 拼单词题的字母必须和答案一一对应
+datasets.forEach(ds => {
+  ds.questions.forEach(q => {
+    if (q.type !== 'spelling') return
+    const norm = s => String(s || '').toLowerCase().replace(/[^a-z]/g, '').split('').sort().join('')
+    const answer = norm(q.answer)
+    const tokens = norm((q.tokens || []).join(''))
+    if (!Array.isArray(q.tokens) || !q.tokens.length) {
+      probs.push(q.id + ' 拼单词题缺少字母块')
+    } else if (answer !== tokens) {
+      probs.push(q.id + ' 拼单词题字母与答案不一致：' + (q.tokens || []).join('') + ' / ' + q.answer)
+    }
+  })
+})
+
 console.log('路由 ' + routes.length + ' 个，题目 ' + qTotal + ' 道')
 console.log('问题 ' + probs.length)
 probs.forEach(p => console.log('  x ' + p))

@@ -1058,29 +1058,12 @@ module.exports = {
    "block_no": "四",
    "block_title": "根据所给提示，在四线三格内写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "1",
    "stem": "Let's read and ___ .",
-   "options": [
-    {
-     "key": "A",
-     "text": "write"
-    },
-    {
-     "key": "B",
-     "text": "wirte"
-    },
-    {
-     "key": "C",
-     "text": "writ"
-    },
-    {
-     "key": "D",
-     "text": "writte"
-    }
-   ],
-   "answer": "A",
+   "options": [],
+   "answer": "write",
    "passage": "",
    "audio": "",
    "material": "",
@@ -1089,7 +1072,14 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 30
+   "sort": 30,
+   "tokens": [
+    "w",
+    "t",
+    "e",
+    "r",
+    "i"
+   ]
   },
   {
    "id": "u6-p092-b15-2",
@@ -1168,29 +1158,12 @@ module.exports = {
    "block_no": "四",
    "block_title": "根据所给提示，在四线三格内写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "2",
    "stem": "I am beautiful. I ___ every day.",
-   "options": [
-    {
-     "key": "A",
-     "text": "dacne"
-    },
-    {
-     "key": "B",
-     "text": "dance"
-    },
-    {
-     "key": "C",
-     "text": "danc"
-    },
-    {
-     "key": "D",
-     "text": "dancee"
-    }
-   ],
-   "answer": "B",
+   "options": [],
+   "answer": "dance",
    "passage": "",
    "audio": "",
    "material": "",
@@ -1199,7 +1172,14 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 33
+   "sort": 33,
+   "tokens": [
+    "a",
+    "c",
+    "e",
+    "n",
+    "d"
+   ]
   },
   {
    "id": "u6-p092-b15-3",
@@ -1284,29 +1264,12 @@ module.exports = {
    "block_no": "四",
    "block_title": "根据所给提示，在四线三格内写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "3",
    "stem": "We have fun ___ school.",
-   "options": [
-    {
-     "key": "A",
-     "text": "ta"
-    },
-    {
-     "key": "B",
-     "text": "atte"
-    },
-    {
-     "key": "C",
-     "text": "at"
-    },
-    {
-     "key": "D",
-     "text": "ats"
-    }
-   ],
-   "answer": "C",
+   "options": [],
+   "answer": "at",
    "passage": "",
    "audio": "",
    "material": "",
@@ -1315,7 +1278,11 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 36
+   "sort": 36,
+   "tokens": [
+    "t",
+    "a"
+   ]
   },
   {
    "id": "u6-p092-b15-4",
@@ -1394,29 +1361,12 @@ module.exports = {
    "block_no": "四",
    "block_title": "根据所给提示，在四线三格内写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "4",
    "stem": "—I clean my bedroom every week. —Well ___ !",
-   "options": [
-    {
-     "key": "A",
-     "text": "don"
-    },
-    {
-     "key": "B",
-     "text": "donee"
-    },
-    {
-     "key": "C",
-     "text": "donne"
-    },
-    {
-     "key": "D",
-     "text": "done"
-    }
-   ],
-   "answer": "D",
+   "options": [],
+   "answer": "done",
    "passage": "",
    "audio": "",
    "material": "",
@@ -1425,7 +1375,13 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 39
+   "sort": 39,
+   "tokens": [
+    "d",
+    "o",
+    "e",
+    "n"
+   ]
   },
   {
    "id": "u6-p092-b15-5",

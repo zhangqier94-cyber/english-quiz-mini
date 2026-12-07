@@ -2468,29 +2468,12 @@ module.exports = {
    "block_no": "七",
    "block_title": "看图，写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "1",
-   "stem": "看图，选出正确的拼写。",
-   "options": [
-    {
-     "key": "A",
-     "text": "sandwich"
-    },
-    {
-     "key": "B",
-     "text": "sandwhich"
-    },
-    {
-     "key": "C",
-     "text": "sandwichh"
-    },
-    {
-     "key": "D",
-     "text": "sandwch"
-    }
-   ],
-   "answer": "A",
+   "stem": "看图，按顺序点击字母拼出单词。",
+   "options": [],
+   "answer": "sandwich",
    "passage": "",
    "audio": "",
    "material": "assets/questions/u5-p085-b45-1.jpg",
@@ -2499,7 +2482,17 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 67
+   "sort": 67,
+   "tokens": [
+    "h",
+    "c",
+    "a",
+    "i",
+    "n",
+    "d",
+    "s",
+    "w"
+   ]
   },
   {
    "id": "u5-p084-b41-2",
@@ -2760,29 +2753,12 @@ module.exports = {
    "block_no": "七",
    "block_title": "看图，写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "2",
-   "stem": "看图，选出正确的拼写。",
-   "options": [
-    {
-     "key": "A",
-     "text": "cupcack"
-    },
-    {
-     "key": "B",
-     "text": "cupcake"
-    },
-    {
-     "key": "C",
-     "text": "cupcak"
-    },
-    {
-     "key": "D",
-     "text": "cupcakee"
-    }
-   ],
-   "answer": "B",
+   "stem": "看图，按顺序点击字母拼出单词。",
+   "options": [],
+   "answer": "cupcake",
    "passage": "",
    "audio": "",
    "material": "assets/questions/u5-p085-b45-2.jpg",
@@ -2791,7 +2767,16 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 75
+   "sort": 75,
+   "tokens": [
+    "c",
+    "a",
+    "c",
+    "k",
+    "u",
+    "p",
+    "e"
+   ]
   },
   {
    "id": "u5-p084-b41-3",
@@ -3050,29 +3035,12 @@ module.exports = {
    "block_no": "七",
    "block_title": "看图，写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "3",
-   "stem": "看图，选出正确的拼写。",
-   "options": [
-    {
-     "key": "A",
-     "text": "yoghurt"
-    },
-    {
-     "key": "B",
-     "text": "yogrt"
-    },
-    {
-     "key": "C",
-     "text": "yogurt"
-    },
-    {
-     "key": "D",
-     "text": "yogurtt"
-    }
-   ],
-   "answer": "C",
+   "stem": "看图，按顺序点击字母拼出单词。",
+   "options": [],
+   "answer": "yogurt",
    "passage": "",
    "audio": "",
    "material": "assets/questions/u5-p085-b45-3.jpg",
@@ -3081,7 +3049,15 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 83
+   "sort": 83,
+   "tokens": [
+    "y",
+    "g",
+    "o",
+    "u",
+    "r",
+    "t"
+   ]
   },
   {
    "id": "u5-p084-b41-4",
@@ -3344,29 +3320,12 @@ module.exports = {
    "block_no": "七",
    "block_title": "看图，写出正确的单词。",
    "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
+   "type": "spelling",
+   "type_label": "拼单词",
    "no": "4",
-   "stem": "看图，选出正确的拼写。",
-   "options": [
-    {
-     "key": "A",
-     "text": "juise"
-    },
-    {
-     "key": "B",
-     "text": "juce"
-    },
-    {
-     "key": "C",
-     "text": "juicee"
-    },
-    {
-     "key": "D",
-     "text": "juice"
-    }
-   ],
-   "answer": "D",
+   "stem": "看图，按顺序点击字母拼出单词。",
+   "options": [],
+   "answer": "juice",
    "passage": "",
    "audio": "",
    "material": "assets/questions/u5-p085-b45-4.jpg",
@@ -3375,7 +3334,14 @@ module.exports = {
    "analysis": "",
    "image": "",
    "block_image": "",
-   "sort": 91
+   "sort": 91,
+   "tokens": [
+    "j",
+    "c",
+    "i",
+    "e",
+    "u"
+   ]
   },
   {
    "id": "u5-p084-b41-5",
