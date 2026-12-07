@@ -4,7 +4,7 @@ module.exports = {
   "no": 4,
   "title": "Autumn",
   "subtitle": "译林版二年级上册 · Unit 4",
-  "count": 50
+  "count": 65
  },
  "sections": [
   {
@@ -30,7 +30,12 @@ module.exports = {
   {
    "id": "u4-s8",
    "name": "Unit 4 提优卷",
-   "count": 19
+   "count": 20
+  },
+  {
+   "id": "u4-mid",
+   "name": "期中综合测试卷",
+   "count": 14
   }
  ],
  "questions": [
@@ -1337,6 +1342,186 @@ module.exports = {
    "sort": 36
   },
   {
+   "id": "u4-p067-b45-1",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 67,
+   "block_no": "八",
+   "block_title": "单项选择，选出适合填在横线上的选项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "—What are these?  —______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "It's a pig"
+    },
+    {
+     "key": "B",
+     "text": "They're pink"
+    },
+    {
+     "key": "C",
+     "text": "They're birds"
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 37
+  },
+  {
+   "id": "u4-p067-b45-2",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 67,
+   "block_no": "八",
+   "block_title": "单项选择，选出适合填在横线上的选项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "—I have ______.  —______ big.",
+   "options": [
+    {
+     "key": "A",
+     "text": "a dog; They're"
+    },
+    {
+     "key": "B",
+     "text": "an apple; It's"
+    },
+    {
+     "key": "C",
+     "text": "some cats; It's"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 38
+  },
+  {
+   "id": "u4-p067-b45-3",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 67,
+   "block_no": "八",
+   "block_title": "单项选择，选出适合填在横线上的选项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "I have ______ uncle. He has ______ big orange.",
+   "options": [
+    {
+     "key": "A",
+     "text": "an; a"
+    },
+    {
+     "key": "B",
+     "text": "a; an"
+    },
+    {
+     "key": "C",
+     "text": "an; an"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 39
+  },
+  {
+   "id": "u4-p067-b45-4",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 67,
+   "block_no": "八",
+   "block_title": "单项选择，选出适合填在横线上的选项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "—This is my cousin, Liu Tao.  —______ tall.",
+   "options": [
+    {
+     "key": "A",
+     "text": "It's"
+    },
+    {
+     "key": "B",
+     "text": "She's"
+    },
+    {
+     "key": "C",
+     "text": "He's"
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 40
+  },
+  {
+   "id": "u4-p067-b45-5",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 67,
+   "block_no": "八",
+   "block_title": "单项选择，选出适合填在横线上的选项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "It's ______. It's cool.",
+   "options": [
+    {
+     "key": "A",
+     "text": "spring"
+    },
+    {
+     "key": "B",
+     "text": "autumn"
+    },
+    {
+     "key": "C",
+     "text": "summer"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 41
+  },
+  {
    "id": "u4-p068-b46-1",
    "unit_id": "u4",
    "unit_no": 4,
@@ -1368,7 +1553,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 37
+   "sort": 42
   },
   {
    "id": "u4-p068-b46-2",
@@ -1406,7 +1591,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 38
+   "sort": 43
   },
   {
    "id": "u4-p068-b46-3",
@@ -1442,7 +1627,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 39
+   "sort": 44
   },
   {
    "id": "u4-p068-b46-4",
@@ -1478,7 +1663,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 40
+   "sort": 45
   },
   {
    "id": "u4-p068-b46-5",
@@ -1518,14 +1703,339 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 41
+   "sort": 46
+  },
+  {
+   "id": "u4-p068-b47-1",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 68,
+   "block_no": "十",
+   "block_title": "阅读对话，判断下列句子正（T）误（F）。",
+   "group_id": "g-u4-47",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "1",
+   "stem": "Yang Ling brings some peas.",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "F",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "Su Hai: I like pears. They're sweet.\nYang Ling: I like pears too. These two pears are for you.\nSu Hai: Thank you.\nBoth: They're so yummy!",
+   "audio": "",
+   "sort": 47
+  },
+  {
+   "id": "u4-p068-b47-2",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 68,
+   "block_no": "十",
+   "block_title": "阅读对话，判断下列句子正（T）误（F）。",
+   "group_id": "g-u4-47",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "2",
+   "stem": "Yang Ling has five pears.",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "F",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "Su Hai: I like pears. They're sweet.\nYang Ling: I like pears too. These two pears are for you.\nSu Hai: Thank you.\nBoth: They're so yummy!",
+   "audio": "",
+   "sort": 48
+  },
+  {
+   "id": "u4-p068-b47-3",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 68,
+   "block_no": "十",
+   "block_title": "阅读对话，判断下列句子正（T）误（F）。",
+   "group_id": "g-u4-47",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "3",
+   "stem": "Su Hai likes pears.",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "T",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "Su Hai: I like pears. They're sweet.\nYang Ling: I like pears too. These two pears are for you.\nSu Hai: Thank you.\nBoth: They're so yummy!",
+   "audio": "",
+   "sort": 49
+  },
+  {
+   "id": "u4-p068-b47-4",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 68,
+   "block_no": "十",
+   "block_title": "阅读对话，判断下列句子正（T）误（F）。",
+   "group_id": "g-u4-47",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "4",
+   "stem": "Yang Ling likes pears too.",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "T",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "Su Hai: I like pears. They're sweet.\nYang Ling: I like pears too. These two pears are for you.\nSu Hai: Thank you.\nBoth: They're so yummy!",
+   "audio": "",
+   "sort": 50
+  },
+  {
+   "id": "u4-p068-b47-5",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-s8",
+   "section_name": "Unit 4 提优卷",
+   "page": 68,
+   "block_no": "十",
+   "block_title": "阅读对话，判断下列句子正（T）误（F）。",
+   "group_id": "g-u4-47",
+   "type": "judge",
+   "type_label": "判断",
+   "no": "5",
+   "stem": "These pears are so yummy.",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "T",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "Su Hai: I like pears. They're sweet.\nYang Ling: I like pears too. These two pears are for you.\nSu Hai: Thank you.\nBoth: They're so yummy!",
+   "audio": "",
+   "sort": 51
+  },
+  {
+   "id": "u4-p069-b53-1",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-mid",
+   "section_name": "期中综合测试卷",
+   "page": 69,
+   "block_no": "二",
+   "block_title": "听录音，选出你所听到的句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "She is my cousin."
+    },
+    {
+     "key": "B",
+     "text": "Is she your cousin?"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p069-b53.m4a",
+   "sort": 52
+  },
+  {
+   "id": "u4-p069-b53-2",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-mid",
+   "section_name": "期中综合测试卷",
+   "page": 69,
+   "block_no": "二",
+   "block_title": "听录音，选出你所听到的句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "I have a hamster."
+    },
+    {
+     "key": "B",
+     "text": "I have a rabbit."
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p069-b53.m4a",
+   "sort": 53
+  },
+  {
+   "id": "u4-p069-b53-3",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-mid",
+   "section_name": "期中综合测试卷",
+   "page": 69,
+   "block_no": "二",
+   "block_title": "听录音，选出你所听到的句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "It has a long neck."
+    },
+    {
+     "key": "B",
+     "text": "It has a short tail."
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p069-b53.m4a",
+   "sort": 54
+  },
+  {
+   "id": "u4-p069-b53-4",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-mid",
+   "section_name": "期中综合测试卷",
+   "page": 69,
+   "block_no": "二",
+   "block_title": "听录音，选出你所听到的句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "These are oranges."
+    },
+    {
+     "key": "B",
+     "text": "Those are pumpkins."
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p069-b53.m4a",
+   "sort": 55
+  },
+  {
+   "id": "u4-p069-b53-5",
+   "unit_id": "u4",
+   "unit_no": 4,
+   "section_id": "u4-mid",
+   "section_name": "期中综合测试卷",
+   "page": 69,
+   "block_no": "二",
+   "block_title": "听录音，选出你所听到的句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "What are these?"
+    },
+    {
+     "key": "B",
+     "text": "What is this?"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "assets/audio/u4-p069-b53.m4a",
+   "sort": 56
   },
   {
    "id": "u4-p071-b60-1",
    "unit_id": "u4",
    "unit_no": 4,
-   "section_id": "u4-s8",
-   "section_name": "Unit 4 提优卷",
+   "section_id": "u4-mid",
+   "section_name": "期中综合测试卷",
    "page": 71,
    "block_no": "七",
    "block_title": "找出每组单词中不同类的一项。",
@@ -1554,14 +2064,14 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 42
+   "sort": 57
   },
   {
    "id": "u4-p071-b60-2",
    "unit_id": "u4",
    "unit_no": 4,
-   "section_id": "u4-s8",
-   "section_name": "Unit 4 提优卷",
+   "section_id": "u4-mid",
+   "section_name": "期中综合测试卷",
    "page": 71,
    "block_no": "七",
    "block_title": "找出每组单词中不同类的一项。",
@@ -1590,14 +2100,14 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 43
+   "sort": 58
   },
   {
    "id": "u4-p071-b60-3",
    "unit_id": "u4",
    "unit_no": 4,
-   "section_id": "u4-s8",
-   "section_name": "Unit 4 提优卷",
+   "section_id": "u4-mid",
+   "section_name": "期中综合测试卷",
    "page": 71,
    "block_no": "七",
    "block_title": "找出每组单词中不同类的一项。",
@@ -1626,14 +2136,14 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 44
+   "sort": 59
   },
   {
    "id": "u4-p071-b60-4",
    "unit_id": "u4",
    "unit_no": 4,
-   "section_id": "u4-s8",
-   "section_name": "Unit 4 提优卷",
+   "section_id": "u4-mid",
+   "section_name": "期中综合测试卷",
    "page": 71,
    "block_no": "七",
    "block_title": "找出每组单词中不同类的一项。",
@@ -1662,14 +2172,14 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 45
+   "sort": 60
   },
   {
    "id": "u4-p071-b60-5",
    "unit_id": "u4",
    "unit_no": 4,
-   "section_id": "u4-s8",
-   "section_name": "Unit 4 提优卷",
+   "section_id": "u4-mid",
+   "section_name": "期中综合测试卷",
    "page": 71,
    "block_no": "七",
    "block_title": "找出每组单词中不同类的一项。",
@@ -1698,14 +2208,14 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 46
+   "sort": 61
   },
   {
    "id": "u4-p071-b62-1",
    "unit_id": "u4",
    "unit_no": 4,
-   "section_id": "u4-s8",
-   "section_name": "Unit 4 提优卷",
+   "section_id": "u4-mid",
+   "section_name": "期中综合测试卷",
    "page": 71,
    "block_no": "九",
    "block_title": "将下列单词连成正确的一句话。",
@@ -1734,14 +2244,14 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 47
+   "sort": 62
   },
   {
    "id": "u4-p071-b62-2",
    "unit_id": "u4",
    "unit_no": 4,
-   "section_id": "u4-s8",
-   "section_name": "Unit 4 提优卷",
+   "section_id": "u4-mid",
+   "section_name": "期中综合测试卷",
    "page": 71,
    "block_no": "九",
    "block_title": "将下列单词连成正确的一句话。",
@@ -1772,14 +2282,14 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 48
+   "sort": 63
   },
   {
    "id": "u4-p071-b62-3",
    "unit_id": "u4",
    "unit_no": 4,
-   "section_id": "u4-s8",
-   "section_name": "Unit 4 提优卷",
+   "section_id": "u4-mid",
+   "section_name": "期中综合测试卷",
    "page": 71,
    "block_no": "九",
    "block_title": "将下列单词连成正确的一句话。",
@@ -1808,14 +2318,14 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 49
+   "sort": 64
   },
   {
    "id": "u4-p071-b62-4",
    "unit_id": "u4",
    "unit_no": 4,
-   "section_id": "u4-s8",
-   "section_name": "Unit 4 提优卷",
+   "section_id": "u4-mid",
+   "section_name": "期中综合测试卷",
    "page": 71,
    "block_no": "九",
    "block_title": "将下列单词连成正确的一句话。",
@@ -1844,7 +2354,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 50
+   "sort": 65
   }
  ]
 }
