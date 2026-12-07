@@ -1,0 +1,196 @@
+<view class="page">
+  <block wx:if="{{!finished}}">
+    <view class="top">
+      <view class="counter">{{doneCount}} / {{total}}</view>
+      <view class="bar"><view class="bar-fill" style="width: {{percent}}%"></view></view>
+    </view>
+
+    <view wx:if="{{stepError}}" class="steperr">这一步没能渲染：{{stepError}}</view>
+
+    <block wx:if="{{isGroup}}">
+      <view class="card">
+        <image
+          wx:if="{{groupMaterial}}"
+          class="gmaterial"
+          src="{{groupMaterial}}"
+          mode="widthFix"
+          bindtap="previewGroup"
+        />
+
+        <view wx:if="{{groupHasAudio && audioSupported}}" class="audiobar {{playing ? 'on' : ''}}" bindtap="toggleAudio">
+          <view class="abtn">
+            <view wx:if="{{playing}}" class="pause"><view class="pb"></view><view class="pb"></view></view>
+            <view wx:else class="play"></view>
+          </view>
+          <view class="abody">
+            <view class="atext">{{playing ? '正在播放，再点暂停' : (audioPercent >= 100 ? '听完一遍，点这里重放' : '点这里播放听力')}}</view>
+            <view class="atrack"><view class="afill" style="width: {{audioPercent}}%"></view></view>
+          </view>
+        </view>
+        <view wx:if="{{groupHasAudio && !audioSupported}}" class="audiofallback">
+          <view class="afftext">当前预览环境不能播放音频，用微信打开或发布后即可收听</view>
+        </view>
+
+        <view wx:if="{{groupPassage}}" class="passage">{{groupPassage}}</view>
+        <view wx:if="{{groupSection}}" class="gsec">{{groupSection}}</view>
+        <view class="gtitle">{{groupTitle}}</view>
+
+        <view class="qitem" wx:for="{{groupItems}}" wx:for-item="it" wx:for-index="qi" wx:key="id">
+          <view class="qhead">
+            <text class="qno">{{it.no}}</text>
+            <view class="qbody">
+              <view wx:for="{{it.stemLines}}" wx:key="index" class="qstem">{{item}}</view>
+            </view>
+            <text wx:if="{{groupSubmitted}}" class="qmark {{it.right ? 'ok' : 'bad'}}">{{it.right ? '✓' : '✗'}}</text>
+          </view>
+          <view class="gopts">
+            <view
+              wx:for="{{it.options}}"
+              wx:for-item="op"
+              wx:for-index="oi"
+              wx:key="key"
+              class="gopt {{op.state}}"
+              style="width: calc({{it.optWidth}}% - 12rpx)"
+              data-q="{{qi}}"
+              data-k="{{oi}}"
+              bindtap="chooseGroup"
+            >
+              <image wx:if="{{op.image}}" class="goptimg" src="{{op.image}}" mode="aspectFit" />
+              <text wx:else>{{op.text || op.key}}</text>
+            </view>
+          </view>
+        </view>
+      </view>
+
+      <view class="foot">
+        <button
+          wx:if="{{!groupSubmitted}}"
+          class="primary {{allChosen ? '' : 'off'}}"
+          disabled="{{!allChosen}}"
+          bindtap="submitGroup"
+        >{{allChosen ? '提交本组' : '还有 ' + remaining + ' 题没选'}}</button>
+        <button wx:elif="{{stepIndex + 1 < stepTotal}}" class="primary" bindtap="nextStep">下一题</button>
+        <button wx:else class="primary" bindtap="finish">看结果</button>
+        <view class="tip" wx:if="{{!logged}}">未登录，本单元的进度不会保存</view>
+      </view>
+    </block>
+
+    <block wx:else>
+      <view class="card">
+        <view wx:if="{{groupHasAudio && audioSupported}}" class="audiobar {{playing ? 'on' : ''}}" bindtap="toggleAudio">
+          <view class="abtn">
+            <view wx:if="{{playing}}" class="pause"><view class="pb"></view><view class="pb"></view></view>
+            <view wx:else class="play"></view>
+          </view>
+          <view class="abody">
+            <view class="atext">{{playing ? '正在播放，再点暂停' : (audioPercent >= 100 ? '听完一遍，点这里重放' : '点这里播放听力')}}</view>
+            <view class="atrack"><view class="afill" style="width: {{audioPercent}}%"></view></view>
+          </view>
+        </view>
+        <view wx:if="{{groupHasAudio && !audioSupported}}" class="audiofallback">
+          <view class="afftext">当前预览环境不能播放音频，用微信打开或发布后即可收听</view>
+        </view>
+
+        <image
+          wx:if="{{current.material}}"
+          class="{{current.type === 'spelling' ? 'spellimg' : 'shot'}}"
+          src="{{current.material}}"
+          mode="widthFix"
+          bindtap="preview"
+        />
+        <view wx:if="{{current.material}}" class="zoomtip">点图片可放大</view>
+
+        <view class="label">{{current.type_label}} · {{current.no}}</view>
+        <view class="stem">
+          <view wx:for="{{current.stemLines}}" wx:key="index" class="stem-line">{{item}}</view>
+        </view>
+
+        <block wx:if="{{current.type === 'ordering' || current.type === 'spelling' || current.type === 'imorder'}}">
+          <view class="answerbox {{current.type === 'spelling' ? 'spellbox' : ''}}">
+            <view wx:if="{{!pickedWords.length && current.type === 'ordering'}}" class="blank"></view>
+            <text wx:if="{{!pickedWords.length && current.type === 'spelling'}}" class="ph">点下面的字母，按顺序拼出单词</text>
+            <view
+              wx:for="{{pickedWords}}"
+              wx:key="id"
+              class="wchip in {{current.type === 'spelling' ? 'letter' : ''}} {{item.image ? 'imgchip' : ''}}"
+              data-i="{{index}}"
+              bindtap="unpickWord"
+            >
+              <image wx:if="{{item.image}}" src="{{item.image}}" mode="aspectFit" class="wimg" />
+              <text wx:else>{{item.display}}</text>
+            </view>
+            <text wx:if="{{current.type === 'ordering'}}" class="punct {{pickedWords.length ? '' : 'ghost'}}">{{current.punct}}</text>
+          </view>
+          <view wx:if="{{answered}}" class="feedback {{isRight ? 'ok' : 'bad'}}">
+            <text wx:if="{{isRight}}">✓ 对了</text>
+            <text wx:else>✗ 正确：{{current.answer}}</text>
+          </view>
+          <view wx:if="{{!answered}}" class="poollabel">{{current.type === 'spelling' ? '可选字母' : (current.type === 'imorder' ? '可选图片' : '可选单词')}}</view>
+          <view wx:if="{{!answered}}" class="wordpool">
+            <view
+              wx:for="{{poolWords}}"
+              wx:key="id"
+              class="wchip {{current.type === 'spelling' ? 'letter' : ''}} {{item.image ? 'imgchip' : ''}}"
+              data-i="{{index}}"
+              bindtap="pickWord"
+            >
+              <image wx:if="{{item.image}}" src="{{item.image}}" mode="aspectFit" class="wimg" />
+              <text wx:else>{{item.text}}</text>
+            </view>
+          </view>
+        </block>
+
+        <view wx:else class="options">
+          <view
+            wx:for="{{current.options}}"
+            wx:key="key"
+            class="opt {{item.state}}"
+            data-key="{{item.key}}"
+            bindtap="choose"
+          >
+            <view class="key">{{item.key}}</view>
+            <image wx:if="{{item.image}}" class="optimg" src="{{item.image}}" mode="aspectFit" />
+            <view wx:else class="text">{{item.text}}</view>
+          </view>
+        </view>
+
+        <view wx:if="{{answered && current.type !== 'ordering' && current.type !== 'spelling'}}" class="feedback {{isRight ? 'ok' : 'bad'}}">
+          <text wx:if="{{isRight}}">✓ 答对了</text>
+          <text wx:else>✗ 正确答案是 {{current.answer}}</text>
+        </view>
+      </view>
+
+      <view class="foot">
+        <button
+          wx:if="{{!answered && (current.type === 'ordering' || current.type === 'spelling' || current.type === 'imorder')}}"
+          class="primary {{canSubmit ? '' : 'off'}}"
+          disabled="{{!canSubmit}}"
+          bindtap="confirm"
+        >{{btnText}}</button>
+        <button
+          wx:elif="{{!answered}}"
+          class="primary {{selected ? '' : 'off'}}"
+          disabled="{{!selected}}"
+          bindtap="confirm"
+        >{{selected ? '确定' : '请选择一个答案'}}</button>
+        <button wx:elif="{{stepIndex + 1 < stepTotal}}" class="primary" bindtap="nextStep">下一题</button>
+        <button wx:else class="primary" bindtap="finish">看结果</button>
+        <view class="tip" wx:if="{{!logged}}">未登录，本单元的进度不会保存</view>
+      </view>
+    </block>
+  </block>
+
+  <block wx:else>
+    <view class="result">
+      <view class="rlabel">{{sectionName}} 已完成</view>
+      <view class="score">{{correctCount}}<text class="slash">/{{total}}</text></view>
+      <view class="rate">正确率 {{rate}}%</view>
+
+      <view class="rbar"><view class="rfill" style="width: {{rate}}%"></view></view>
+
+      <view class="raction" bindtap="restart">再练一遍</view>
+      <view class="rback" bindtap="backHome">返回单元</view>
+      <view class="tip" wx:if="{{!logged}}">登录后这次成绩会同步到云端</view>
+    </view>
+  </block>
+</view>

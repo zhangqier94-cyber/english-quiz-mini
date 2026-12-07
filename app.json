@@ -37,6 +37,27 @@
       "pages": [
         "pages/quiz/quiz"
       ]
+    },
+    {
+      "root": "package-u6",
+      "name": "u6",
+      "pages": [
+        "pages/quiz/quiz"
+      ]
+    },
+    {
+      "root": "package-u7",
+      "name": "u7",
+      "pages": [
+        "pages/quiz/quiz"
+      ]
+    },
+    {
+      "root": "package-u8",
+      "name": "u8",
+      "pages": [
+        "pages/quiz/quiz"
+      ]
     }
   ],
   "preloadRule": {
