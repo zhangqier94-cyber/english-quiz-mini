@@ -4,26 +4,427 @@ module.exports = {
   "no": 6,
   "title": "We like our school",
   "subtitle": "译林版二年级上册 · Unit 6",
-  "count": 21
+  "count": 62
  },
  "sections": [
   {
    "id": "u6-s1",
    "name": "课内基础提优（一）",
-   "count": 9
+   "count": 21
   },
   {
    "id": "u6-s2",
    "name": "课内基础提优（二）",
-   "count": 4
+   "count": 9
+  },
+  {
+   "id": "u6-s5",
+   "name": "听力专项提优",
+   "count": 9
   },
   {
    "id": "u6-s8",
    "name": "Unit 6 提优卷",
-   "count": 8
+   "count": 23
   }
  ],
  "questions": [
+  {
+   "id": "u6-p090-b05-1",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 90,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "school"
+    },
+    {
+     "key": "B",
+     "text": "home"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p090-b05.m4a",
+   "sort": 1
+  },
+  {
+   "id": "u6-p090-b05-2",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 90,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "read"
+    },
+    {
+     "key": "B",
+     "text": "write"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p090-b05.m4a",
+   "sort": 2
+  },
+  {
+   "id": "u6-p090-b05-3",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 90,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "sing"
+    },
+    {
+     "key": "B",
+     "text": "dance"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p090-b05.m4a",
+   "sort": 3
+  },
+  {
+   "id": "u6-p090-b05-4",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 90,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "play"
+    },
+    {
+     "key": "B",
+     "text": "day"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p090-b05.m4a",
+   "sort": 4
+  },
+  {
+   "id": "u6-p090-b05-5",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 90,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "like"
+    },
+    {
+     "key": "B",
+     "text": "love"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p090-b05.m4a",
+   "sort": 5
+  },
+  {
+   "id": "u6-p090-b05-6",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 90,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的内容。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "6",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "fun"
+    },
+    {
+     "key": "B",
+     "text": "run"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p090-b05.m4a",
+   "sort": 6
+  },
+  {
+   "id": "u6-p090-b07-1",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 90,
+   "block_no": "三",
+   "block_title": "听录音，选出所听到的句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "I like to eat tarts."
+    },
+    {
+     "key": "B",
+     "text": "I can sing a song."
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p090-b07.m4a",
+   "sort": 7
+  },
+  {
+   "id": "u6-p090-b07-2",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 90,
+   "block_no": "三",
+   "block_title": "听录音，选出所听到的句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yes, I can."
+    },
+    {
+     "key": "B",
+     "text": "I can dance."
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p090-b07.m4a",
+   "sort": 8
+  },
+  {
+   "id": "u6-p090-b07-3",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 90,
+   "block_no": "三",
+   "block_title": "听录音，选出所听到的句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "They're colourful."
+    },
+    {
+     "key": "B",
+     "text": "It's beautiful."
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p090-b07.m4a",
+   "sort": 9
+  },
+  {
+   "id": "u6-p090-b07-4",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 90,
+   "block_no": "三",
+   "block_title": "听录音，选出所听到的句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yes, it is."
+    },
+    {
+     "key": "B",
+     "text": "Yes, they are."
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p090-b07.m4a",
+   "sort": 10
+  },
+  {
+   "id": "u6-p090-b07-5",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 90,
+   "block_no": "三",
+   "block_title": "听录音，选出所听到的句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thank you."
+    },
+    {
+     "key": "B",
+     "text": "Please."
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p090-b07.m4a",
+   "sort": 11
+  },
+  {
+   "id": "u6-p090-b07-6",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 90,
+   "block_no": "三",
+   "block_title": "听录音，选出所听到的句子。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "6",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "Goodbye, Miss Li."
+    },
+    {
+     "key": "B",
+     "text": "Good morning, Miss Li."
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p090-b07.m4a",
+   "sort": 12
+  },
   {
    "id": "u6-p091-b09-1",
    "unit_id": "u6",
@@ -61,8 +462,9 @@ module.exports = {
    "image": "",
    "block_image": "",
    "material": "",
+   "passage": "",
    "audio": "",
-   "sort": 1
+   "sort": 13
   },
   {
    "id": "u6-p091-b09-2",
@@ -101,8 +503,9 @@ module.exports = {
    "image": "",
    "block_image": "",
    "material": "",
+   "passage": "",
    "audio": "",
-   "sort": 2
+   "sort": 14
   },
   {
    "id": "u6-p091-b09-3",
@@ -141,8 +544,9 @@ module.exports = {
    "image": "",
    "block_image": "",
    "material": "",
+   "passage": "",
    "audio": "",
-   "sort": 3
+   "sort": 15
   },
   {
    "id": "u6-p091-b09-4",
@@ -181,8 +585,9 @@ module.exports = {
    "image": "",
    "block_image": "",
    "material": "",
+   "passage": "",
    "audio": "",
-   "sort": 4
+   "sort": 16
   },
   {
    "id": "u6-p091-b10-1",
@@ -213,8 +618,9 @@ module.exports = {
    "image": "",
    "block_image": "",
    "material": "",
+   "passage": "",
    "audio": "",
-   "sort": 5
+   "sort": 17
   },
   {
    "id": "u6-p091-b10-2",
@@ -245,8 +651,9 @@ module.exports = {
    "image": "",
    "block_image": "",
    "material": "",
+   "passage": "",
    "audio": "",
-   "sort": 6
+   "sort": 18
   },
   {
    "id": "u6-p091-b10-3",
@@ -277,8 +684,9 @@ module.exports = {
    "image": "",
    "block_image": "",
    "material": "",
+   "passage": "",
    "audio": "",
-   "sort": 7
+   "sort": 19
   },
   {
    "id": "u6-p091-b10-4",
@@ -309,8 +717,9 @@ module.exports = {
    "image": "",
    "block_image": "",
    "material": "",
+   "passage": "",
    "audio": "",
-   "sort": 8
+   "sort": 20
   },
   {
    "id": "u6-p091-b10-5",
@@ -341,8 +750,174 @@ module.exports = {
    "image": "",
    "block_image": "",
    "material": "",
+   "passage": "",
    "audio": "",
-   "sort": 9
+   "sort": 21
+  },
+  {
+   "id": "u6-p092-b15-1",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 92,
+   "block_no": "二",
+   "block_title": "听录音，选出所听句子的正确意思。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "我们每天去上学。"
+    },
+    {
+     "key": "B",
+     "text": "我们每天去教室。"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p092-b15.m4a",
+   "sort": 22
+  },
+  {
+   "id": "u6-p092-b15-2",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 92,
+   "block_no": "二",
+   "block_title": "听录音，选出所听句子的正确意思。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "我们读书和写字。"
+    },
+    {
+     "key": "B",
+     "text": "我们画画和写字。"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p092-b15.m4a",
+   "sort": 23
+  },
+  {
+   "id": "u6-p092-b15-3",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 92,
+   "block_no": "二",
+   "block_title": "听录音，选出所听句子的正确意思。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "让我们玩一个游戏。"
+    },
+    {
+     "key": "B",
+     "text": "让我们跑和跳。"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p092-b15.m4a",
+   "sort": 24
+  },
+  {
+   "id": "u6-p092-b15-4",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 92,
+   "block_no": "二",
+   "block_title": "听录音，选出所听句子的正确意思。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "我们也散步。"
+    },
+    {
+     "key": "B",
+     "text": "我们也吃东西。"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p092-b15.m4a",
+   "sort": 25
+  },
+  {
+   "id": "u6-p092-b15-5",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s2",
+   "section_name": "课内基础提优（二）",
+   "page": 92,
+   "block_no": "二",
+   "block_title": "听录音，选出所听句子的正确意思。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "我们喜欢我们的学校。"
+    },
+    {
+     "key": "B",
+     "text": "我们喜欢我们的老师。"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p092-b15.m4a",
+   "sort": 26
   },
   {
    "id": "u6-p093-b19-1",
@@ -382,7 +957,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 10
+   "sort": 27
   },
   {
    "id": "u6-p093-b19-2",
@@ -418,7 +993,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 11
+   "sort": 28
   },
   {
    "id": "u6-p093-b19-3",
@@ -460,7 +1035,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 12
+   "sort": 29
   },
   {
    "id": "u6-p093-b19-4",
@@ -496,7 +1071,529 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 13
+   "sort": 30
+  },
+  {
+   "id": "u6-p096-b29-1",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s5",
+   "section_name": "听力专项提优",
+   "page": 96,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "am"
+    },
+    {
+     "key": "B",
+     "text": "are"
+    },
+    {
+     "key": "C",
+     "text": "at"
+    },
+    {
+     "key": "D",
+     "text": "aunt"
+    }
+   ],
+   "answer": "D",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p096-b29.m4a",
+   "sort": 31
+  },
+  {
+   "id": "u6-p096-b29-2",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s5",
+   "section_name": "听力专项提优",
+   "page": 96,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "school"
+    },
+    {
+     "key": "B",
+     "text": "cool"
+    },
+    {
+     "key": "C",
+     "text": "good"
+    },
+    {
+     "key": "D",
+     "text": "juice"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p096-b29.m4a",
+   "sort": 32
+  },
+  {
+   "id": "u6-p096-b29-3",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s5",
+   "section_name": "听力专项提优",
+   "page": 96,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "writes"
+    },
+    {
+     "key": "B",
+     "text": "reads"
+    },
+    {
+     "key": "C",
+     "text": "sings"
+    },
+    {
+     "key": "D",
+     "text": "dances"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p096-b29.m4a",
+   "sort": 33
+  },
+  {
+   "id": "u6-p096-b29-4",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s5",
+   "section_name": "听力专项提优",
+   "page": 96,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "jump"
+    },
+    {
+     "key": "B",
+     "text": "run"
+    },
+    {
+     "key": "C",
+     "text": "fun"
+    },
+    {
+     "key": "D",
+     "text": "school"
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p096-b29.m4a",
+   "sort": 34
+  },
+  {
+   "id": "u6-p096-b29-5",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s5",
+   "section_name": "听力专项提优",
+   "page": 96,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "our"
+    },
+    {
+     "key": "B",
+     "text": "my"
+    },
+    {
+     "key": "C",
+     "text": "I"
+    },
+    {
+     "key": "D",
+     "text": "are"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p096-b29.m4a",
+   "sort": 35
+  },
+  {
+   "id": "u6-p096-b30-1",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s5",
+   "section_name": "听力专项提优",
+   "page": 96,
+   "block_no": "二",
+   "block_title": "听录音，判断句子与所听内容是否相符。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "Su Hai and Yang Ling will sing and dance.",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "T",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 36
+  },
+  {
+   "id": "u6-p096-b30-2",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s5",
+   "section_name": "听力专项提优",
+   "page": 96,
+   "block_no": "二",
+   "block_title": "听录音，判断句子与所听内容是否相符。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "Wang Bing's school is small.",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "F",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 37
+  },
+  {
+   "id": "u6-p096-b30-3",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s5",
+   "section_name": "听力专项提优",
+   "page": 96,
+   "block_no": "二",
+   "block_title": "听录音，判断句子与所听内容是否相符。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "Amy plays games and reads books at school.",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "T",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 38
+  },
+  {
+   "id": "u6-p096-b30-4",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s5",
+   "section_name": "听力专项提优",
+   "page": 96,
+   "block_no": "二",
+   "block_title": "听录音，判断句子与所听内容是否相符。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "Lily will write.",
+   "options": [
+    {
+     "key": "T",
+     "text": "相符"
+    },
+    {
+     "key": "F",
+     "text": "不符"
+    }
+   ],
+   "answer": "F",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 39
+  },
+  {
+   "id": "u6-p099-b38-1",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 99,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "at"
+    },
+    {
+     "key": "B",
+     "text": "aunt"
+    },
+    {
+     "key": "C",
+     "text": "am"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p099-b38.m4a",
+   "sort": 40
+  },
+  {
+   "id": "u6-p099-b38-2",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 99,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "our"
+    },
+    {
+     "key": "B",
+     "text": "my"
+    },
+    {
+     "key": "C",
+     "text": "I"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p099-b38.m4a",
+   "sort": 41
+  },
+  {
+   "id": "u6-p099-b38-3",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 99,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "dad"
+    },
+    {
+     "key": "B",
+     "text": "dances"
+    },
+    {
+     "key": "C",
+     "text": "sings"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p099-b38.m4a",
+   "sort": 42
+  },
+  {
+   "id": "u6-p099-b38-4",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 99,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "read"
+    },
+    {
+     "key": "B",
+     "text": "write"
+    },
+    {
+     "key": "C",
+     "text": "sing"
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p099-b38.m4a",
+   "sort": 43
+  },
+  {
+   "id": "u6-p099-b38-5",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 99,
+   "block_no": "一",
+   "block_title": "听录音，选出所听到的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "school"
+    },
+    {
+     "key": "B",
+     "text": "cool"
+    },
+    {
+     "key": "C",
+     "text": "juice"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "assets/audio/u6-p099-b38.m4a",
+   "sort": 44
   },
   {
    "id": "u6-p100-b42-2",
@@ -527,8 +1624,9 @@ module.exports = {
    "image": "",
    "block_image": "",
    "material": "",
+   "passage": "",
    "audio": "",
-   "sort": 14
+   "sort": 45
   },
   {
    "id": "u6-p100-b42-4",
@@ -559,8 +1657,9 @@ module.exports = {
    "image": "",
    "block_image": "",
    "material": "",
+   "passage": "",
    "audio": "",
-   "sort": 15
+   "sort": 46
   },
   {
    "id": "u6-p100-b42-5",
@@ -591,8 +1690,194 @@ module.exports = {
    "image": "",
    "block_image": "",
    "material": "",
+   "passage": "",
    "audio": "",
-   "sort": 16
+   "sort": 47
+  },
+  {
+   "id": "u6-p100-b43-1",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 100,
+   "block_no": "七",
+   "block_title": "单项选择，选出正确的选项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "Let's ______ every day.",
+   "options": [
+    {
+     "key": "A",
+     "text": "have the fun"
+    },
+    {
+     "key": "B",
+     "text": "has fun"
+    },
+    {
+     "key": "C",
+     "text": "have fun"
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 48
+  },
+  {
+   "id": "u6-p100-b43-2",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 100,
+   "block_no": "七",
+   "block_title": "单项选择，选出正确的选项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "—I read and write today.  —Well ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "is"
+    },
+    {
+     "key": "B",
+     "text": "done"
+    },
+    {
+     "key": "C",
+     "text": "are"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 49
+  },
+  {
+   "id": "u6-p100-b43-3",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 100,
+   "block_no": "七",
+   "block_title": "单项选择，选出正确的选项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "—I like ______ school.  —Me too.",
+   "options": [
+    {
+     "key": "A",
+     "text": "my"
+    },
+    {
+     "key": "B",
+     "text": "I"
+    },
+    {
+     "key": "C",
+     "text": "we"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 50
+  },
+  {
+   "id": "u6-p100-b43-4",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 100,
+   "block_no": "七",
+   "block_title": "单项选择，选出正确的选项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "______ school is beautiful. I like it very much.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Our"
+    },
+    {
+     "key": "B",
+     "text": "We"
+    },
+    {
+     "key": "C",
+     "text": "I"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 51
+  },
+  {
+   "id": "u6-p100-b43-5",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 100,
+   "block_no": "七",
+   "block_title": "单项选择，选出正确的选项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "Let's play games ______ school.",
+   "options": [
+    {
+     "key": "A",
+     "text": "on"
+    },
+    {
+     "key": "B",
+     "text": "in"
+    },
+    {
+     "key": "C",
+     "text": "at"
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "",
+   "audio": "",
+   "sort": 52
   },
   {
    "id": "u6-p101-b44-1",
@@ -632,7 +1917,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 17
+   "sort": 53
   },
   {
    "id": "u6-p101-b44-2",
@@ -672,7 +1957,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 18
+   "sort": 54
   },
   {
    "id": "u6-p101-b44-3",
@@ -712,7 +1997,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 19
+   "sort": 55
   },
   {
    "id": "u6-p101-b44-4",
@@ -748,7 +2033,7 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 20
+   "sort": 56
   },
   {
    "id": "u6-p101-b44-5",
@@ -786,7 +2071,184 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 21
+   "sort": 57
+  },
+  {
+   "id": "u6-p102-b47-1",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 102,
+   "block_no": "十",
+   "block_title": "阅读绘本，判断句子正误。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "Zob is superfast at maths and reading.",
+   "options": [
+    {
+     "key": "T",
+     "text": "正确"
+    },
+    {
+     "key": "F",
+     "text": "错误"
+    }
+   ],
+   "answer": "T",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "Zob jumps out of the spaceship. He runs across the playground. 'Hello. What do you want to learn?' 'Everything.' The teacher opens the classroom door. 'Let's do maths,' says the teacher. Zob is superfast at maths. 'Let's read books,' says Jen. Zob is superfast at reading. Zob plays the piano. It sounds terrible. 'What's next?' asks Zob. 'It's home time now,' says the teacher.",
+   "audio": "",
+   "sort": 58
+  },
+  {
+   "id": "u6-p102-b47-2",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 102,
+   "block_no": "十",
+   "block_title": "阅读绘本，判断句子正误。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "Zob runs across the classroom.",
+   "options": [
+    {
+     "key": "T",
+     "text": "正确"
+    },
+    {
+     "key": "F",
+     "text": "错误"
+    }
+   ],
+   "answer": "F",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "Zob jumps out of the spaceship. He runs across the playground. 'Hello. What do you want to learn?' 'Everything.' The teacher opens the classroom door. 'Let's do maths,' says the teacher. Zob is superfast at maths. 'Let's read books,' says Jen. Zob is superfast at reading. Zob plays the piano. It sounds terrible. 'What's next?' asks Zob. 'It's home time now,' says the teacher.",
+   "audio": "",
+   "sort": 59
+  },
+  {
+   "id": "u6-p102-b48-3",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 102,
+   "block_no": "十",
+   "block_title": "阅读绘本，选择正确的答案。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "Zob reads books in the ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "home"
+    },
+    {
+     "key": "B",
+     "text": "classroom"
+    },
+    {
+     "key": "C",
+     "text": "playground"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "Zob jumps out of the spaceship. He runs across the playground. 'Hello. What do you want to learn?' 'Everything.' The teacher opens the classroom door. 'Let's do maths,' says the teacher. Zob is superfast at maths. 'Let's read books,' says Jen. Zob is superfast at reading. Zob plays the piano. It sounds terrible. 'What's next?' asks Zob. 'It's home time now,' says the teacher.",
+   "audio": "",
+   "sort": 60
+  },
+  {
+   "id": "u6-p102-b48-4",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 102,
+   "block_no": "十",
+   "block_title": "阅读绘本，选择正确的答案。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "It sounds ______ when Zob plays the piano.",
+   "options": [
+    {
+     "key": "A",
+     "text": "terrible"
+    },
+    {
+     "key": "B",
+     "text": "beautiful"
+    },
+    {
+     "key": "C",
+     "text": "good"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "Zob jumps out of the spaceship. He runs across the playground. 'Hello. What do you want to learn?' 'Everything.' The teacher opens the classroom door. 'Let's do maths,' says the teacher. Zob is superfast at maths. 'Let's read books,' says Jen. Zob is superfast at reading. Zob plays the piano. It sounds terrible. 'What's next?' asks Zob. 'It's home time now,' says the teacher.",
+   "audio": "",
+   "sort": 61
+  },
+  {
+   "id": "u6-p102-b48-5",
+   "unit_id": "u6",
+   "unit_no": 6,
+   "section_id": "u6-s8",
+   "section_name": "Unit 6 提优卷",
+   "page": 102,
+   "block_no": "十",
+   "block_title": "阅读绘本，选择正确的答案。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "What does Zob want to learn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Maths."
+    },
+    {
+     "key": "B",
+     "text": "Read."
+    },
+    {
+     "key": "C",
+     "text": "Everything."
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "passage": "Zob jumps out of the spaceship. He runs across the playground. 'Hello. What do you want to learn?' 'Everything.' The teacher opens the classroom door. 'Let's do maths,' says the teacher. Zob is superfast at maths. 'Let's read books,' says Jen. Zob is superfast at reading. Zob plays the piano. It sounds terrible. 'What's next?' asks Zob. 'It's home time now,' says the teacher.",
+   "audio": "",
+   "sort": 62
   }
  ]
 }

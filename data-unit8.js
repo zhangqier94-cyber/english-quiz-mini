@@ -4,13 +4,23 @@ module.exports = {
   "no": 8,
   "title": "My dad is a doctor",
   "subtitle": "译林版二年级上册 · Unit 8",
-  "count": 8
+  "count": 21
  },
  "sections": [
   {
    "id": "u8-s1",
    "name": "课内基础提优（一）",
    "count": 8
+  },
+  {
+   "id": "u8-s5",
+   "name": "语法专项提优",
+   "count": 4
+  },
+  {
+   "id": "u8-s8",
+   "name": "Unit 8 提优卷",
+   "count": 9
   }
  ],
  "questions": [
@@ -55,126 +65,6 @@ module.exports = {
    "sort": 1
   },
   {
-   "id": "u8-p121-b09-2",
-   "unit_id": "u8",
-   "unit_no": 8,
-   "section_id": "u8-s1",
-   "section_name": "课内基础提优（一）",
-   "page": 121,
-   "block_no": "四",
-   "block_title": "选出各组中不属于同类的单词。",
-   "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
-   "no": "2",
-   "stem": "",
-   "options": [
-    {
-     "key": "A",
-     "text": "worker"
-    },
-    {
-     "key": "B",
-     "text": "farmer"
-    },
-    {
-     "key": "C",
-     "text": "dad"
-    },
-    {
-     "key": "D",
-     "text": "nurse"
-    }
-   ],
-   "answer": "C",
-   "analysis": "",
-   "image": "",
-   "block_image": "",
-   "material": "",
-   "audio": "",
-   "sort": 2
-  },
-  {
-   "id": "u8-p121-b09-3",
-   "unit_id": "u8",
-   "unit_no": 8,
-   "section_id": "u8-s1",
-   "section_name": "课内基础提优（一）",
-   "page": 121,
-   "block_no": "四",
-   "block_title": "选出各组中不属于同类的单词。",
-   "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
-   "no": "3",
-   "stem": "",
-   "options": [
-    {
-     "key": "A",
-     "text": "teacher"
-    },
-    {
-     "key": "B",
-     "text": "mum"
-    },
-    {
-     "key": "C",
-     "text": "dad"
-    },
-    {
-     "key": "D",
-     "text": "brother"
-    }
-   ],
-   "answer": "A",
-   "analysis": "",
-   "image": "",
-   "block_image": "",
-   "material": "",
-   "audio": "",
-   "sort": 3
-  },
-  {
-   "id": "u8-p121-b09-4",
-   "unit_id": "u8",
-   "unit_no": 8,
-   "section_id": "u8-s1",
-   "section_name": "课内基础提优（一）",
-   "page": 121,
-   "block_no": "四",
-   "block_title": "选出各组中不属于同类的单词。",
-   "group_id": "",
-   "type": "choice",
-   "type_label": "选择",
-   "no": "4",
-   "stem": "",
-   "options": [
-    {
-     "key": "A",
-     "text": "nurse"
-    },
-    {
-     "key": "B",
-     "text": "cousin"
-    },
-    {
-     "key": "C",
-     "text": "teacher"
-    },
-    {
-     "key": "D",
-     "text": "cook"
-    }
-   ],
-   "answer": "B",
-   "analysis": "",
-   "image": "",
-   "block_image": "",
-   "material": "",
-   "audio": "",
-   "sort": 4
-  },
-  {
    "id": "u8-p123-b19-1",
    "unit_id": "u8",
    "unit_no": 8,
@@ -212,7 +102,47 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 5
+   "sort": 2
+  },
+  {
+   "id": "u8-p121-b09-2",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 121,
+   "block_no": "四",
+   "block_title": "选出各组中不属于同类的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "worker"
+    },
+    {
+     "key": "B",
+     "text": "farmer"
+    },
+    {
+     "key": "C",
+     "text": "dad"
+    },
+    {
+     "key": "D",
+     "text": "nurse"
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 3
   },
   {
    "id": "u8-p123-b19-2",
@@ -252,7 +182,47 @@ module.exports = {
    "block_image": "",
    "material": "",
    "audio": "",
-   "sort": 6
+   "sort": 4
+  },
+  {
+   "id": "u8-p121-b09-3",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 121,
+   "block_no": "四",
+   "block_title": "选出各组中不属于同类的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "teacher"
+    },
+    {
+     "key": "B",
+     "text": "mum"
+    },
+    {
+     "key": "C",
+     "text": "dad"
+    },
+    {
+     "key": "D",
+     "text": "brother"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 5
   },
   {
    "id": "u8-p123-b19-3",
@@ -287,6 +257,46 @@ module.exports = {
     }
    ],
    "answer": "D",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 6
+  },
+  {
+   "id": "u8-p121-b09-4",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s1",
+   "section_name": "课内基础提优（一）",
+   "page": 121,
+   "block_no": "四",
+   "block_title": "选出各组中不属于同类的单词。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "",
+   "options": [
+    {
+     "key": "A",
+     "text": "nurse"
+    },
+    {
+     "key": "B",
+     "text": "cousin"
+    },
+    {
+     "key": "C",
+     "text": "teacher"
+    },
+    {
+     "key": "D",
+     "text": "cook"
+    }
+   ],
+   "answer": "B",
    "analysis": "",
    "image": "",
    "block_image": "",
@@ -333,6 +343,498 @@ module.exports = {
    "material": "",
    "audio": "",
    "sort": 8
+  },
+  {
+   "id": "u8-p127-b35-1",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s5",
+   "section_name": "语法专项提优",
+   "page": 127,
+   "block_no": "一",
+   "block_title": "选词填空，填入 is / are。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "My dad ______ a doctor.",
+   "options": [
+    {
+     "key": "A",
+     "text": "is"
+    },
+    {
+     "key": "B",
+     "text": "are"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 9
+  },
+  {
+   "id": "u8-p127-b35-2",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s5",
+   "section_name": "语法专项提优",
+   "page": 127,
+   "block_no": "一",
+   "block_title": "选词填空，填入 is / are。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "My mum ______ a nurse.",
+   "options": [
+    {
+     "key": "A",
+     "text": "is"
+    },
+    {
+     "key": "B",
+     "text": "are"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 10
+  },
+  {
+   "id": "u8-p127-b35-3",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s5",
+   "section_name": "语法专项提优",
+   "page": 127,
+   "block_no": "一",
+   "block_title": "选词填空，填入 is / are。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "He ______ a farmer.",
+   "options": [
+    {
+     "key": "A",
+     "text": "is"
+    },
+    {
+     "key": "B",
+     "text": "are"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 11
+  },
+  {
+   "id": "u8-p127-b35-4",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s5",
+   "section_name": "语法专项提优",
+   "page": 127,
+   "block_no": "一",
+   "block_title": "选词填空，填入 is / are。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "They ______ workers.",
+   "options": [
+    {
+     "key": "A",
+     "text": "is"
+    },
+    {
+     "key": "B",
+     "text": "are"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 12
+  },
+  {
+   "id": "u8-p130-b43-1",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s8",
+   "section_name": "Unit 8 提优卷",
+   "page": 130,
+   "block_no": "五",
+   "block_title": "读句子猜职业，选出正确的职业。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "1",
+   "stem": "He grows crops for people. He's a ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "farmer"
+    },
+    {
+     "key": "B",
+     "text": "driver"
+    },
+    {
+     "key": "C",
+     "text": "cook"
+    },
+    {
+     "key": "D",
+     "text": "nurse"
+    },
+    {
+     "key": "E",
+     "text": "teacher"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 13
+  },
+  {
+   "id": "u8-p130-b43-2",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s8",
+   "section_name": "Unit 8 提优卷",
+   "page": 130,
+   "block_no": "五",
+   "block_title": "读句子猜职业，选出正确的职业。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "She helps sick people feel well. She's a ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "farmer"
+    },
+    {
+     "key": "B",
+     "text": "driver"
+    },
+    {
+     "key": "C",
+     "text": "cook"
+    },
+    {
+     "key": "D",
+     "text": "nurse"
+    },
+    {
+     "key": "E",
+     "text": "teacher"
+    }
+   ],
+   "answer": "D",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 14
+  },
+  {
+   "id": "u8-p130-b44-2",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s8",
+   "section_name": "Unit 8 提优卷",
+   "page": 130,
+   "block_no": "六",
+   "block_title": "单项选择，选出正确的选项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "2",
+   "stem": "—______ your uncle a cook?  —Yes. He cooks yummy food.",
+   "options": [
+    {
+     "key": "A",
+     "text": "is"
+    },
+    {
+     "key": "B",
+     "text": "Is"
+    },
+    {
+     "key": "C",
+     "text": "He"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 15
+  },
+  {
+   "id": "u8-p130-b43-3",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s8",
+   "section_name": "Unit 8 提优卷",
+   "page": 130,
+   "block_no": "五",
+   "block_title": "读句子猜职业，选出正确的职业。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "She cooks yummy food for people. She's a ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "farmer"
+    },
+    {
+     "key": "B",
+     "text": "driver"
+    },
+    {
+     "key": "C",
+     "text": "cook"
+    },
+    {
+     "key": "D",
+     "text": "nurse"
+    },
+    {
+     "key": "E",
+     "text": "teacher"
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 16
+  },
+  {
+   "id": "u8-p130-b44-3",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s8",
+   "section_name": "Unit 8 提优卷",
+   "page": 130,
+   "block_no": "六",
+   "block_title": "单项选择，选出正确的选项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "3",
+   "stem": "My mum helps sick people. She's a ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "farmer"
+    },
+    {
+     "key": "B",
+     "text": "driver"
+    },
+    {
+     "key": "C",
+     "text": "nurse"
+    }
+   ],
+   "answer": "C",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 17
+  },
+  {
+   "id": "u8-p130-b43-4",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s8",
+   "section_name": "Unit 8 提优卷",
+   "page": 130,
+   "block_no": "五",
+   "block_title": "读句子猜职业，选出正确的职业。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "She teaches Maths. She's a ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "farmer"
+    },
+    {
+     "key": "B",
+     "text": "driver"
+    },
+    {
+     "key": "C",
+     "text": "cook"
+    },
+    {
+     "key": "D",
+     "text": "nurse"
+    },
+    {
+     "key": "E",
+     "text": "teacher"
+    }
+   ],
+   "answer": "E",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 18
+  },
+  {
+   "id": "u8-p130-b44-4",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s8",
+   "section_name": "Unit 8 提优卷",
+   "page": 130,
+   "block_no": "六",
+   "block_title": "单项选择，选出正确的选项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "4",
+   "stem": "The doctors help people ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "eat well"
+    },
+    {
+     "key": "B",
+     "text": "feel well"
+    },
+    {
+     "key": "C",
+     "text": "build blocks"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 19
+  },
+  {
+   "id": "u8-p130-b43-5",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s8",
+   "section_name": "Unit 8 提优卷",
+   "page": 130,
+   "block_no": "五",
+   "block_title": "读句子猜职业，选出正确的职业。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "He drives cars for people. He's a ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "farmer"
+    },
+    {
+     "key": "B",
+     "text": "driver"
+    },
+    {
+     "key": "C",
+     "text": "cook"
+    },
+    {
+     "key": "D",
+     "text": "nurse"
+    },
+    {
+     "key": "E",
+     "text": "teacher"
+    }
+   ],
+   "answer": "B",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 20
+  },
+  {
+   "id": "u8-p130-b44-5",
+   "unit_id": "u8",
+   "unit_no": 8,
+   "section_id": "u8-s8",
+   "section_name": "Unit 8 提优卷",
+   "page": 130,
+   "block_no": "六",
+   "block_title": "单项选择，选出正确的选项。",
+   "group_id": "",
+   "type": "choice",
+   "type_label": "选择",
+   "no": "5",
+   "stem": "The man in white is my ______.",
+   "options": [
+    {
+     "key": "A",
+     "text": "teacher"
+    },
+    {
+     "key": "B",
+     "text": "teachers"
+    },
+    {
+     "key": "C",
+     "text": "teach"
+    }
+   ],
+   "answer": "A",
+   "analysis": "",
+   "image": "",
+   "block_image": "",
+   "material": "",
+   "audio": "",
+   "sort": 21
   }
  ]
 }
